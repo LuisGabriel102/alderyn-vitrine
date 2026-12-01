@@ -57,7 +57,7 @@ async function dia() {
   h += '<div class="como">Responda pelo número, por áudio, no chat do design. Exemplo: “a 1 fica, a 2 ajusta”.</div>';
   h += (d.pecas || []).map(p => peca(p)).join('');
   if (!(d.pecas || []).length) h += '<p class="vazio">As peças chegam às 18h.</p>';
-  h += duelo(d.duelo);
+  h += duelo(d.ab);
   if (d.ousada) h += '<h2>A ousada do dia</h2>' + peca(d.ousada, 'ousada');
   h += pedidos(d.pedidos);
   $('#corpo').innerHTML = h;
