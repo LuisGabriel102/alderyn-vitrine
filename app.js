@@ -29,7 +29,7 @@ function peca(p, extraClasse) {
 }
 function duelo(d) {
   if (!d) return '';
-  return '<h2>O duelo</h2><section class="peca duelo"><p>' + esc(d.pergunta) + '</p>' + lado([['A', d.a], ['B', d.b]]) +
+  return '<h2>A contra B</h2><section class="peca duelo"><p>' + esc(d.pergunta) + '</p>' + lado([['A', d.a], ['B', d.b]]) +
     (d.nota ? '<p class="sub">' + esc(d.nota) + '</p>' : '') + '<p class="quem">Quem fez: ' + esc(d.quem || '—') + '</p></section>';
 }
 function pedidos(lista) {
