@@ -29,7 +29,9 @@ function peca(p, extraClasse) {
 }
 function duelo(d) {
   if (!d) return '';
-  return '<h2>A contra B</h2><section class="peca duelo"><p>' + esc(d.pergunta) + '</p>' + lado([['A', d.a], ['B', d.b]]) +
+  // um video so (as letras ja estao no canto do video) ou dois, lado a lado
+  const lados = d.b ? lado([['A', d.a], ['B', d.b]]) : lado([['', d.a]]);
+  return '<h2>A contra B</h2><section class="peca duelo"><p>' + esc(d.pergunta) + '</p>' + lados +
     (d.nota ? '<p class="sub">' + esc(d.nota) + '</p>' : '') + '<p class="quem">Quem fez: ' + esc(d.quem || '—') + '</p></section>';
 }
 function pedidos(lista) {
