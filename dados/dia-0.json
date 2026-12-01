@@ -1,3 +1,94 @@
-{"n": 0, "quando": "terça, 01/12", "tema": "A montagem e a estreia",
- "abertura": "Hoje o laboratório se monta. As primeiras peças chegam às 18h.",
- "pecas": [], "ab": null, "ousada": null, "pedidos": []}
+{
+ "n": 0,
+ "quando": "terça, 01/12",
+ "tema": "A montagem e a estreia",
+ "abertura": "Hoje o laboratório se montou. A estreia: a Marika como ela está hoje no jogo, parada (ela ganha vida no dia 5), e os primeiros testes da magia, que é o tema de amanhã.",
+ "pecas": [
+  {
+   "n": 1,
+   "titulo": "A Marika: o retrato",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_retrato.png",
+     "alt": "O retrato da Marika",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato dela como está hoje no jogo, parado.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (já estava no jogo)",
+   "custo": "nenhum (já estava no jogo)"
+  },
+  {
+   "n": 2,
+   "titulo": "A Marika: o boneco do mapa, as quatro vistas",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_mapa_4vistas.png",
+     "alt": "O boneco do mapa da Marika, de frente, de lado e de costas",
+     "pixel": true,
+     "quadro": true
+    }
+   ],
+   "e": "O boneco do mapa como está hoje, parado e sozinho, ampliado sem borrar: de frente, de um lado, do outro e de costas.",
+   "sentir": "Que é a mesma pessoa do retrato. Hoje não é: o cabelo do boneco é cinza, e o do retrato é acobreado, em trança (o pedido 1, abaixo).",
+   "quem": "T2 (já estava no jogo)",
+   "custo": "nenhum (já estava no jogo)"
+  },
+  {
+   "n": 3,
+   "titulo": "A magia de teste: a carga, quatro jeitos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-0/magia_carga_4jeitos.mp4",
+     "capa": "midia/dia-0/magia_carga_4jeitos_capa.jpg"
+    }
+   ],
+   "e": "O cajado acendendo antes de soltar. a: a pedra esquenta do vermelho ao branco e solta faíscas; b: pontos de luz caem pra dentro da pedra; c: uma chama nasce e cresce; d: três batidas, cada uma mais forte, com um anel.",
+   "sentir": "A força juntando na ponta do cajado, cada vez mais forte.",
+   "quem": "T5 (os efeitos, por código)"
+  },
+  {
+   "n": 4,
+   "titulo": "A magia de teste: o voo, quatro jeitos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-0/magia_voo_4jeitos.mp4",
+     "capa": "midia/dia-0/magia_voo_4jeitos_capa.jpg"
+    }
+   ],
+   "e": "A magia no ar, do cajado até o inimigo. a: uma bola de brasa que balança; b: um risco de luz rápido; c: três brasas pequenas que chegam juntas; d: sobe em arco e cai, com um rastro de cinza e brasa.",
+   "sentir": "Que a magia tem peso e vai direto no alvo.",
+   "quem": "T5 (os efeitos, por código)"
+  },
+  {
+   "n": 5,
+   "titulo": "A magia de teste: o impacto, quatro jeitos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-0/magia_impacto_4jeitos.mp4",
+     "capa": "midia/dia-0/magia_impacto_4jeitos_capa.jpg"
+    }
+   ],
+   "e": "A magia chegando no inimigo. a: um clarão branco, as faíscas quicam no chão; b: uma onda corre deitada no chão; c: o fogo sobe do chão debaixo dele; d: um clarão curto e a cinza sobe devagar.",
+   "sentir": "Que acertou de verdade.",
+   "quem": "T5 (os efeitos, por código)"
+  }
+ ],
+ "ab": null,
+ "ousada": null,
+ "pedidos": [
+  {
+   "n": "Pedido 1",
+   "o_que": "O boneco do mapa da Marika com o cabelo e a roupa do retrato",
+   "preco": "US$ 0,24",
+   "onde": "OpenAI, a verba do laboratório",
+   "nota": "Espera o seu sim."
+  }
+ ]
+}
