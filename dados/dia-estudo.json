@@ -6,20 +6,6 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
-   "n": "T5-5",
-   "titulo": "A capa que vem depois do corpo (versão 2: o broche livre)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_5_capa_v2.mp4",
-     "capa": "midia/estudo/t5_5_capa_v2_capa.jpg"
-    }
-   ],
-   "e": "A sua nota da versão 1 (5 de 5): muito boa, só cuidado que o pano quase escondia o broche redondo do ombro. a) o parado do T2 como você aprovou. b) a versão 1. c) a nova: o broche agora fica presa ao corpo, por cima do pano, inteira como no parado do T2. A capa continua vindo depois do corpo: junto no ombro, até 5 quadros depois na barra. O resto igual.",
-   "sentir": "O pano tem peso: o corpo mexe e a capa vem depois.",
-   "quem": "T5 (o efeito)"
-  },
-  {
    "n": "E5",
    "titulo": "O inimigo 1: o braço fazendo o movimento do golpe (versão 3, escolha um)",
    "midias": [
@@ -39,20 +25,6 @@
    "e": "Você disse que a B era melhor, mas que ele tinha que fazer o movimento do braço. A causa: o golpe tinha só 2 desenhos pro braço ir do alto até a frente, e o braço pulava. Agora o boneco desenha 6 desenhos nesse caminho, no mesmo tempo (o golpe chega no mesmo instante), com o fim da B que você escolheu. B1: o braço passa por cima da cabeça. B2: o arco mais baixo, mais direto pra frente. Na foto, cada linha mostra o caminho do braço desenho por desenho; na de cima, a B de antes, em que ele pula. Escreva embaixo qual fica: B1 ou B2.",
    "sentir": "Que o inimigo gira o braço de verdade pra dar o golpe.",
    "quem": "T1 (o corpo)"
-  },
-  {
-   "n": "T5-3",
-   "titulo": "O golpe de cajado (versão 3: bate de cima pra baixo)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_3_cajado_v3.mp4",
-     "capa": "midia/estudo/t5_3_cajado_v3_capa.jpg"
-    }
-   ],
-   "e": "A sua nota da versão 2 (3 de 5): a C é a melhor, mas precisa ser mais trabalhada. a) o golpe de cajado do laboratório. b) a versão 2 (a C que você escolheu). c) a nova: o braço inteiro desce a partir do ombro e o cajado bate de cima pra baixo, em cima do inimigo, e passa um pouco do ponto; na versão 2 ele parava reto, apontado. O peso é o do golpe pesado (a pausa e o tremor maiores), o rastro vai até depois da batida, e na cabeça do cajado sai o acerto surdo: um anel que abre, lascas e poeira, sem faísca. A volta é a da espada, sem a tremida do fim. Duas vezes: na velocidade do jogo e depois devagar. O que ainda está fraco: o inimigo quase não sente (só recua um pouco); o clarão do golpe pesado cobre a tela inteira por um instante.",
-   "sentir": "O cajado cai pesado em cima dele.",
-   "quem": "T5 (o efeito)"
   }
  ]
 }
