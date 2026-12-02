@@ -351,5 +351,47 @@
   "sentir": "Que o golpe do inimigo dói.",
   "quem": "T1 (o peso do motor; o desenho do Retro Diffusion)",
   "custo": "nenhum a mais"
+ },
+ {
+  "n": 18,
+  "titulo": "O golpe de cajado com o rastro",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t5_3_cajado_v6.mp4",
+    "capa": "midia/galeria/t5_3_cajado_v6_capa.jpg"
+   }
+  ],
+  "e": "A sua nota da versão 5 (3 de 5): a B ficou muito mais perto. a) a B como estava (o desenho do Retro Diffusion). b) a nova: a mesma B, segurando um pouco mais no alto antes do golpe, e com o meu rastro liso no arco da descida: a cabeça do cajado sai de trás, passa por cima da cabeça dele e bate na frente; o rastro cobre esse salto entre os desenhos. O peso e o acerto surdo continuam. Duas vezes: na velocidade do jogo e depois devagar. Sem gasto novo. O que ainda está fraco: o golpe ainda termina reto, na altura da cintura; o rastro faz uma curva em S, porque as mãos vão pra baixo enquanto o cajado gira. Sua nota (2/12): 5 de 5; as duas opções aprovadas, a A e a B.",
+  "sentir": "O cajado cai pesado, com os dois braços.",
+  "quem": "T5 (o efeito)"
+ },
+ {
+  "n": 19,
+  "titulo": "A névoa do chefe",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t5_6_nevoa.mp4",
+    "capa": "midia/galeria/t5_6_nevoa_capa.jpg"
+   }
+  ],
+  "e": "O tema da segunda (07/12), feito antes. a) a de 01/12. b) a nova. A de 01/12 só mudava a cada 3 quadros e andava 4 pixels de uma vez (dá pra ver o tranco), em duas camadas que só deslizavam reto, com 3 tons e uma borda em escada. A nova anda todo quadro, de pixel em pixel. São três camadas em 6 tons; cada uma faz uma curva lenta, vai e volta, e fica mais forte e mais fraca, como quem respira. A borda some aos poucos. As brasas saem paradas e vão de um lado pro outro mais quanto mais alto. Tudo fecha uma volta de 16 segundos, pra rodar no jogo sem emenda. O que ainda está fraco: de longe ela ainda parece faixas deitadas; os fiapos não se enrolam. Sua nota (2/12): 5 de 5, Amei; a B ficou sem defeito.",
+  "sentir": "Ali tem coisa grande; a névoa está viva.",
+  "quem": "T5 (o efeito)"
+ },
+ {
+  "n": 20,
+  "titulo": "O respiro da Marika, com o cabelo e a fita",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t5_7_marika_v3.mp4",
+    "capa": "midia/galeria/t5_7_marika_v3_capa.jpg"
+   }
+  ],
+  "e": "A sua nota da versão 2 (3 de 5): ficou muito mais perto. a) ela inteira; b) de perto. Agora o movimento desce pela trança como uma onda: ela faz uma curva em S, e a ponta chega quase 1 segundo depois do corpo, indo uns 8 pixels pra cada lado. O cabelo do lado da cabeça vai junto com a trança, como uma corrente só. A cabeça vai um pouco pro lado (1 grau) com o respiro, um pouco depois dele. A fita do laço e as mechas do lado do rosto continuam vindo depois. O rosto (a boca e os olhos) nunca anda solto. Por código, sem desenho novo. O que ainda está fraco: ela ainda não pisca (o piscar é do T1); a trança não gira em volta de si. Sua nota (2/12): 5 de 5, Amei; maravilhoso.",
+  "sentir": "Que ela está viva, esperando.",
+  "quem": "T5 (o efeito)"
  }
 ]
