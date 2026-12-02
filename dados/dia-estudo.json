@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-3",
+   "titulo": "O golpe de cajado (versão 4: seguro como porrete)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_3_cajado_v4.mp4",
+     "capa": "midia/estudo/t5_3_cajado_v4_capa.jpg"
+    }
+   ],
+   "e": "A sua nota da versão 3 (3 de 5): o braço ainda ficava estranho no golpe. A causa: a mão ficava no meio do cajado. Na preparação a mão ficava na frente do rosto, com metade do cajado do lado do inimigo, e na batida o resto passava por trás do corpo. a) a versão 2. b) a versão 3 (a C da nota). c) a nova: ele segura perto da ponta de baixo, como um porrete; ergue o cajado inteiro acima da cabeça, desce num arco grande, a cabeça do cajado bate no inimigo e vai até perto do chão. O resto como na versão 3: o peso pesado, o rastro, o acerto surdo e a volta sem tremida. Duas vezes: na velocidade do jogo e depois devagar. O que ainda está fraco: o rastro ficou grande, do tamanho do cajado; o inimigo quase não sente.",
+   "sentir": "O cajado cai pesado, com o corpo inteiro.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "T2-4",
    "titulo": "As duas espadas, refeitas (versão 1)",
    "midias": [
