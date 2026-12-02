@@ -293,5 +293,19 @@
   "e": "Você disse na versão 2: o parado de hoje no jogo está melhor, mas pode ser melhorado. Então a versão 3 parte dele. O Retro Diffusion fez 8 desenhos do parado, mas o jogo só usa 3 (a). E ele redesenha tudo a cada desenho: a roupa muda de um pro outro. b: os 8 desenhos, no ritmo certo, sem mexer em nada (só mais desenhos). c: o movimento dos 8 desenhos, mas a roupa vem toda do primeiro desenho, só levada pelo movimento, com quadros no meio (24 por segundo): nada muda à toa. O que ainda está fraco na c: ela só leva o que existe no primeiro desenho (as pontas da capa que aparecem em alguns desenhos não aparecem). Sua nota (2/12): 5 de 5, Amei; \"parece que ele está vivo\". O jeito foi passado aos outros terminais.",
   "sentir": "Que ele está vivo e pronto pra luta, sem a roupa mudar à toa.",
   "quem": "T2 (o desenho)"
+ },
+ {
+  "n": 14,
+  "titulo": "O parado vivo com as armas (fluido)",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t2_2v2_armas.mp4",
+    "capa": "midia/galeria/t2_2v2_armas_capa.jpg"
+   }
+  ],
+  "e": "Você disse na versão 1: está muito bom, mas parece um pouco travado, como se eles começassem um movimento e parassem no meio. A causa: os desenhos do Retro Diffusion não andam por igual. A espada anda bem nos 3 primeiros desenhos e quase para nos 3 últimos; o machado para em 3 desenhos e depois dá um pulo. Como cada desenho durava o mesmo tempo, o corpo andava, parava e andava de novo. Na versão 2 o tempo segue o caminho que o corpo fez, e o caminho virou uma volta lisa, como uma respiração: sem paradas e sem pulos. A espada sobe e desce sem tranco (só fica mais lenta nas pontas, na hora de virar). Sua nota (2/12): 5 de 5, Amei; falta a lança ter mais movimento (vem aí).",
+  "sentir": "Que ele respira sem parar no meio do movimento.",
+  "quem": "T2 (o desenho)"
  }
 ]

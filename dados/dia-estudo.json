@@ -27,20 +27,6 @@
    "quem": "T1 (o corpo; o jeito vivo da T2)"
   },
   {
-   "n": "T2-2",
-   "titulo": "O parado vivo com as armas (versão 2: fluida)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_2v2_armas.mp4",
-     "capa": "midia/estudo/t2_2v2_armas_capa.jpg"
-    }
-   ],
-   "e": "Você disse na versão 1: está muito bom, mas parece um pouco travado, como se eles começassem um movimento e parassem no meio. A causa: os desenhos do Retro Diffusion não andam por igual. A espada anda bem nos 3 primeiros desenhos e quase para nos 3 últimos; o machado para em 3 desenhos e depois dá um pulo. Como cada desenho durava o mesmo tempo, o corpo andava, parava e andava de novo. Na versão 2 o tempo segue o caminho que o corpo fez, e o caminho virou uma volta lisa, como uma respiração: sem paradas e sem pulos. A espada sobe e desce sem tranco (só fica mais lenta nas pontas, na hora de virar).",
-   "sentir": "Que ele respira sem parar no meio do movimento.",
-   "quem": "T2 (o desenho)"
-  },
-  {
    "n": "T5-3",
    "titulo": "O golpe de cajado (versão 2: o cajado que bate)",
    "midias": [
