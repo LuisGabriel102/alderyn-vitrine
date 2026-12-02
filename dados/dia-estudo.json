@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-3",
+   "titulo": "O golpe de cajado (versão 2: o cajado que bate)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_3_cajado_v2.mp4",
+     "capa": "midia/estudo/t5_3_cajado_v2_capa.jpg"
+    }
+   ],
+   "e": "A sua nota da versão 1 (4 de 5): o rastro passou. A lança e as duas espadas o T1 está refazendo (o corpo é dele); eu ponho o rastro em cima quando chegarem. O cajado ficou comigo. a) o golpe de cajado do laboratório, com o rastro desenhado. b) o mesmo com o meu rastro da versão 1. c) o novo: o cajado no movimento da E2 de espada que você aprovou (o jeito M2: o corpo leva, a mão vem depois, a arma por último, o braço reto e o fim firme). Ele sobe por trás do ombro, passa por cima e bate na frente, em vez de empurrar reto. Por cima, o rastro liso. Duas vezes: na velocidade do jogo e depois devagar. Tudo por código, sem o Retro Diffusion. O que ainda está fraco: no impacto o cajado termina reto, apontado pro inimigo, como a espada da E2; um cajado talvez devesse bater mais pra baixo.",
+   "sentir": "O cajado bate de cima, com o corpo inteiro.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "T5-4",
    "titulo": "O aparo: a faísca e o clarão (versão 1)",
    "midias": [
