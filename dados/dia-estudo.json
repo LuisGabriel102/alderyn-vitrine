@@ -6,25 +6,19 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
-   "n": "E2",
-   "titulo": "O golpe de espada: a mão firme no fim, três jeitos (escolha um)",
+   "n": "E5",
+   "titulo": "O inimigo 1 pelo jeito vivo da T2 (versão 1)",
    "midias": [
     {
-     "tipo": "imagem",
-     "src": "midia/estudo/e2_maos.jpg",
-     "alt": "O fim do golpe ampliado, em quatro linhas: a C de antes, em que a espada cai, e os três jeitos de mão firme",
-     "rotulo": "O fim do golpe, ampliado: a C de antes e os três jeitos"
-    },
-    {
      "tipo": "video",
-     "src": "midia/estudo/e2_maos_firmes.mp4",
-     "capa": "midia/estudo/e2_maos_firmes_capa.jpg",
-     "rotulo": "O vídeo de perto: os quatro, com o nome escrito"
+     "src": "midia/estudo/e5_inimigo1_vivo.mp4",
+     "capa": "midia/estudo/e5_inimigo1_vivo_capa.jpg",
+     "rotulo": "De perto: o inimigo 1 de hoje e o vivo, com o nome escrito"
     }
    ],
-   "e": "Você disse que a mão no final do ataque ficava mole demais. A causa: depois do golpe a mão ia mais pra baixo do que no impacto, e a espada caía, pendendo. Agora a mão fica firme, em três jeitos (todos na volta normal, sem a tremida): M1, o punho travado (a espada desce só junto com o braço); M2, a espada apontada (a mão fica igual ao momento do golpe, reta pro inimigo); M3, a espada sobe um pouco (o pulso levanta a espada, firme). Na foto, cada linha é um jeito; a primeira é a C de antes. Escreva embaixo qual fica: M1, M2 ou M3.",
-   "sentir": "Que a mão segura a espada com força até o fim.",
-   "quem": "T1 (o corpo)"
+   "e": "Aprendi o segredo da T2 e usei no inimigo 1, que hoje troca de desenho só 10 vezes por segundo. O jeito vivo pega os desenhos que já existem, vê como cada ponto se move de um pro outro e cria 2 desenhos no meio de cada dois, levando os mesmos pixels (nada muda à toa). O tempo é o mesmo do jogo: o golpe chega no mesmo instante. Medido: no parado, o pixel que treme caiu de 16,5% pra 7%; no golpe, de 10 pra 30 desenhos por segundo, e o maior pulo de um desenho pro outro caiu de 8,9 pra 5,7 pixels. O vídeo: o parado, a preparação e o golpe; à esquerda, hoje; à direita, o vivo. Sobre o golpe de espada (a E2): o M2, que você escolheu, fica. A próxima: a lança e as duas espadas, que você pediu pra refazer.",
+   "sentir": "Que o inimigo está vivo e se move liso, sem tremer.",
+   "quem": "T1 (o corpo; o jeito vivo da T2)"
   }
  ]
 }
