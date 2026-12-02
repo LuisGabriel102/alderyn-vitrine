@@ -2,7 +2,7 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "Hoje o laboratório se montou. A estreia: a Marika como ela está hoje no jogo, parada (ela ganha vida no dia 5), e os primeiros testes da magia, que é o tema de amanhã. Novo em 2/12, à tarde: cinco rostos da Marika, lá embaixo (a 1 é o rosto de hoje, no A que você escolheu).",
+ "abertura": "Hoje o laboratório se montou. A estreia: a Marika como ela está hoje no jogo, parada (ela ganha vida no dia 5), e os primeiros testes da magia, que é o tema de amanhã. Novo em 2/12, à tarde: cinco rostos da Marika, lá embaixo (a 1 é o rosto de hoje, no A que você escolheu). E na peça 6, os cinco rostos de humor no rosto 5.",
  "pecas": [
   {
    "n": 1,
@@ -83,6 +83,46 @@
    "e": "A magia chegando no inimigo. a: um clarão branco, as faíscas quicam no chão; b: uma onda corre deitada no chão; c: o fogo sobe do chão debaixo dele; d: um clarão curto e a cinza sobe devagar.",
    "sentir": "Que acertou de verdade.",
    "quem": "T5 (os efeitos, por código)"
+  },
+  {
+   "n": 6,
+   "titulo": "A Marika: cinco rostos, no rosto 5",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_r5_calma.jpg",
+     "alt": "A Marika: a calma",
+     "rotulo": "A calma"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_r5_sorriso.jpg",
+     "alt": "A Marika: o sorriso",
+     "rotulo": "O sorriso"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_r5_surpresa.jpg",
+     "alt": "A Marika: a surpresa",
+     "rotulo": "A surpresa"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_r5_cansaco.jpg",
+     "alt": "A Marika: o cansaço",
+     "rotulo": "O cansaço"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_r5_raiva.jpg",
+     "alt": "A Marika: a raiva",
+     "rotulo": "A raiva"
+    }
+   ],
+   "e": "O rosto 5 que você escolheu, no mesmo retrato; só a cara muda: a calma, o sorriso, a surpresa, o cansaço e a raiva. Os olhos claros e brilhantes, com um pouco dos círculos.",
+   "sentir": "Que é sempre ela, em cinco jeitos de estar.",
+   "quem": "T2 (na OpenAI, a partir do rosto 5; os círculos por código)",
+   "custo": "US$ 1,20"
   }
  ],
  "ab": {
