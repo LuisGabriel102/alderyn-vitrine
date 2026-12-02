@@ -246,5 +246,24 @@
   "sentir": "Que o que morre vira cinza e brasa aos poucos, e a brasa vem pra você.",
   "quem": "T5 (o efeito)",
   "n": 10
+ },
+ {
+  "n": 11,
+  "titulo": "A Centelha chegando no herói e a fogueira",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t5_2_centelha.mp4",
+    "capa": "midia/galeria/t5_2_centelha_capa.jpg"
+   },
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t5_2_fogueira.mp4",
+    "capa": "midia/galeria/t5_2_fogueira_capa.jpg"
+   }
+  ],
+  "e": "Dois vídeos. No primeiro, a Centelha. a) hoje no jogo: ele pega o rastro e o rastro some de uma vez, sem nada no ar. b) a de 01/12: as Centelhas iam até ele freando, quase paradas no fim. c) a nova: saltam do rastro pra todo lado, o ar freia, e antes de pararem viram e voam em curva pra dentro dele, cada vez mais rápido. O rastro apaga junto, a cada uma que sai. No segundo, a fogueira de perto. a) hoje: o fogo troca entre 3 desenhos a cada 18 quadros e as faíscas pulam de lugar. b) a de 01/12, com a luz que salta a cada 4 quadros. c) a nova: o fogo é feito por código, com as cores e o tamanho do desenho do jogo, e sobe sem parar; as faíscas saem rápido e o ar freia; a luz respira. O que ainda está fraco: a luz no herói quando as Centelhas entram é forte e apaga o rosto dele; a fogueira nova é um pouco mais estreita que a de hoje. Sua nota (2/12): 5 de 5, Amei; a fogueira C ficou muito boa; o T5 vai juntar a C e a B.",
+  "sentir": "Que o fogo está vivo e que o que era seu volta pra você.",
+  "quem": "T5 (o efeito)"
  }
 ]
