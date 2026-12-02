@@ -28,32 +28,19 @@
    "custo": "US$ 4,25 (os 18 inimigos)"
   },
   {
-   "n": "T2-5",
-   "titulo": "A lança, refeita (versão 4: a lança fica lá na frente)",
+   "n": "T2-6",
+   "titulo": "A lança: quatro ataques novos (versão 1)",
    "midias": [
     {
      "tipo": "video",
-     "src": "midia/estudo/t2_5v4_lanca.mp4",
-     "capa": "midia/estudo/t2_5v4_lanca_capa.jpg"
+     "src": "midia/estudo/t2_6_lanca.mp4",
+     "capa": "midia/estudo/t2_6_lanca_capa.jpg"
     }
    ],
-   "e": "Você deu 3 na versão 3 (ficou melhor) e liberou mais Retro Diffusion na lança. O que fiz: 1) o Retro Diffusion redesenhou a pose da estocada inteira (o corpo lá na frente, o braço de trás pra frente, a lança disparada) como um desenho só e limpo; 2) o tempo: na versão 3 a lança chegava e já voltava, rápido demais pro olho pegar o fim do golpe; agora o empurrão leva mais tempo e a lança fica lá na frente o dobro do tempo antes de voltar. Também pedi ao Retro Diffusion a volta dele pra guarda, mas ele trocou a roupa de novo (o cabelo e a túnica escuros): ficou de fora. No vídeo: a) o golpe do T6, b) a versão 3, c) a versão 4. Custo: US$ 0,43 (o desenho limpo e a volta que não serviu).",
-   "sentir": "Que a estocada termina: a lança chega e fica lá.",
-   "quem": "T2 (o desenho)"
-  },
-  {
-   "n": "T2-4",
-   "titulo": "As duas espadas, refeitas (versão 4: só duas mãos)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_4v4_duas.mp4",
-     "capa": "midia/estudo/t2_4v4_duas_capa.jpg"
-    }
-   ],
-   "e": "Você deu 1 na versão 3 e viu: o cara tem 3 mãos. Era isso mesmo. No desenho do jogo, a mão de trás fica na frente do peito, perto do queixo; eu pus o braço de trás erguido e deixei o braço do peito no lugar. Na versão 4, o peito mostra a túnica livre (do desenho das duas espadas) e ele tem só as duas mãos, uma em cada espada. O resto é igual à versão 3: o corpo e a cabeça do jogo, a espada do jogo presa em cada mão, todo quadro calculado, o X na frente dele. No vídeo: a) o golpe do T6, b) a versão 2, c) a versão 4. Sem custo.",
-   "sentir": "Que é o herói do jogo, com uma espada em cada mão, e as duas atacam.",
-   "quem": "T2 (o desenho)"
+   "e": "Você deu 4 na lança (versão 4) e pediu mais ataques pelo Retro Diffusion. O Retro Diffusion desenhou as poses: ele com a lança no alto, embaixo, atrás e acima da cabeça, com a roupa igual em todas. O código faz o resto: tira a lança do desenho e põe de volta como peça solta, presa na mão. Assim a lança gira lisa entre uma pose e outra, sem saltos, e trocar de lança fica de graça (outra lança entra no lugar sem desenho novo). No vídeo, os quatro, na velocidade do jogo e depois devagar: a) golpe de lado: ele leva a lança pra trás, de costas, e ela passa por cima num arco largo até embaixo, na frente; b) batida de cima: ergue a lança deitada acima da cabeça e bate no chão; c) três estocadas: uma curta, uma média e a longa; d) giro e estocada: gira a lança acima da cabeça, de frente pra você (ela fica curta e passa pro outro lado), e termina na estocada longa. O que ainda está fraco: entre duas poses muito diferentes, o corpo se mistura em pontos por 2 ou 3 quadros; na pose de costas, o cabelo foi pintado por código.",
+   "sentir": "Que cada golpe de lança tem um jeito próprio e pesa.",
+   "quem": "T2 (o desenho; as poses do Retro Diffusion)",
+   "custo": "US$ 1,26 (Retro Diffusion: 7 poses, uma refeita)"
   }
  ]
 }
