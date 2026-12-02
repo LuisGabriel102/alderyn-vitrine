@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-4",
+   "titulo": "As duas espadas, refeitas (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_4_duas.mp4",
+     "capa": "midia/estudo/t2_4_duas_capa.jpg"
+    }
+   ],
+   "e": "Você disse: a das duas espadas não aparece direito. No golpe que você viu (a), a segunda espada fica escondida atrás do corpo. Agora: 1) o desenho novo do herói tem uma espada em cada mão, e a de trás fica erguida acima do ombro, então as duas aparecem sempre; 2) o corte: ele ergue mais a espada de cima (segura um instante), corta em diagonal até o joelho com o rastro branco e volta; 3) no desenho do corte, o Retro Diffusion deixou a espada da frente de fora: ela foi reposta por código, inteira; 4) o tempo é o do documento do movimento (corte rápido: quase sem preparo). No fim do vídeo, a câmera lenta. Os desenhos das poses vieram do Retro Diffusion; o movimento e o tempo, do código. Custo das duas espadas: US$ 0,68.",
+   "sentir": "Que as duas espadas estão sempre à vista e o corte é rápido e forte.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "E5",
    "titulo": "O inimigo 1: o braço fazendo o movimento do golpe (versão 3, escolha um)",
    "midias": [
