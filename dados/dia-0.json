@@ -2,7 +2,7 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. As três peças da magia (5 de 5) e o rosto escolhido da Marika estão na Galeria (o link no alto da página). Ficam a peça 2, o boneco do mapa com os olhos brilhantes (depois da sua nota), e a peça 6, os cinco rostos de humor refeitos com o jeito dela.",
+ "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. As três peças da magia (5 de 5) e o rosto escolhido da Marika estão na Galeria (o link no alto da página). Ficam a peça 2, o boneco do mapa com os olhos brilhantes (depois da sua nota), e a peça 6, os cinco rostos de humor refeitos com o jeito dela. E nas peças 7 a 13, as sete poses que você pediu, uma por peça, pra você dar a nota de cada uma.",
  "pecas": [
   {
    "n": 2,
@@ -65,6 +65,118 @@
    "sentir": "Que ela está sempre no controle.",
    "quem": "T2 (na OpenAI, a partir do rosto 5; os círculos por código)",
    "custo": "US$ 1,20 (mais US$ 1,20 da primeira rodada, que saiu comum demais)"
+  },
+  {
+   "n": 7,
+   "titulo": "A Marika: o ombro",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_pose1.jpg",
+     "alt": "A Marika: o ombro",
+     "quadro": true
+    }
+   ],
+   "e": "O vestido caiu de um ombro; ela olha por cima dele, com meio sorriso.",
+   "sentir": "Que ela está sempre no controle.",
+   "quem": "T2 (na OpenAI, a partir do rosto 5)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 8,
+   "titulo": "A Marika: a gola aberta",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_pose2.jpg",
+     "alt": "A Marika: a gola aberta",
+     "quadro": true
+    }
+   ],
+   "e": "A gola aberta, com o decote moderado; ela passa o dedo na borda da gola, olhando por baixo dos cílios.",
+   "sentir": "Que ela está sempre no controle.",
+   "quem": "T2 (na OpenAI, a partir do rosto 5)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 9,
+   "titulo": "A Marika: a escada",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_pose3.jpg",
+     "alt": "A Marika: a escada",
+     "quadro": true
+    }
+   ],
+   "e": "Subindo uma escada de pedra, o vestido aberto do lado mostra a perna até a coxa; ela olha para trás.",
+   "sentir": "Que ela está sempre no controle.",
+   "quem": "T2 (na OpenAI, a partir do rosto 5)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 10,
+   "titulo": "A Marika: o divã",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_pose4.jpg",
+     "alt": "A Marika: o divã",
+     "quadro": true
+    }
+   ],
+   "e": "Deitada de lado num divã, de vestido, com a cabeça na mão e os olhos meio fechados.",
+   "sentir": "Que ela está sempre no controle.",
+   "quem": "T2 (na OpenAI, a partir do rosto 5)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 11,
+   "titulo": "A Marika: o vestido de festa",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_pose5.jpg",
+     "alt": "A Marika: o vestido de festa",
+     "quadro": true
+    }
+   ],
+   "e": "O vestido de festa justo e sem costas, vista de trás, olhando por cima do ombro.",
+   "sentir": "Que ela está sempre no controle.",
+   "quem": "T2 (na OpenAI, a partir do rosto 5)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 12,
+   "titulo": "A Marika: a beira da mesa",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_pose6.jpg",
+     "alt": "A Marika: a beira da mesa",
+     "quadro": true
+    }
+   ],
+   "e": "Sentada na beira de uma mesa, o corpo para a frente, com a sobrancelha erguida.",
+   "sentir": "Que ela está sempre no controle.",
+   "quem": "T2 (na OpenAI, a partir do rosto 5)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 13,
+   "titulo": "A Marika: o roupão, de manhã",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_pose7.jpg",
+     "alt": "A Marika: o roupão, de manhã",
+     "quadro": true
+    }
+   ],
+   "e": "O roupão de seda fechado, o cabelo solto, com uma xícara perto da janela, de manhã.",
+   "sentir": "Que ela está sempre no controle.",
+   "quem": "T2 (na OpenAI, a partir do rosto 5)",
+   "custo": "US$ 0,24"
   }
  ],
  "ousada": null,
