@@ -307,5 +307,33 @@
   "e": "Você disse na versão 1: está muito bom, mas parece um pouco travado, como se eles começassem um movimento e parassem no meio. A causa: os desenhos do Retro Diffusion não andam por igual. A espada anda bem nos 3 primeiros desenhos e quase para nos 3 últimos; o machado para em 3 desenhos e depois dá um pulo. Como cada desenho durava o mesmo tempo, o corpo andava, parava e andava de novo. Na versão 2 o tempo segue o caminho que o corpo fez, e o caminho virou uma volta lisa, como uma respiração: sem paradas e sem pulos. A espada sobe e desce sem tranco (só fica mais lenta nas pontas, na hora de virar). Sua nota (2/12): 5 de 5, Amei; falta a lança ter mais movimento (vem aí).",
   "sentir": "Que ele respira sem parar no meio do movimento.",
   "quem": "T2 (o desenho)"
+ },
+ {
+  "n": 15,
+  "titulo": "A capa que vem depois do corpo",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t5_5_capa.mp4",
+    "capa": "midia/galeria/t5_5_capa_capa.jpg"
+   }
+  ],
+  "e": "No parado vivo do T2, o que você deu 5. a) o parado do T2 como você aprovou. b) o mesmo, com a capa vindo depois: no ombro ela anda junto com o corpo; descendo, cada parte chega um pouco depois, até 5 quadros na barra, e a barra vai um pouco mais longe. É o pano que vem depois do corpo. O resto do corpo é igual e não entra nenhuma cor nova. O cabelo desse desenho é curto e preso à cabeça; pôr o cabelo pra vir depois só o soltaria da cabeça, então ficou como está. O que ainda está fraco: a mudança é pequena (a barra anda uns 4 pixels e meio em vez de 3); com mais demora, abrem furinhos entre as tiras. Sua nota (2/12): 5 de 5; a opção B ficou muito boa; cuidado: o pano quase cobre a peça do ombro (passado ao T5).",
+  "sentir": "O pano tem peso: o corpo mexe e a capa vem depois.",
+  "quem": "T5 (o efeito)"
+ },
+ {
+  "n": 16,
+  "titulo": "A lança com mais movimento",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t2_3_lanca.mp4",
+    "capa": "midia/galeria/t2_3_lanca_capa.jpg"
+   }
+  ],
+  "e": "Você disse na T2-2: só falta o da lança ter mais movimento. Nos 7 desenhos do parado da lança, ela está reta e deitada em todos, e o corpo quase não sai do lugar (menos de 1 pixel): não tinha movimento pra seguir. Então: 1) o corpo respira mais (o movimento liso dos desenhos, 2 vezes na b e 3 vezes na c); 2) a lança anda inteira e reta junto com a mão da frente, e a ponta sobe e desce um pouco, logo depois do corpo; 3) a lança passa na frente do corpo: quando ela sobe, o pedaço do corpo que estava atrás dela é preenchido com as cores do próprio desenho. Sua nota (2/12): 5 de 5, Amei; a opção C (muito mais) ficou sem defeito.",
+  "sentir": "Que ele respira com a lança pronta, sem a lança ficar parada.",
+  "quem": "T2 (o desenho)"
  }
 ]
