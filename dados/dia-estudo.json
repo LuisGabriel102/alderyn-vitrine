@@ -78,18 +78,18 @@
   },
   {
    "n": "T2-4",
-   "titulo": "As duas espadas (versão 6: o mesmo golpe, devagar e com o nome de cada passo)",
+   "titulo": "As duas espadas (versão 7: as 3 poses com a mesma roupa)",
    "midias": [
     {
      "tipo": "video",
-     "src": "midia/estudo/t2_4v6_duas.mp4",
-     "capa": "midia/estudo/t2_4v6_duas_capa.jpg"
+     "src": "midia/estudo/t2_4v7_duas.mp4",
+     "capa": "midia/estudo/t2_4v7_duas_capa.jpg"
     }
    ],
-   "e": "Você escreveu que o vídeo da versão 5 era rápido demais. Agora o vídeo tem 28 segundos, um golpe só, grande, e o nome de cada passo escrito embaixo. Primeiro as 3 poses paradas: 1. a guarda (a espada de trás erguida); 2. o corte (a espada de trás desce); 3. o X (as duas na frente dele). Depois o golpe devagar, 6 vezes mais lento, passo a passo. Depois na velocidade do jogo, 3 vezes seguidas. No fim, b) a mesma animação com uma espada e uma faca (a faca na mão de trás), sem desenho novo: é assim que a troca de arma vai funcionar. Uma espada em cada mão; as espadas são as do jogo, por cima do corpo desenhado pelo Retro Diffusion. O corpo agora troca de pose sem os pontos, como na lança versão 2. O que ainda está fraco: as espadas do jogo são mais finas que as do Retro Diffusion; na troca de pose, o corpo estica um pouco por um quadro.",
+   "e": "Você deu 3 na versão 6 e escreveu que ainda estava muito estranho. O que estava errado: as 3 poses do Retro Diffusion não combinavam. No corte aparecia um capuz cinza nele, e no X ficava maior, com outra capa e a cabeça diferente; a cada passo o herói mudava de roupa e de tamanho. Agora o Retro Diffusion desenhou de novo o corte e o X a partir da guarda, com a mesma roupa, o mesmo tamanho e a mesma cabeça. E na volta pra guarda a espada de trás sobe por trás da cabeça (antes ela passava na frente do rosto). O vídeo é o mesmo jeito da versão 6: as 3 poses paradas, o golpe devagar com o nome de cada passo, na velocidade do jogo 3 vezes, e no fim b) espada e faca. O que ainda está fraco: as espadas do jogo são mais finas que as do Retro Diffusion; no X, a espada da frente quase não se mexe (quem forma o X é a de trás, que sobe).",
    "sentir": "Que ele ataca com as duas mãos, e que dá pra trocar cada espada.",
    "quem": "T2 (o desenho; as poses do Retro Diffusion; as espadas do jogo)",
-   "custo": "nenhum a mais"
+   "custo": "US$ 0,72 (Retro Diffusion: 4 poses, 2 usadas)"
   }
  ]
 }
