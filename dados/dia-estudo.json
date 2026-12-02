@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-5",
+   "titulo": "A lança, refeita (versão 2: o passo à frente)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_5v2_lanca.mp4",
+     "capa": "midia/estudo/t2_5v2_lanca_capa.jpg"
+    }
+   ],
+   "e": "Você disse na versão 1: consegue deixar o golpe mais longo? parece que ele para na metade. A causa: ele não saía do lugar, então a ponta só andava uns 22 pixels. Na versão 2 ele dá um passo: o pé de trás fica preso no chão onde estava, o pé da frente vai pra frente, e o corpo de cima e a lança vão junto. Agora a ponta anda uns 41 pixels (quase o dobro), e a lança fica lá na frente um pouco mais no fim do golpe. Na volta, a troca do desenho da estocada pro da guarda não pula mais (os pixels de um e do outro se misturam por um instante). O quadro ficou mais largo pra ponta caber; no jogo, o passo pode vir do próprio motor (o herói já vai pra frente quando ataca). No vídeo: a) a versão 1, b) a versão 2. Sem custo.",
+   "sentir": "Que a estocada vai até o fim, longe, e não para no meio.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "E5",
    "titulo": "O golpe do inimigo 1 pelo Retro Diffusion, inteiro (versão 5, escolha um)",
    "midias": [
@@ -40,20 +54,6 @@
    "e": "A sua nota da versão 4 (3 de 5): a C ficou muito mais perto, só o braço estranho; você pediu o Retro Diffusion. Pedi duas tentativas (US$ 0,25 cada; a entrada foi o desenho do parado com o cajado). Nas duas ele segura o cajado com as duas mãos, ergue acima da cabeça e desce. a) a versão 4 (o porrete, por código). b) a tentativa 1 do RD. c) a tentativa 2. As duas montadas no tempo de um golpe do jogo, pose a pose, com o peso pesado e o acerto surdo onde a cabeça do cajado bate; duas vezes, a segunda devagar. O que ainda está fraco: nas duas o golpe termina reto, na altura da cintura, e não embaixo; a tentativa 2 tem um quadro com o cajado curto, visto de ponta; são só 8 desenhos, então a descida é um salto (na tentativa 1 o próprio RD desenhou um quadro tremido de movimento no meio).",
    "sentir": "Os braços certos, com o cajado pesado.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "T2-5",
-   "titulo": "A lança, refeita (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_5_lanca.mp4",
-     "capa": "midia/estudo/t2_5_lanca_capa.jpg"
-    }
-   ],
-   "e": "Você disse: a lança está muito ruim. No golpe que você viu (a), a lança passa na altura do rosto e quase não vai pra frente. Agora, a partir da guarda da lança que você aprovou (a T2-3): 1) ele puxa a lança pra trás e segura um instante; 2) a estocada: o joelho da frente pra frente, a perna de trás reta, o corpo pra frente e os dois braços pra frente, a lança reta na altura da cintura, sem subir; 3) para no acerto e volta à guarda. A ponta anda uns 22 pixels. O tempo é o do documento do movimento. No fim do vídeo, a câmera lenta. As duas primeiras tentativas de animação no Retro Diffusion trocaram a roupa dele (uma peça escura no peito no lugar da túnica) e uma virou pro outro lado: ficaram de fora. A pose da estocada veio de uma edição da guarda (a roupa certa); o puxar pra trás e a ida pra frente são do código. Custo da lança: US$ 0,68 (2 tentativas que não serviram e a edição).",
-   "sentir": "Que a estocada é reta, forte e vai pra frente, e a roupa dele não muda.",
-   "quem": "T2 (o desenho)"
   },
   {
    "n": "T2-4",
