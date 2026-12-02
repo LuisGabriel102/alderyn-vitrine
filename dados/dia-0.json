@@ -2,11 +2,11 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. Os cinco rostos da Marika (4 de 5), as três peças da magia e o rosto escolhido estão na Galeria (o link no alto da página). As sete poses ficaram guardadas para o jogo. Aqui ficam as peças 14 a 18: os personagens do jogo que você já conheceu, pra comparar com a Marika (os outros entram depois que você me disser até onde jogou).",
+ "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui (a Teoritta, o ferreiro e o vendedor, que você já avaliou, voltam só na comparação). Aqui ficam as peças 19 a 23: os personagens do caminho do círculo 1, pra comparar com a Marika. Logo entram o teste da Marika no jeito dos outros e o vendedor refeito no mapa.",
  "pecas": [
   {
-   "n": 14,
-   "titulo": "Os personagens do jogo: os retratos, lado a lado",
+   "n": 19,
+   "titulo": "Os retratos lado a lado, com todos do caminho do círculo 1",
    "midias": [
     {
      "tipo": "imagem",
@@ -31,103 +31,106 @@
     },
     {
      "tipo": "imagem",
-     "src": "midia/dia-0/cmp_marika_antes.png",
-     "alt": "A Marika, antes",
+     "src": "midia/dia-0/cmp_desanimado.png",
+     "alt": "O Desanimado",
      "quadro": true,
-     "rotulo": "A Marika, antes"
+     "rotulo": "O Desanimado"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_capitao.png",
+     "alt": "O Capitão",
+     "quadro": true,
+     "rotulo": "O Capitão"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_cacador.png",
+     "alt": "O Caçador Cansado",
+     "quadro": true,
+     "rotulo": "O Caçador Cansado"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_marika_antes.png",
+     "alt": "A Marika antiga",
+     "quadro": true,
+     "rotulo": "A Marika antiga"
     },
     {
      "tipo": "imagem",
      "src": "midia/dia-0/cmp_marika_agora.png",
-     "alt": "A Marika, agora",
+     "alt": "A Marika nova",
      "quadro": true,
-     "rotulo": "A Marika, agora"
+     "rotulo": "A Marika nova"
     }
    ],
-   "e": "Os retratos que estão no jogo, no mesmo tamanho, e a Marika de antes e a de agora (o rosto 5).",
+   "e": "Os retratos que estão no jogo, no mesmo tamanho, e a Marika antiga e a nova (o rosto 5). Os do caminho opcional ficaram de fora, pra não estragar: se você conheceu algum, me diga quem.",
    "sentir": "Que dá pra ver se a Marika segue o mesmo jeito de desenho dos outros.",
-   "quem": "T2 (o que já estava no jogo; a Marika de agora é a nova)",
+   "quem": "T2 (o que já estava no jogo; a Marika nova é a nova)",
    "custo": "nenhum"
   },
   {
-   "n": 15,
-   "titulo": "Os bonecos do mapa, lado a lado",
+   "n": 20,
+   "titulo": "Os bonecos do mapa lado a lado, com o nome de cada um",
    "midias": [
     {
      "tipo": "imagem",
      "src": "midia/dia-0/cmp_bonecos.png",
-     "alt": "Os bonecos do mapa: o herói, o ferreiro, o vendedor, a Marika antes e a Marika agora",
+     "alt": "Os bonecos do mapa: o herói, o ferreiro, o vendedor, a Marika antiga e a Marika nova",
      "quadro": true,
      "pixel": true
     }
    ],
-   "e": "De frente e parados, no mesmo tamanho do jogo (ampliados sem borrar): o herói, o ferreiro, o vendedor, a Marika de antes e a de agora.",
-   "sentir": "Que dá pra ver se a Marika segue o mesmo jeito de desenho dos outros.",
-   "quem": "T2 (o que já estava no jogo; a Marika de agora é a nova)",
+   "e": "De frente e parados, no tamanho do jogo (ampliados sem borrar), com o nome embaixo. A do lado da Marika nova é a Marika antiga.",
+   "sentir": "Que dá pra ver se todos seguem o mesmo jeito.",
+   "quem": "T2 (o que já estava no jogo)",
    "custo": "nenhum"
   },
   {
-   "n": 16,
-   "titulo": "A Teoritta, no começo",
+   "n": 21,
+   "titulo": "O Desanimado",
    "midias": [
     {
      "tipo": "imagem",
-     "src": "midia/dia-0/cmp_teoritta.png",
-     "alt": "A Teoritta, no começo",
+     "src": "midia/dia-0/cmp_desanimado.png",
+     "alt": "O Desanimado",
      "quadro": true
     }
    ],
-   "e": "O retrato que está no jogo.",
+   "e": "O retrato que está no jogo. O boneco do mapa dele no jogo ainda é do kit do RPG Maker: não dá pra mostrar aqui, e pode ser refeito no jeito do herói.",
    "sentir": "Que você reconhece quem é, de relance.",
    "quem": "T2 (já estava no jogo)",
    "custo": "nenhum"
   },
   {
-   "n": 17,
-   "titulo": "O ferreiro",
+   "n": 22,
+   "titulo": "O Capitão",
    "midias": [
     {
      "tipo": "imagem",
-     "src": "midia/dia-0/cmp_ferreiro.png",
-     "alt": "O ferreiro",
-     "quadro": true,
-     "rotulo": "O retrato"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_boneco_ferreiro.png",
-     "alt": "O boneco do mapa do ferreiro",
-     "quadro": true,
-     "rotulo": "O boneco do mapa",
-     "pixel": true
+     "src": "midia/dia-0/cmp_capitao.png",
+     "alt": "O Capitão",
+     "quadro": true
     }
    ],
-   "e": "O retrato e o boneco do mapa que estão no jogo.",
+   "e": "O retrato que está no jogo. O boneco do mapa dele no jogo ainda é do kit do RPG Maker: não dá pra mostrar aqui, e pode ser refeito no jeito do herói.",
    "sentir": "Que você reconhece quem é, de relance.",
    "quem": "T2 (já estava no jogo)",
    "custo": "nenhum"
   },
   {
-   "n": 18,
-   "titulo": "O vendedor",
+   "n": 23,
+   "titulo": "O Caçador Cansado",
    "midias": [
     {
      "tipo": "imagem",
-     "src": "midia/dia-0/cmp_vendedor.png",
-     "alt": "O vendedor",
-     "quadro": true,
-     "rotulo": "O retrato"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_boneco_vendedor.png",
-     "alt": "O boneco do mapa do vendedor",
-     "quadro": true,
-     "rotulo": "O boneco do mapa",
-     "pixel": true
+     "src": "midia/dia-0/cmp_cacador.png",
+     "alt": "O Caçador Cansado",
+     "quadro": true
     }
    ],
-   "e": "O retrato e o boneco do mapa que estão no jogo.",
+   "e": "O retrato que está no jogo. O boneco do mapa dele no jogo ainda é do kit do RPG Maker: não dá pra mostrar aqui, e pode ser refeito no jeito do herói.",
    "sentir": "Que você reconhece quem é, de relance.",
    "quem": "T2 (já estava no jogo)",
    "custo": "nenhum"
