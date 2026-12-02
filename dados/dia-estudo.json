@@ -93,18 +93,18 @@
   },
   {
    "n": "T2-4",
-   "titulo": "As duas espadas (versão 7: as 3 poses com a mesma roupa)",
+   "titulo": "As duas espadas, do zero (versão 8: 2 ataques e a defesa, tudo desenhado pelo Retro Diffusion)",
    "midias": [
     {
      "tipo": "video",
-     "src": "midia/estudo/t2_4v7_duas.mp4",
-     "capa": "midia/estudo/t2_4v7_duas_capa.jpg"
+     "src": "midia/estudo/t2_4v8_duas.mp4",
+     "capa": "midia/estudo/t2_4v8_duas_capa.jpg"
     }
    ],
-   "e": "Você deu 3 na versão 6 e escreveu que ainda estava muito estranho. O que estava errado: as 3 poses do Retro Diffusion não combinavam. No corte aparecia um capuz cinza nele, e no X ficava maior, com outra capa e a cabeça diferente; a cada passo o herói mudava de roupa e de tamanho. Agora o Retro Diffusion desenhou de novo o corte e o X a partir da guarda, com a mesma roupa, o mesmo tamanho e a mesma cabeça. E na volta pra guarda a espada de trás sobe por trás da cabeça (antes ela passava na frente do rosto). O vídeo é o mesmo jeito da versão 6: as 3 poses paradas, o golpe devagar com o nome de cada passo, na velocidade do jogo 3 vezes, e no fim b) espada e faca. O que ainda está fraco: as espadas do jogo são mais finas que as do Retro Diffusion; no X, a espada da frente quase não se mexe (quem forma o X é a de trás, que sobe).",
-   "sentir": "Que ele ataca com as duas mãos, e que dá pra trocar cada espada.",
-   "quem": "T2 (o desenho; as poses do Retro Diffusion; as espadas do jogo)",
-   "custo": "US$ 0,72 (Retro Diffusion: 4 poses, 2 usadas)"
+   "e": "Você deu 1 na versão 7 e pediu pra fazer do zero, com ataques e defesa. Como você escolheu: agora o Retro Diffusion desenha tudo, com as espadas dele e a mesma roupa em todas as poses; o código só põe cada pose no lugar (pelo pé de trás) e acerta as cores. São 3 animações: a) ataque 1, dois cortes: a espada de trás corta, ele ergue a da frente e corta até o chão; b) ataque 2, estocada dupla: abaixa e puxa as espadas, avança com as duas juntas e as duas formam um X; c) defesa: põe as duas espadas em X na frente do rosto, o golpe bate, ele é empurrado um passo e segura de novo. No vídeo, cada animação: primeiro as poses paradas com o nome embaixo, depois devagar (6 vezes), depois na velocidade do jogo, 3 vezes. Todo quadro do vídeo é um desenho do Retro Diffusion: o quadro do meio feito por código entortava as espadas, então a troca de uma pose pra outra é direta. O que ainda está fraco: com 4 ou 5 desenhos por animação, a troca é seca; pra ficar mais macio, dá pra pedir mais poses no meio (uns US$ 0,18 cada). Na pose de puxar as espadas pra trás, só uma espada aparece. Trocar de espada fica pra depois (precisa de desenho novo).",
+   "sentir": "Que ele luta de verdade com as duas espadas: ataca de dois jeitos e se defende.",
+   "quem": "T2 (as poses do Retro Diffusion; o código só monta)",
+   "custo": "US$ 1,08 (Retro Diffusion: 6 poses novas; o corte e o X vieram da versão 7)"
   }
  ]
 }
