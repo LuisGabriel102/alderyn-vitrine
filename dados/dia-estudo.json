@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-1",
+   "titulo": "O parado vivo (versão 2)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_1v2_parado.mp4",
+     "capa": "midia/estudo/t2_1v2_parado_capa.jpg"
+    }
+   ],
+   "e": "Você disse na versão 1: as armas estão boas, mas o parado está muito travado (o herói rodava inteiro, como uma estátua). Na versão 2, o mesmo jeito que você aprovou no braço (a malha que mistura os ossos, a b da T2-2), agora no corpo inteiro, a partir de um desenho só: os pés presos no chão; o peito sobe e desce com a respiração; o tronco balança de leve e a cabeça vem um pouco depois; os braços seguem com atraso, em onda (o ombro, a junta do meio, a mão), com as juntas em curva; a capa vem por último. a: o parado de hoje no jogo (3 desenhos trocados). b: a versão 1. c: a versão 2. O que ainda está fraco: o desenho de partida é o do rig (os braços mais baixos que os do parado do jogo); se você aprovar o movimento, faço no desenho do parado de verdade.",
+   "sentir": "Que ele está vivo e respirando, pronto pra luta, sem virar estátua.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "T5-2",
    "titulo": "A Centelha chegando no herói e a fogueira (versão 1)",
    "midias": [
@@ -44,41 +58,6 @@
    "e": "Você viu que, na versão 5, o braço ainda voltava no fim: depois do golpe, a mão voltava uns 9 pixels. Aqui estão quatro jeitos do fim do golpe, todos com o braço aberto até o fim (o começo do golpe é o mesmo nos quatro). A: o braço travado, parado lá na frente; só a espada desce um pouco. B: a alavanca, o braço aberto desce inteiro a partir do ombro, levando a espada. C: mais à frente, o corpo continua indo pra frente depois do golpe e a mão vai mais longe ainda. D: segura e volta, como o A, segura mais tempo e volta de uma vez, rápido. O vídeo mostra um golpe só (a página repete sozinha). Escreva embaixo qual fica: A, B, C ou D.",
    "sentir": "Que o braço chega longe e não volta antes da hora.",
    "quem": "T1 (o corpo)"
-  },
-  {
-   "n": "T2-2",
-   "titulo": "O braço que faz curva (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_2_curva.mp4",
-     "capa": "midia/estudo/t2_2_curva_capa.jpg"
-    }
-   ],
-   "e": "O mesmo braço do herói e o mesmo movimento, de dois jeitos. a) as peças duras (o jeito de hoje): o braço, o antebraço e a mão giram inteiros, e na junta do meio do braço sai um canto duro, com uma peça por cima da outra. b) a malha que mistura os ossos (o jeito do Spine e do DragonBones, que fazem os jogos 2D com osso; o ARAP do AnimatedDrawings, achado no GitHub, vai pelo mesmo caminho): cada ponto do desenho segue o osso mais perto, e perto da junta uma mistura dos dois, então a junta faz curva, como um braço de verdade. O pisca ficou igual nos dois. Próximo passo, se você aprovar: a perna e o tronco do mesmo jeito, e o braço inteiro do herói no golpe.",
-   "sentir": "Que o braço é de carne, não de peças.",
-   "quem": "T2 (o desenho)"
-  },
-  {
-   "n": "T2-1",
-   "titulo": "O giro que não treme (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_1_giro_espada.mp4",
-     "capa": "midia/estudo/t2_1_giro_espada_capa.jpg",
-     "rotulo": "A espada num golpe"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_1_giro_heroi.mp4",
-     "capa": "midia/estudo/t2_1_giro_heroi_capa.jpg",
-     "rotulo": "O herói balançando"
-    }
-   ],
-   "e": "Sete jeitos de girar o mesmo desenho, lado a lado. O que achei: o travado de hoje vem do giro preso em saltos (a espada só tem 32 posições prontas, e o braço só 16 na volta inteira): no golpe, a espada fica parada em 39% dos quadros e anda aos trancos. Girar em qualquer posição deixa a volta corrida, mas uns 2 a 3% dos pixels piscam. A ideia nova (g): o RotSprite livre com uma folga por pixel (o pixel só troca de cor quando a cor nova ganha com folga): sem quadro parado, a borda limpa, e o pisca cai até um quinto. Os três cortes (o jeito do spriterotator, achado no GitHub) não perdem pixel, mas deixam a borda da lâmina em escadinha. Próximo passo: o braço que dobra (a junta do meio do braço e o joelho em curva), pelo ARAP.",
-   "sentir": "Que o braço e a arma giram suaves, sem tremer e sem travar.",
-   "quem": "T2 (o desenho)"
   },
   {
    "n": "T5-1",
