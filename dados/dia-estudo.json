@@ -32,20 +32,6 @@
    "e": "Você deu 1 na versão 3 e viu: o cara tem 3 mãos. Era isso mesmo. No desenho do jogo, a mão de trás fica na frente do peito, perto do queixo; eu pus o braço de trás erguido e deixei o braço do peito no lugar. Na versão 4, o peito mostra a túnica livre (do desenho das duas espadas) e ele tem só as duas mãos, uma em cada espada. O resto é igual à versão 3: o corpo e a cabeça do jogo, a espada do jogo presa em cada mão, todo quadro calculado, o X na frente dele. No vídeo: a) o golpe do T6, b) a versão 2, c) a versão 4. Sem custo.",
    "sentir": "Que é o herói do jogo, com uma espada em cada mão, e as duas atacam.",
    "quem": "T2 (o desenho)"
-  },
-  {
-   "n": "T5-7",
-   "titulo": "O respiro da Marika, com o cabelo e a fita (versão 3: a trança em onda)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_7_marika_v3.mp4",
-     "capa": "midia/estudo/t5_7_marika_v3_capa.jpg"
-    }
-   ],
-   "e": "A sua nota da versão 2 (3 de 5): ficou muito mais perto. a) ela inteira; b) de perto. Agora o movimento desce pela trança como uma onda: ela faz uma curva em S, e a ponta chega quase 1 segundo depois do corpo, indo uns 8 pixels pra cada lado. O cabelo do lado da cabeça vai junto com a trança, como uma corrente só. A cabeça vai um pouco pro lado (1 grau) com o respiro, um pouco depois dele. A fita do laço e as mechas do lado do rosto continuam vindo depois. O rosto (a boca e os olhos) nunca anda solto. Por código, sem desenho novo. O que ainda está fraco: ela ainda não pisca (o piscar é do T1); a trança não gira em volta de si.",
-   "sentir": "Que ela está viva, esperando.",
-   "quem": "T5 (o efeito)"
   }
  ]
 }
