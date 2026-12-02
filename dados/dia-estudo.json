@@ -6,6 +6,34 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E4",
+   "titulo": "A defesa do herói com o corpo (versão 3: as poses do Retro Diffusion)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e4_defesa_rd.mp4",
+     "capa": "midia/estudo/e4_defesa_rd_capa.jpg",
+     "rotulo": "O vídeo: à esquerda a defesa de hoje, à direita a nova, com o peso"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e4_rd_poses.jpg",
+     "alt": "As 4 poses: a guarda, a espada no alto, o golpe chega, o recuo",
+     "rotulo": "As 4 poses, com o nome de cada uma"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e4_rd_passos.jpg",
+     "alt": "A defesa nova quadro a quadro",
+     "rotulo": "A defesa nova, quadro a quadro"
+    }
+   ],
+   "e": "Na versão 2 você deu nota 2 e pediu pra usar o Retro Diffusion pra animar ele recebendo o golpe. O Retro Diffusion desenhou 3 poses novas a partir da guarda com a espada: 1) a espada reta no alto, com as duas mãos; 2) o golpe chega e o corpo vai pra baixo, com as pernas bem abertas; 3) o recuo, um passo pra trás. O código fez o resto: o tempo, os quadros do meio (60 por segundo), a cabeça (o Retro Diffusion deixou o cabelo preto em 2 poses) e o tamanho (a pose do golpe veio maior; diminuí pra ficar igual às outras). O peso é o pesado da E5: a pausa, o tremor e o som. No vídeo, à esquerda está a defesa de hoje e à direita a nova. Na primeira foto estão as 4 poses com o nome. Escreva a nota e o que mudar.",
+   "sentir": "Que o golpe chega pesado e ele aguenta com o corpo inteiro.",
+   "quem": "T1 (o tempo e o peso; as poses do Retro Diffusion)",
+   "custo": "US$ 0,90 (5 pedidos no Retro Diffusion; a pose do golpe precisou de 3 tentativas)"
+  },
+  {
    "n": "T5-11",
    "titulo": "O aparo: a faísca e o clarão (versão 1)",
    "midias": [
@@ -18,34 +46,6 @@
    "e": "O tema do T5 de sexta (a defesa), feito antes. Hoje, quando você apara: a animação do jogo demora 5 quadros pra começar, o herói fica todo branco de uma vez, vem uma estrela branca enorme e depois bolas amarelas; fica aceso 27 quadros e a luz cai até 19% de um quadro pro outro. No vídeo, a luta de verdade (gravada dentro do jogo, o mesmo golpe nos três), primeiro na velocidade do jogo e depois 4 vezes mais devagar: a) hoje no jogo; b) o novo: as faíscas saem do choque, cada uma um risco do tamanho da velocidade dela; o ar freia todas igual, então elas perdem a força, param de vez e caem, esfriando do branco pro laranja; o clarão (no choque e no herói) acende no quadro do golpe e apaga numa curva em 10 quadros, sem cair de uma vez; c) o mesmo, na cor do aparo do jogo (o azul). Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: a faísca sai do peito do herói, não da ponta da espada (o jogo não sabe onde a espada está naquele quadro).",
    "sentir": "Que o aço bateu no aço e o golpe dele não passou.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "E4",
-   "titulo": "A defesa do herói com o corpo (versão 2: o corpo remapeado)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e4_defesa_v2.mp4",
-     "capa": "midia/estudo/e4_defesa_v2_capa.jpg",
-     "rotulo": "O vídeo de perto: a A antiga (versão 1) e os 3 jeitos no mapa novo, com o peso"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e4_v2_braco.jpg",
-     "alt": "O braço de perto em 3 momentos: em cima a versão 1, embaixo o mapa novo",
-     "rotulo": "O braço de perto: em cima o antes, embaixo o agora"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e4_v2_passos.jpg",
-     "alt": "Os passos dos 3 jeitos novos: A firme, B recua, C aparo",
-     "rotulo": "Os passos dos 3 jeitos no mapa novo"
-    }
-   ],
-   "e": "Na versão 1 você deu nota 2 e escreveu que o braço estava muito mal feito e que eu devia remapear o corpo inteiro. Eu fiz de novo o mapa das peças do corpo do herói. O que mudou: 1) o peito e o ombro que ficavam escondidos atrás do braço agora estão pintados: quando o braço sobe, aparece o corpo, e não um buraco nem um pano liso; 2) o braço agora é só o braço (antes um pedaço do peito subia junto com ele); 3) o ombro é redondo e gira sem abrir fresta; 4) o braço tem uma borda escura quando passa na frente do peito; 5) a ponta da faixa do antebraço fica sempre caindo pra baixo (antes ela ficava dura, colada no braço); 6) o pano do braço girado ficou mais liso. Também subi a espada: na guarda ela passa por cima da cabeça, e não na frente dos olhos. No vídeo, o quadro de cima à esquerda é a A antiga (versão 1); os outros três são A, B e C no mapa novo. Na primeira foto está o braço de perto: em cima o antes, embaixo o agora. Escreva a nota e o que ainda está feio no braço.",
-   "sentir": "Que o braço sobe inteiro, preso no ombro, e que o corpo aguenta o golpe.",
-   "quem": "T1 (o corpo)",
-   "custo": "nenhum (feito por regra, sem IA paga)"
   },
   {
    "n": "T5-9",
