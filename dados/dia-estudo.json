@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-7",
+   "titulo": "O respiro da Marika, com o cabelo e a fita (versão 2: maior, e de perto)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_7_marika_v2.mp4",
+     "capa": "midia/estudo/t5_7_marika_v2_capa.jpg"
+    }
+   ],
+   "e": "A sua nota da versão 1 (4 de 5): não deu pra perceber nada. Agora: a) ela inteira; b) de perto, no peito, na trança e na fita. O peito sobe o dobro (5 pixels do retrato); a ponta da trança vai uns 6 pixels pra cada lado e chega quase meio segundo depois do corpo; a fita e as mechas do lado do rosto também vão e voltam. A trança, a fita e as mechas agora são separadas do corpo e andam inteiras por cima dele (o vestido atrás delas foi refeito), então nada estica. Por código, sem desenho novo. O que ainda está fraco: ela continua sem piscar (o piscar é do T1); a trança só vai de lado, inteira, sem girar em volta de si.",
+   "sentir": "Que ela está viva, esperando.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E5",
    "titulo": "O golpe do inimigo 1: a espada sempre na mesma mão (versão 7, escolha um)",
    "midias": [
