@@ -2,7 +2,7 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "Tudo do dia 0 já foi avaliado. O que você aprovou está na Galeria (o link no alto da página). Novo: a peça 73, o estudo do T2 (o giro que não treme).",
+ "abertura": "Tudo do dia 0 já foi avaliado. O que você aprovou está na Galeria (o link no alto da página). Novos: as peças 73 e 74, o estudo do T2 (o giro que não treme e o braço que faz curva).",
  "pecas": [
   {
    "n": 73,
@@ -23,6 +23,21 @@
    ],
    "e": "Sete jeitos de girar o mesmo desenho, lado a lado. O que achei: o travado de hoje vem do giro preso em saltos (a espada só tem 32 posições prontas, e o braço só 16 na volta inteira): no golpe, a espada fica parada em 39% dos quadros e anda aos trancos. Girar em qualquer posição deixa a volta corrida, mas uns 2 a 3% dos pixels piscam. A ideia nova (g): o RotSprite livre com uma folga por pixel (o pixel só troca de cor quando a cor nova ganha com folga): sem quadro parado, a borda limpa, e o pisca cai até um quinto. Os três cortes (o jeito do spriterotator, achado no GitHub) não perdem pixel, mas deixam a borda da lâmina em escadinha. Próximo passo: o braço que dobra (a junta do meio do braço e o joelho em curva), pelo ARAP.",
    "sentir": "Que o braço e a arma giram suaves, sem tremer e sem travar.",
+   "quem": "T2 (por código, sem custo)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 74,
+   "titulo": "O estudo do T2: o braço que faz curva",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-0/estudo_curva.mp4",
+     "capa": "midia/dia-0/estudo_curva_capa.jpg"
+    }
+   ],
+   "e": "O mesmo braço do herói e o mesmo movimento, de dois jeitos. a) as peças duras (o jeito de hoje): o braço, o antebraço e a mão giram inteiros, e na junta do meio do braço sai um canto duro, com uma peça por cima da outra. b) a malha que mistura os ossos (o jeito do Spine e do DragonBones, que fazem os jogos 2D com osso; o ARAP do AnimatedDrawings, achado no GitHub, vai pelo mesmo caminho): cada ponto do desenho segue o osso mais perto, e perto da junta uma mistura dos dois, então a junta faz curva, como um braço de verdade. O pisca ficou igual nos dois. Próximo passo, se você aprovar: a perna e o tronco do mesmo jeito, e o braço inteiro do herói no golpe.",
+   "sentir": "Que o braço é de carne, não de peças.",
    "quem": "T2 (por código, sem custo)",
    "custo": "nenhum"
   }
