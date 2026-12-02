@@ -283,22 +283,24 @@ async function capa() {
 // As areas dos terminais na capa (o Gabriel, 02/12: "crie uma area na mesma pagina so pra voce"; e o T5 trabalhando junto):
 // as animacoes do estudo da fluidez (dados/dia-estudo.json), cada terminal na sua area (pelo comeco do "quem": T1 ou T5),
 // a mais nova em cima, com a nota embaixo de cada uma. A nota e a mesma da pagina do estudo (o DIA do estudo).
-const AREAS = [['area-t1', 'T1', 'A área do T1: as animações novas (o corpo)'], ['area-t5', 'T5', 'A área do T5: as animações novas (os efeitos)']];
+// (T2, 02/12: o Gabriel pediu uma vitrine por terminal de animacao, "assim nao me perco": tres areas fixas, sempre a mostra)
+const AREAS = [['area-t1', 'T1', 'A vitrine do T1: o corpo', 'Os golpes, a defesa, os inimigos e o andar: o corpo no tempo.'],
+  ['area-t5', 'T5', 'A vitrine do T5: os efeitos', 'A capa, o cabelo, o rastro da arma, a cinza e o fogo: o que segue o corpo.'],
+  ['area-t2', 'T2', 'A vitrine do T2: o desenho', 'O desenho na hora do giro e da curva: o giro que não treme e o braço que faz curva.']];
 async function areaT1() {
   const box = $('#areas'); if (!box) return;
   let d;
   try { d = await ler('dados/dia-estudo.json'); } catch (e) { return; }
   DIA = { n: d.n, tema: d.tema || '', rotulo: d.rotulo || '' };
   let alguma = false;
-  for (const [id, quem, titulo] of AREAS) {
+  for (const [id, quem, titulo, sobre] of AREAS) {
     const el = document.getElementById(id); if (!el) continue;
     const minhas = (d.pecas || []).filter(p => String(p.quem || '').startsWith(quem));
-    if (!minhas.length) { el.hidden = true; el.innerHTML = ''; continue; }
-    el.innerHTML = '<h2>' + esc(titulo) + '</h2>' +
-      '<p class="sub">O estudo da fluidez. A mais nova em cima. Dê a nota embaixo de cada vídeo e aperte Enviar.</p>' +
-      minhas.map(p => peca(p, '', 'Peça ' + p.n)).join('');
+    el.innerHTML = '<h2>' + esc(titulo) + '</h2><p class="sub">' + esc(sobre) + '</p>' +
+      (minhas.length ? '<p class="sub">A mais nova em cima. A nota embaixo de cada uma fica salva sozinha.</p>' + minhas.map(p => peca(p, '', 'Peça ' + p.n)).join('')
+                     : '<p class="vazio">Nada esperando a sua nota agora.</p>');
     el.hidden = false;
-    alguma = true;
+    if (minhas.length) alguma = true;
   }
   if (alguma) ligarVotos(box);
 }

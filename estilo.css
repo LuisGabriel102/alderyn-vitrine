@@ -108,3 +108,11 @@ img.midia.pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
 .pedidos .voto { margin-top: 12px; }
 footer { color: var(--fraco); font-size: 0.8em; margin-top: 40px; border-top: 1px solid var(--linha); padding-top: 12px; }
 @media (max-width: 520px) { body { font-size: 19px; } .peca .num { font-size: 1.9em; } .opcoes { grid-template-columns: 1fr; } .lado.muitos figure { flex-basis: 100%; } }
+/* as vitrines dos terminais na capa (uma por terminal de animacao) */
+.ir-para { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 12px 0; font-weight: 700; }
+.ir-para a { display: inline-block; padding: 8px 14px; border-radius: 99px; background: var(--cartao); border: 1px solid var(--linha); text-decoration: none; }
+.area { border: 1px solid var(--linha); border-radius: 18px; padding: 4px 14px 10px; margin: 18px 0; background: #15151a; scroll-margin-top: 12px; }
+.area h2 { margin: 0.8em 0 0.2em; }
+.area-t1 { border-left: 6px solid #f0a050; }
+.area-t5 { border-left: 6px solid #e8603a; }
+.area-t2 { border-left: 6px solid #7fb8d8; }
