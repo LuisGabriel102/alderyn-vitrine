@@ -6,6 +6,28 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E5",
+   "titulo": "O golpe do inimigo 1 pelo RD, com a cor do jogo (versão 6, escolha um)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e5_rd3_cor.jpg",
+     "alt": "A cor no golpe: em cima a versão 5, com os olhos apagados e a roupa cinza; embaixo a versão 6, com os olhos e a roupa do jogo",
+     "rotulo": "A cor: a versão 5 e a versão 6"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e5_rd3.mp4",
+     "capa": "midia/estudo/e5_rd3_capa.jpg",
+     "rotulo": "O vídeo de perto: hoje, a versão 5 e a versão 6 a 30 e a 60 por segundo"
+    }
+   ],
+   "e": "Você perguntou por que ele muda de cor ao atacar. A IA redesenha o inimigo a cada desenho: os olhos param de brilhar, a malha das mangas some e a roupa fica cinza. Agora uso o segredo da T2: a roupa e os olhos vêm do desenho parado do jogo e seguem o movimento em cada desenho da IA. O primeiro e o último desenho são o parado do jogo, então não há pulo quando o ataque começa e acaba. Pra ficar mais fluido: uma versão a 30 e outra a 60 desenhos por segundo (60 é o máximo que a tela mostra). O que ainda não ficou igual: com o braço no alto e na pose baixa, a roupa ainda fica um pouco mais clara que no parado. Escreva embaixo qual fica: 30 ou 60.",
+   "sentir": "Que é o mesmo inimigo do começo ao fim do golpe, liso.",
+   "quem": "T1 (o corpo; o desenho do Retro Diffusion; o jeito vivo da T2)",
+   "custo": "nenhum a mais (as 2 tentativas de antes, US$ 0,50)"
+  },
+  {
    "n": "T2-4",
    "titulo": "As duas espadas, refeitas (versão 2: as duas atacam)",
    "midias": [
@@ -32,28 +54,6 @@
    "e": "Você disse na versão 1: consegue deixar o golpe mais longo? parece que ele para na metade. A causa: ele não saía do lugar, então a ponta só andava uns 22 pixels. Na versão 2 ele dá um passo: o pé de trás fica preso no chão onde estava, o pé da frente vai pra frente, e o corpo de cima e a lança vão junto. Agora a ponta anda uns 41 pixels (quase o dobro), e a lança fica lá na frente um pouco mais no fim do golpe. Na volta, a troca do desenho da estocada pro da guarda não pula mais (por um instante, cada pixel vem de um dos dois desenhos). O quadro ficou mais largo pra ponta caber; no jogo, o passo pode vir do próprio motor (o herói já vai pra frente quando ataca). No vídeo: a) a versão 1, b) a versão 2. Sem custo.",
    "sentir": "Que a estocada vai até o fim, longe, e não para no meio.",
    "quem": "T2 (o desenho)"
-  },
-  {
-   "n": "E5",
-   "titulo": "O golpe do inimigo 1 pelo Retro Diffusion, inteiro (versão 5, escolha um)",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e5_rd2_desenhos.jpg",
-     "alt": "Os desenhos do golpe: em cima a versão 4, que para na metade; embaixo a nova, em que o golpe vai até a ponta da espada ir pro chão",
-     "rotulo": "Os desenhos: a versão 4 e a nova"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e5_rd2.mp4",
-     "capa": "midia/estudo/e5_rd2_capa.jpg",
-     "rotulo": "O vídeo de perto: hoje, o RD inteiro e o RD inteiro com o jeito vivo"
-    }
-   ],
-   "e": "Você disse que o golpe parava na metade. É verdade: na primeira tentativa, a IA parava a espada na frente e já voltava pra guarda. Fiz uma segunda tentativa (mais US$ 0,25; agora US$ 0,50 dos 0,75): a partir do desenho com a espada no alto, a IA fez só a descida, inteira, até a ponta da espada ir pro chão na frente dele. A subida da primeira e a descida da segunda ficaram numa linha só, e ele segura a pose baixa um instante antes de voltar pra guarda. As cores são as do inimigo no jogo. O golpe chega no mesmo instante de hoje. No vídeo, com o nome escrito: hoje; o RD inteiro; e o RD inteiro com o jeito vivo (30 por segundo). Escreva embaixo qual fica.",
-   "sentir": "Que o inimigo vai até o fim do golpe, com força.",
-   "quem": "T1 (o corpo; o desenho do Retro Diffusion)",
-   "custo": "US$ 0,50 (Retro Diffusion, 2 tentativas)"
   }
  ]
 }
