@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E7",
+   "titulo": "O andar do herói no mapa (versão 1, escolha um)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e7_andar_v1.mp4",
+     "capa": "midia/estudo/e7_andar_v1_capa.jpg"
+    }
+   ],
+   "e": "O boneco do herói no mapa tem 3 desenhos por direção (passo, parado, passo). O que tem hoje: ele anda um quadrado a cada 16 quadros de tela, mas a perna só troca a cada 10, então cada desenho fica parado enquanto ele anda uns 30 pixels, e o pé desliza no chão; o primeiro passo demora; quando ele para, as pernas podem ficar abertas até um quarto de segundo; nos desenhos do passo a cabeça fica 1 a 3 pixels mais alta (um pulinho a cada passo); e há pixels cinza soltos no contorno, que piscam. Novo 1 (o ritmo): a perna troca pelo chão andado (um desenho a cada 18 pixels), o primeiro passo vem na hora, na parada as pernas voltam pro lugar em 3 quadros e o corpo assenta 1 pixel, e os pixels soltos saem. Novo 2: o mesmo, e o tronco e a cabeça do desenho parado ficam em todos os desenhos (só as pernas mudam), com o corpo 1 pixel mais baixo no passo, então o corpo não treme. No vídeo: as 3, uma embaixo da outra, com a câmera seguindo como no jogo; depois a ida pro lado 3 vezes mais devagar; no fim, os desenhos de hoje e os sem tremer. Escolha um e escreva o que mudar.",
+   "sentir": "Que ele anda com o pé no chão, sem deslizar nem pular.",
+   "quem": "T1 (o tempo e o corpo)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T5-10",
    "titulo": "O acerto: o empurrão, a cor e o número do dano (versão 2)",
    "midias": [
