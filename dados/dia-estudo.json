@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-10",
+   "titulo": "O acerto: o branco e o número do dano (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_10_acerto.mp4",
+     "capa": "midia/estudo/t5_10_acerto_capa.jpg"
+    }
+   ],
+   "e": "O terceiro ponto duro do raio-x, o que mais se vê no jogo. Hoje, quando o golpe acerta: o inimigo fica branco e tudo para um instante (o impacto, isso fica igual); depois o branco apaga em linha reta e o último pedaço some de uma vez; o inimigo treme pulando 10 pixels pra um lado e pro outro a cada quadro; o número aparece inteiro de uma vez e some em 5 quadros. No vídeo, a luta de verdade (gravada dentro do jogo, o mesmo golpe nos três), primeiro na velocidade do jogo e depois 4 vezes mais devagar: a) hoje no jogo; b) o novo: o branco apaga numa curva até o fim, o tremor vira uma onda que diminui, e o número nasce crescendo (no instante do impacto) e some devagar, quicando como hoje; c) o mesmo, com o número subindo devagar em vez de quicar. Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: o inimigo vai um pouco pra trás com o golpe (isso é do movimento da habilidade, não mexi).",
+   "sentir": "Que o golpe pegou, com peso, e o número se lê sem esforço.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "T5-9",
    "titulo": "A luz em volta do fogo da forja (versão 1)",
    "midias": [
