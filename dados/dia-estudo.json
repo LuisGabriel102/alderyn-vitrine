@@ -6,6 +6,28 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E6",
+   "titulo": "O golpe novo dos inimigos do círculo 1 (11 inimigos, versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e6_inimigos.mp4",
+     "capa": "midia/estudo/e6_inimigos_capa.jpg",
+     "rotulo": "O vídeo de perto: o novo com peso e o de hoje, os 11 inimigos em fila"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e6_passos.jpg",
+     "alt": "Os 6 momentos do golpe novo de cada inimigo: parado, sobe, no alto, desce, impacto, depois",
+     "rotulo": "Os 6 momentos do golpe novo de cada inimigo"
+    }
+   ],
+   "e": "Você aprovou o golpe do inimigo 1 e pediu pra revisar todos. Pela regra do kit, mandei à IA só os inimigos cujo desenho veio dela: 18, por US$ 4,25. Aqui estão os 11 que você já encontra no jogo. Cada um tem o golpe novo desenhado pela IA, com a roupa e os olhos do jogo, a 60 por segundo e com o peso que você aprovou na E5 b: a pausa, o tremor, o clarão e o som. No vídeo, cada inimigo aparece com o código escrito em cima: à esquerda o novo, à direita o de hoje, e o golpe passa 2 vezes. Na foto, 6 momentos do golpe novo de cada um. O que eu já vejo de fraco: o I06 quase não levanta a espada, e no N02 a ferramenta não bate na frente dele. Escreva embaixo o código dos que ficam e o dos que não ficam, e o que mudar.",
+   "sentir": "Que cada inimigo ataca com o corpo inteiro, e que o golpe dói.",
+   "quem": "T1 (o peso do motor; o desenho do Retro Diffusion)",
+   "custo": "US$ 4,25 (os 18 inimigos)"
+  },
+  {
    "n": "T2-5",
    "titulo": "A lança, refeita (versão 4: a lança fica lá na frente)",
    "midias": [
