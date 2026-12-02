@@ -6,6 +6,28 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E4",
+   "titulo": "A defesa do herói com o corpo (versão 1, escolha um)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e4_empurra.jpg",
+     "alt": "O momento em que o golpe empurra: hoje, A firme, B recua e C aparo",
+     "rotulo": "A foto de perto: o momento em que o golpe empurra"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e4_defesa.mp4",
+     "capa": "midia/estudo/e4_defesa_capa.jpg",
+     "rotulo": "O vídeo de perto: hoje e os 3 jeitos novos, com o nome em cada um"
+    }
+   ],
+   "e": "Hoje, quando o herói defende, só o braço e a espada mexem: o corpo fica parado quando o golpe chega. Fiz 3 jeitos em que o corpo sente o golpe, no mesmo boneco do golpe de espada (a E2). A, firme: a espada fica deitada por cima da cabeça; no golpe os braços vão pra baixo, os joelhos dobram e o tronco vai pra trás; depois ele volta. B, recua: o mesmo, mais forte; o pé da frente escorrega pra trás e o peso fica no pé de trás. C, aparo: a espada vai ao golpe, na frente, e joga a lâmina do inimigo pra baixo; ele avança meio passo, pronto pra atacar. O inimigo 1 (o golpe que você aprovou) ataca só pra dar o tempo; no encontro das espadas o vídeo fica lento. Escreva embaixo qual fica: A, B ou C.",
+   "sentir": "Que o golpe do inimigo empurra e o herói aguenta.",
+   "quem": "T1 (o corpo)",
+   "custo": "nenhum"
+  },
+  {
    "n": "T5-8",
    "titulo": "O fogo pequeno do mapa (versão 1)",
    "midias": [
