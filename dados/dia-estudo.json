@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-4",
+   "titulo": "O aparo: a faísca e o clarão (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_4_aparo.mp4",
+     "capa": "midia/estudo/t5_4_aparo_capa.jpg"
+    }
+   ],
+   "e": "O tema da sexta (04/12), feito antes. a) o aparo de hoje, só com o clarão da tela e a pausa. b) o de 01/12. c) o novo. O clarão acende de uma vez e apaga numa curva, já durante a pausa; na b ele ficava aceso a pausa inteira e apagava em linha reta até cortar. A estrela vai diminuindo até sumir; na b ela some de uma vez, ainda grande. O anel abre e se desfaz em pontos soltos. As faíscas sobem pro lado do inimigo, o ar freia, caem e passam do branco ao vermelho escuro, sem mudar de tamanho; na b elas encolhiam de repente. O que ainda está fraco: quase nenhuma faísca chega quente ao chão, então o quique quase não aparece; o anel é fino e some no fundo escuro.",
+   "sentir": "Um estalo frio e limpo, que some sem piscar.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E5",
    "titulo": "O inimigo 1 pelo jeito vivo da T2 (versão 1)",
    "midias": [
