@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E6",
+   "titulo": "O golpe novo dos inimigos do círculo 1 (versão 2: o I06 e o N02)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e6_inimigos_v2.mp4",
+     "capa": "midia/estudo/e6_inimigos_v2_capa.jpg"
+    }
+   ],
+   "e": "Na versão 1 você deu nota 4 (\"ficou muito melhor\"). Eu tinha escrito o que ainda estava fraco: o I06 quase não subia a espada, e no N02 a ferramenta não batia na frente dele. Consertei os dois sem gasto, só escolhendo melhor quais desenhos da IA entram e quanto tempo cada um fica: o I06 agora segura a espada bem no alto antes de cortar (o desenho com a espada de ponta, curta, saiu); o N02 sobe, segura no alto, desce na frente e a ferramenta bate na frente dele (os desenhos com ela caída do lado da perna saíram). Os outros 9 ficam como na versão 1. No vídeo: em cima a versão 1, embaixo a 2, primeiro o I06, depois o N02, cada um também 4 vezes mais devagar; no fim, a foto do momento que mudou. Escreva a nota e o que mudar.",
+   "sentir": "Que cada inimigo ataca com o corpo inteiro, e que o golpe dói.",
+   "quem": "T1 (o peso do motor; o desenho do Retro Diffusion)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T5-14",
    "titulo": "A forja viva: as faíscas da bigorna, o clarão da batida e as brasas do fogo",
    "midias": [
