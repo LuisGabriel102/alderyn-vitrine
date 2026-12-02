@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-2",
+   "titulo": "O parado vivo com as armas (versão 2: fluida)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_2v2_armas.mp4",
+     "capa": "midia/estudo/t2_2v2_armas_capa.jpg"
+    }
+   ],
+   "e": "Você disse na versão 1: está muito bom, mas parece um pouco travado, como se eles começassem um movimento e parassem no meio. A causa: os desenhos do Retro Diffusion não andam por igual. A espada anda bem nos 3 primeiros desenhos e quase para nos 3 últimos; o machado para em 3 desenhos e depois dá um pulo. Como cada desenho durava o mesmo tempo, o corpo andava, parava e andava de novo. Na versão 2 o tempo segue o caminho que o corpo fez, e o caminho virou uma volta lisa, como uma respiração: sem paradas e sem pulos. A espada sobe e desce sem tranco (só fica mais lenta nas pontas, na hora de virar).",
+   "sentir": "Que ele respira sem parar no meio do movimento.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "T5-3",
    "titulo": "O golpe de cajado (versão 2: o cajado que bate)",
    "midias": [
@@ -47,20 +61,6 @@
    "e": "Aprendi o segredo da T2 e usei no inimigo 1, que hoje troca de desenho só 10 vezes por segundo. O jeito vivo pega os desenhos que já existem, vê como cada ponto se move de um pro outro e cria 2 desenhos no meio de cada dois, levando os mesmos pixels (nada muda à toa). O tempo é o mesmo do jogo: o golpe chega no mesmo instante. Medido: no parado, o pixel que treme caiu de 16,5% pra 7%; no golpe, de 10 pra 30 desenhos por segundo, e o maior pulo de um desenho pro outro caiu de 8,9 pra 5,7 pixels. O vídeo: o parado, a preparação e o golpe; à esquerda, hoje; à direita, o vivo. Sobre o golpe de espada (a E2): o M2, que você escolheu, fica. A próxima: a lança e as duas espadas, que você pediu pra refazer.",
    "sentir": "Que o inimigo está vivo e se move liso, sem tremer.",
    "quem": "T1 (o corpo; o jeito vivo da T2)"
-  },
-  {
-   "n": "T2-2",
-   "titulo": "O parado vivo com as armas (espada, lança e machado)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_2_armas.mp4",
-     "capa": "midia/estudo/t2_2_armas_capa.jpg"
-    }
-   ],
-   "e": "Na luta o herói fica com a arma na mão, e o jogo usa só 3 dos 7 ou 8 desenhos do parado de cada arma (a). b: o jeito vivo que você aprovou, com os mesmos desenhos que o jogo já escolheu. Duas coisas novas: 1) a espada gira inteira em volta da mão (no primeiro teste, a lâmina fina entortava; agora ela fica reta); 2) a arma sobe e desce indo e voltando pelos desenhos, como o jogo faz, sem salto no fim. A lança e o machado mudam pouco de ângulo, então seguem o corpo.",
-   "sentir": "Que ele está vivo e pronto pra luta, com a arma firme na mão.",
-   "quem": "T2 (o desenho)"
   }
  ]
 }
