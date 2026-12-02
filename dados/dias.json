@@ -1,6 +1,6 @@
 [
  {"n": 0, "quando": "terça, 01/12", "tema": "A montagem e a estreia", "no_ar": true},
- {"n": 1, "quando": "quarta, 02/12", "tema": "A magia", "no_ar": false},
+ {"n": 1, "quando": "quarta, 02/12", "tema": "A magia", "no_ar": true},
  {"n": 2, "quando": "quinta, 03/12", "tema": "Os golpes do herói", "no_ar": false},
  {"n": 3, "quando": "sexta, 04/12", "tema": "A defesa", "no_ar": false},
  {"n": 4, "quando": "sábado, 05/12", "tema": "Os inimigos que você já conhece", "no_ar": false},
