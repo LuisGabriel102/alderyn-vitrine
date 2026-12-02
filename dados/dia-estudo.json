@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E4",
+   "titulo": "A defesa do herói com o corpo (versão 4: mais 2 poses e o golpe barrado)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e4_defesa_v4.mp4",
+     "capa": "midia/estudo/e4_defesa_v4_capa.jpg"
+    }
+   ],
+   "e": "Na versão 3 você deu nota 3 (ficou bem melhor). O que mudou agora: 1) o Retro Diffusion desenhou mais 2 poses no meio (a espada subindo, e ele de pé de novo depois do golpe), pra ele não pular de uma pose pra outra; na pose da espada subindo o Retro Diffusion tirou a túnica, e eu pus a roupa de volta no código; 2) o golpe do inimigo agora bate na espada do herói: um rastro branco desce até a espada, saem faíscas, e a lâmina do inimigo volta pra trás em vez de ir até o chão; 3) no golpe o herói vai uns pixels pra trás e volta devagar. No vídeo: em cima a defesa de hoje, embaixo a nova; depois a mesma luta 4 vezes mais devagar; no fim, as 6 poses com o nome de cada uma. Escreva a nota e o que mudar.",
+   "sentir": "Que o golpe do inimigo bate na espada e o herói aguenta com o corpo inteiro.",
+   "quem": "T1 (o tempo e o peso; as poses do Retro Diffusion)",
+   "custo": "US$ 0,36 (2 poses no Retro Diffusion; a E4 inteira até agora: US$ 1,26)"
+  },
+  {
    "n": "T5-13",
    "titulo": "A tocha da parede e a luz do fogo (versão 1)",
    "midias": [
@@ -18,21 +33,6 @@
    "e": "Mais um fogo do mapa, no jeito do fogo pequeno que você aprovou (a T5-8). Hoje a tocha troca de desenho a cada 18 quadros: a chama cresce e diminui em 3 pulos e fica parada em 2 de cada 3 quadros. E a luz em volta dela pisca: num quadro sorteado ela fica menor, e no seguinte volta. No vídeo, o mapa 5 de verdade (o mesmo começo nos três), bem de perto: a) hoje no jogo; b) a chama nova: a peça de metal é a do desenho, e a chama, por código e com as cores dela, muda um pouco a cada quadro (um laço de 2 segundos, sem emenda); c) a chama nova e a luz que respira: a luz diminui e volta numa onda lisa (o jeito da luz C da forja), sem piscar. No fim, a tocha sozinha, 10 vezes maior: a de hoje e a nova. A luz nova vale pra todo fogo dos mapas que tem luz. Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: no mapa a tocha é pequena, então o que mais se nota é a luz em volta; e a ponta da chama às vezes solta um pixel sozinho.",
    "sentir": "Que o fogo da parede está vivo, queimando sem piscar.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "E4",
-   "titulo": "A defesa do herói com o corpo (versão 3: as poses do Retro Diffusion)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e4_defesa_rd_v3.mp4",
-     "capa": "midia/estudo/e4_defesa_rd_v3_capa.jpg"
-    }
-   ],
-   "e": "Na versão 2 você deu nota 2 e pediu pra usar o Retro Diffusion pra animar ele recebendo o golpe. O Retro Diffusion desenhou 3 poses novas a partir da guarda com a espada: 1) a espada reta no alto, com as duas mãos; 2) o golpe chega e o corpo vai pra baixo, com as pernas bem abertas; 3) o recuo, um passo pra trás. O código fez o resto: o tempo, os quadros do meio (60 por segundo), a cabeça (o Retro Diffusion deixou o cabelo preto em 2 poses) e o tamanho (a pose do golpe veio maior; diminuí pra ficar igual às outras). O peso é o pesado da E5: a pausa, o tremor e o som. No vídeo: em cima a defesa de hoje, embaixo a nova; depois a mesma luta 4 vezes mais devagar; no fim, as 4 poses com o nome de cada uma. Escreva a nota e o que mudar.",
-   "sentir": "Que o golpe chega pesado e ele aguenta com o corpo inteiro.",
-   "quem": "T1 (o tempo e o peso; as poses do Retro Diffusion)",
-   "custo": "US$ 0,90 (5 pedidos no Retro Diffusion; a pose do golpe precisou de 3 tentativas)"
   },
   {
    "n": "T5-12",
