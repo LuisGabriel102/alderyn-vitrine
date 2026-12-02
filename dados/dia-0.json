@@ -22,20 +22,25 @@
   },
   {
    "n": 2,
-   "titulo": "A Marika: o boneco do mapa, as quatro vistas",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_mapa_4vistas.png",
-     "alt": "O boneco do mapa da Marika, de frente, de lado e de costas",
-     "pixel": true,
-     "quadro": true
-    }
-   ],
-   "e": "O boneco do mapa como está hoje, parado e sozinho, ampliado sem borrar: de frente, de um lado, do outro e de costas.",
-   "sentir": "Que é a mesma pessoa do retrato. Hoje não é: o cabelo do boneco é cinza, e o do retrato é acobreado, em trança. O boneco vai ser refeito com as cores novas (o pedido 1, abaixo).",
-   "quem": "T2 (já estava no jogo)",
-   "custo": "nenhum (já estava no jogo)"
+   "titulo": "A Marika: o boneco do mapa, antes e depois",
+   "e": "O boneco do mapa novo, com o rosto 5 que você escolheu: o mesmo tamanho e o mesmo capricho do boneco do herói (ele está à esquerda, pra comparar), andando nas quatro direções: de frente, pra esquerda, pra direita e de costas. O vestido longo, a trança vermelha e os olhos claros.",
+   "sentir": "Que é a mesma pessoa do retrato, de relance, mesmo pequena no mapa.",
+   "quem": "T2 (Retro Diffusion; o antes já estava no jogo)",
+   "custo": "US$ 1,56 (com dois testes que não serviram: um saiu com corpo de criança, o outro borrado)",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/marika_mapa_4vistas.png",
+    "alt": "O boneco do mapa antigo da Marika, de frente, de lado e de costas",
+    "pixel": true,
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/marika_mapa_novo.gif",
+    "alt": "O boneco do mapa novo da Marika andando nas quatro direções, ao lado do herói",
+    "pixel": true,
+    "quadro": true
+   }
   },
   {
    "n": 3,
@@ -82,7 +87,7 @@
  ],
  "ab": {
   "titulo": "A Marika: qual rosto?",
-  "pergunta": "Cinco rostos da Marika. Qual fica?",
+  "pergunta": "Cinco rostos da Marika. Você ficou com a 5 (coração).",
   "opcoes": [
    {
     "n": 1,
@@ -176,7 +181,7 @@
    "o_que": "O boneco do mapa da Marika refeito, no tamanho e no capricho do boneco do herói, com a cor que você escolher acima (as quatro vistas e o andar)",
    "preco": "uns US$ 0,84 (com refazer, até US$ 2,52)",
    "onde": "Retro Diffusion (o mesmo jeito do boneco do herói; não sai do dinheiro do herói)",
-   "nota": "Espera você escolher a aparência (a sua nota de 2/12: agora não). O pedido de ontem (US$ 0,24, OpenAI) saiu."
+   "nota": "Feito em 2/12: o boneco novo está na peça 2, lá em cima. Custou US$ 1,56."
   }
  ]
 }
