@@ -6,6 +6,27 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E2",
+   "titulo": "O golpe de espada: a C sem a tremida do fim, em três velocidades (escolha uma)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e2_c_fim.jpg",
+     "alt": "O fim do golpe, desenho por desenho: a C de antes, em que o braço vai e volta, e a C nova, em que ele volta direto pra guarda",
+     "rotulo": "O fim do golpe, ampliado: a C de antes e a C nova"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e2_c_tres_voltas.mp4",
+     "capa": "midia/estudo/e2_c_tres_voltas_capa.jpg",
+     "rotulo": "O vídeo de perto: a C de antes e a C nova em três velocidades"
+    }
+   ],
+   "e": "Você escolheu a C, mas no finalzinho o braço dava uma tremida. A causa: na volta pra guarda, o braço ia e voltava (o ombro e a mão de trás pulavam de um lado pro outro). Agora o braço volta junta por junta, cada uma girando sempre no mesmo sentido, e o corpo volta junto. Na foto, a de cima é a C de antes; a de baixo, a C nova. No vídeo, a C de antes e a C nova em três velocidades da volta: normal, lenta e rápida. Escreva embaixo qual fica: normal, lenta ou rápida.",
+   "sentir": "Que o braço volta pra guarda firme, sem tremer.",
+   "quem": "T1 (o corpo)"
+  },
+  {
    "n": "T2-1",
    "titulo": "O parado vivo (versão 2)",
    "midias": [
@@ -37,27 +58,6 @@
    "e": "Dois vídeos. No primeiro, a Centelha. a) hoje no jogo: ele pega o rastro e o rastro some de uma vez, sem nada no ar. b) a de 01/12: as Centelhas iam até ele freando, quase paradas no fim. c) a nova: saltam do rastro pra todo lado, o ar freia, e antes de pararem viram e voam em curva pra dentro dele, cada vez mais rápido. O rastro apaga junto, a cada uma que sai. No segundo, a fogueira de perto. a) hoje: o fogo troca entre 3 desenhos a cada 18 quadros e as faíscas pulam de lugar. b) a de 01/12, com a luz que salta a cada 4 quadros. c) a nova: o fogo é feito por código, com as cores e o tamanho do desenho do jogo, e sobe sem parar; as faíscas saem rápido e o ar freia; a luz respira. O que ainda está fraco: a luz no herói quando as Centelhas entram é forte e apaga o rosto dele; a fogueira nova é um pouco mais estreita que a de hoje.",
    "sentir": "Que o fogo está vivo e que o que era seu volta pra você.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "E2",
-   "titulo": "O golpe de espada: quatro jeitos do fim, sem o braço voltar (escolha um)",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e2_quatro_fins_foto.jpg",
-     "alt": "Os quatro jeitos, ampliados: em cada um, o momento do golpe e logo depois",
-     "rotulo": "Os quatro, ampliados: no golpe e logo depois"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e2_quatro_fins.mp4",
-     "capa": "midia/estudo/e2_quatro_fins_capa.jpg",
-     "rotulo": "O vídeo de perto: os quatro, com o nome escrito"
-    }
-   ],
-   "e": "Você viu que, na versão 5, o braço ainda voltava no fim: depois do golpe, a mão voltava uns 9 pixels. Aqui estão quatro jeitos do fim do golpe, todos com o braço aberto até o fim (o começo do golpe é o mesmo nos quatro). A: o braço travado, parado lá na frente; só a espada desce um pouco. B: a alavanca, o braço aberto desce inteiro a partir do ombro, levando a espada. C: mais à frente, o corpo continua indo pra frente depois do golpe e a mão vai mais longe ainda. D: segura e volta, como o A, segura mais tempo e volta de uma vez, rápido. O vídeo mostra um golpe só (a página repete sozinha). Escreva embaixo qual fica: A, B, C ou D.",
-   "sentir": "Que o braço chega longe e não volta antes da hora.",
-   "quem": "T1 (o corpo)"
   },
   {
    "n": "T5-1",
