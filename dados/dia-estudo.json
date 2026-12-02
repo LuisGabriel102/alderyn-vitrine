@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-5",
+   "titulo": "A lança, refeita (versão 4: a lança fica lá na frente)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_5v4_lanca.mp4",
+     "capa": "midia/estudo/t2_5v4_lanca_capa.jpg"
+    }
+   ],
+   "e": "Você deu 3 na versão 3 (ficou melhor) e liberou mais Retro Diffusion na lança. O que fiz: 1) o Retro Diffusion redesenhou a pose da estocada inteira (o corpo lá na frente, o braço de trás pra frente, a lança disparada) como um desenho só e limpo; 2) o tempo: na versão 3 a lança chegava e já voltava, rápido demais pro olho pegar o fim do golpe; agora o empurrão leva mais tempo e a lança fica lá na frente o dobro do tempo antes de voltar. Também pedi ao Retro Diffusion a volta dele pra guarda, mas ele trocou a roupa de novo (o cabelo e a túnica escuros): ficou de fora. No vídeo: a) o golpe do T6, b) a versão 3, c) a versão 4. Custo: US$ 0,43 (o desenho limpo e a volta que não serviu).",
+   "sentir": "Que a estocada termina: a lança chega e fica lá.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "T2-4",
    "titulo": "As duas espadas, refeitas (versão 4: só duas mãos)",
    "midias": [
@@ -32,20 +46,6 @@
    "e": "A sua nota da versão 2 (3 de 5): ficou muito mais perto. a) ela inteira; b) de perto. Agora o movimento desce pela trança como uma onda: ela faz uma curva em S, e a ponta chega quase 1 segundo depois do corpo, indo uns 8 pixels pra cada lado. O cabelo do lado da cabeça vai junto com a trança, como uma corrente só. A cabeça vai um pouco pro lado (1 grau) com o respiro, um pouco depois dele. A fita do laço e as mechas do lado do rosto continuam vindo depois. O rosto (a boca e os olhos) nunca anda solto. Por código, sem desenho novo. O que ainda está fraco: ela ainda não pisca (o piscar é do T1); a trança não gira em volta de si.",
    "sentir": "Que ela está viva, esperando.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "T2-5",
-   "titulo": "A lança, refeita (versão 3: o empurrão)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_5v3_lanca.mp4",
-     "capa": "midia/estudo/t2_5v3_lanca_capa.jpg"
-    }
-   ],
-   "e": "Você deu 3 na versão 2: ficou muito melhor, mas ainda tem cara de que ele faz metade do ataque. A causa: os dois braços seguravam a lança na cintura, o corpo ia pra frente, mas a lança não era empurrada. Numa estocada de verdade, a lança desliza pela mão da frente, empurrada pela mão de trás. Na versão 3: 1) ele puxa a lança mais pra trás no preparo; 2) o corpo chega com o passo; 3) logo depois, a mão de trás empurra: o braço de trás estica e a lança dispara mais 24 pixels pela mão da frente; 4) segura um instante e volta. No fim, a câmera lenta. No vídeo: a) o golpe do T6, b) a versão 2, c) a versão 3. Sem custo.",
-   "sentir": "Que a estocada vai até o fim: o corpo chega e a lança dispara.",
-   "quem": "T2 (o desenho)"
   }
  ]
 }
