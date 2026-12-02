@@ -6,6 +6,34 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E4",
+   "titulo": "A defesa do herói com o corpo (versão 2: o corpo remapeado)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e4_defesa_v2.mp4",
+     "capa": "midia/estudo/e4_defesa_v2_capa.jpg",
+     "rotulo": "O vídeo de perto: a A antiga (versão 1) e os 3 jeitos no mapa novo, com o peso"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e4_v2_braco.jpg",
+     "alt": "O braço de perto em 3 momentos: em cima a versão 1, embaixo o mapa novo",
+     "rotulo": "O braço de perto: em cima o antes, embaixo o agora"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e4_v2_passos.jpg",
+     "alt": "Os passos dos 3 jeitos novos: A firme, B recua, C aparo",
+     "rotulo": "Os passos dos 3 jeitos no mapa novo"
+    }
+   ],
+   "e": "Na versão 1 você deu nota 2 e escreveu que o braço estava muito mal feito e que eu devia remapear o corpo inteiro. Eu fiz de novo o mapa das peças do corpo do herói. O que mudou: 1) o peito e o ombro que ficavam escondidos atrás do braço agora estão pintados: quando o braço sobe, aparece o corpo, e não um buraco nem um pano liso; 2) o braço agora é só o braço (antes um pedaço do peito subia junto com ele); 3) o ombro é redondo e gira sem abrir fresta; 4) o braço tem uma borda escura quando passa na frente do peito; 5) a ponta da faixa do antebraço fica sempre caindo pra baixo (antes ela ficava dura, colada no braço); 6) o pano do braço girado ficou mais liso. Também subi a espada: na guarda ela passa por cima da cabeça, e não na frente dos olhos. No vídeo, o quadro de cima à esquerda é a A antiga (versão 1); os outros três são A, B e C no mapa novo. Na primeira foto está o braço de perto: em cima o antes, embaixo o agora. Escreva a nota e o que ainda está feio no braço.",
+   "sentir": "Que o braço sobe inteiro, preso no ombro, e que o corpo aguenta o golpe.",
+   "quem": "T1 (o corpo)",
+   "custo": "nenhum (feito por regra, sem IA paga)"
+  },
+  {
    "n": "T5-9",
    "titulo": "A luz em volta do fogo da forja (versão 2: a C, com o fogo novo)",
    "midias": [
