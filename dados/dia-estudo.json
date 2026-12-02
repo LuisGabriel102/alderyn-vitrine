@@ -58,20 +58,6 @@
    "e": "Dois vídeos. No primeiro, a Centelha. a) hoje no jogo: ele pega o rastro e o rastro some de uma vez, sem nada no ar. b) a de 01/12: as Centelhas iam até ele freando, quase paradas no fim. c) a nova: saltam do rastro pra todo lado, o ar freia, e antes de pararem viram e voam em curva pra dentro dele, cada vez mais rápido. O rastro apaga junto, a cada uma que sai. No segundo, a fogueira de perto. a) hoje: o fogo troca entre 3 desenhos a cada 18 quadros e as faíscas pulam de lugar. b) a de 01/12, com a luz que salta a cada 4 quadros. c) a nova: o fogo é feito por código, com as cores e o tamanho do desenho do jogo, e sobe sem parar; as faíscas saem rápido e o ar freia; a luz respira. O que ainda está fraco: a luz no herói quando as Centelhas entram é forte e apaga o rosto dele; a fogueira nova é um pouco mais estreita que a de hoje.",
    "sentir": "Que o fogo está vivo e que o que era seu volta pra você.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "T5-1",
-   "titulo": "A morte em cinza (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_1_morte_cinza.mp4",
-     "capa": "midia/estudo/t5_1_morte_cinza_capa.jpg"
-    }
-   ],
-   "e": "a) a morte de hoje no jogo: ele cai e some. b) a morte em cinza de 01/12, do laboratório. c) a nova, pela fluidez: ele cai de joelhos com a espada no chão (o desenho de queda do próprio jogo) e queima de cima pra baixo. Nada some de uma vez: cada pedaço esquenta, vira brasa, vira carvão e só então vira cinza ou se apaga. O fogo desce devagar no começo, mais rápido no meio e assenta nos pés. A cinza sai parada e o ar quente vai levando, em curva. As brasas saltam e voam até o herói cada vez mais rápido; na b, metade delas parava no ar antes de voar. O que ainda está fraco: a cinza guarda a forma do corpo por quase um segundo antes de se abrir no ar; o rastro das brasas é um risco fino; o herói não reage quando elas chegam (só acende).",
-   "sentir": "Que o que morre vira cinza e brasa aos poucos, e a brasa vem pra você.",
-   "quem": "T5 (o efeito)"
   }
  ]
 }
