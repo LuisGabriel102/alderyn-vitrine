@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-1",
+   "titulo": "O parado de hoje, melhorado (versão 3: escolha a b ou a c)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_1v3_parado.mp4",
+     "capa": "midia/estudo/t2_1v3_parado_capa.jpg"
+    }
+   ],
+   "e": "Você disse na versão 2: o parado de hoje no jogo está melhor, mas pode ser melhorado. Então a versão 3 parte dele. O Retro Diffusion fez 8 desenhos do parado, mas o jogo só usa 3 (a). E ele redesenha tudo a cada desenho: a roupa muda de um pro outro. b: os 8 desenhos, no ritmo certo, sem mexer em nada (só mais desenhos). c: o movimento dos 8 desenhos, mas a roupa vem toda do primeiro desenho, só levada pelo movimento, com quadros no meio (24 por segundo): nada muda à toa. O que ainda está fraco na c: ela só leva o que existe no primeiro desenho (as pontas da capa que aparecem em alguns desenhos não aparecem).",
+   "sentir": "Que ele está vivo e pronto pra luta, sem a roupa mudar à toa.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "T5-3",
    "titulo": "O rastro da lâmina, liso (versão 1)",
    "midias": [
@@ -44,20 +58,6 @@
    "e": "Você escolheu a C, mas no finalzinho o braço dava uma tremida. A causa: na volta pra guarda, o braço ia e voltava (o ombro e a mão de trás pulavam de um lado pro outro). Agora o braço volta junta por junta, cada uma girando sempre no mesmo sentido, e o corpo volta junto. Na foto, a de cima é a C de antes; a de baixo, a C nova. No vídeo, a C de antes e a C nova em três velocidades da volta: normal, lenta e rápida. Escreva embaixo qual fica: normal, lenta ou rápida.",
    "sentir": "Que o braço volta pra guarda firme, sem tremer.",
    "quem": "T1 (o corpo)"
-  },
-  {
-   "n": "T2-1",
-   "titulo": "O parado vivo (versão 2)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_1v2_parado.mp4",
-     "capa": "midia/estudo/t2_1v2_parado_capa.jpg"
-    }
-   ],
-   "e": "Você disse na versão 1: as armas estão boas, mas o parado está muito travado (o herói rodava inteiro, como uma estátua). Na versão 2, o mesmo jeito que você aprovou no braço (a malha que mistura os ossos, a b da T2-2), agora no corpo inteiro, a partir de um desenho só: os pés presos no chão; o peito sobe e desce com a respiração; o tronco balança de leve e a cabeça vem um pouco depois; os braços seguem com atraso, em onda (o ombro, a junta do meio, a mão), com as juntas em curva; a capa vem por último. a: o parado de hoje no jogo (3 desenhos trocados). b: a versão 1. c: a versão 2. O que ainda está fraco: o desenho de partida é o do rig (os braços mais baixos que os do parado do jogo); se você aprovar o movimento, faço no desenho do parado de verdade.",
-   "sentir": "Que ele está vivo e respirando, pronto pra luta, sem virar estátua.",
-   "quem": "T2 (o desenho)"
   }
  ]
 }
