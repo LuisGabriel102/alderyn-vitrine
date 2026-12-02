@@ -25,20 +25,6 @@
    "e": "Você pediu pra consertar o braço dobrado errado no ataque. Ele vinha do desenho de hoje, não do jeito vivo: depois do golpe, a mão do inimigo ia pra cintura, a lâmina caía, e a junta do meio do braço trocava de lado no meio do golpe. Agora o braço vai reto, longe do corpo, e a junta do meio fica sempre do mesmo lado, em três jeitos: A, a lâmina apontada pro alvo; B, a lâmina um pouco abaixo; C, o braço todo à frente. Todos continuam vivos, a 30 desenhos por segundo. Um detalhe: pra espada caber no desenho, o corpo ficou um pouco menos avançado, e o bote parece um pouco menor; no jogo, dá pra fazer ele dar um passo a mais no ataque. Escreva embaixo qual fica: A, B ou C.",
    "sentir": "Que o inimigo ataca com o braço firme e reto, sem a junta do meio fora do lugar.",
    "quem": "T1 (o corpo; o jeito vivo da T2)"
-  },
-  {
-   "n": "T5-3",
-   "titulo": "O golpe de cajado (versão 2: o cajado que bate)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_3_cajado_v2.mp4",
-     "capa": "midia/estudo/t5_3_cajado_v2_capa.jpg"
-    }
-   ],
-   "e": "A sua nota da versão 1 (4 de 5): o rastro passou. A lança e as duas espadas o T1 está refazendo (o corpo é dele); eu ponho o rastro em cima quando chegarem. O cajado ficou comigo. a) o golpe de cajado do laboratório, com o rastro desenhado. b) o mesmo com o meu rastro da versão 1. c) o novo: o cajado no movimento da E2 de espada que você aprovou (o jeito M2: o corpo leva, a mão vem depois, a arma por último, o braço reto e o fim firme). Ele sobe por trás do ombro, passa por cima e bate na frente, em vez de empurrar reto. Por cima, o rastro liso. Duas vezes: na velocidade do jogo e depois devagar. Tudo por código, sem o Retro Diffusion. O que ainda está fraco: no impacto o cajado termina reto, apontado pro inimigo, como a espada da E2; um cajado talvez devesse bater mais pra baixo.",
-   "sentir": "O cajado bate de cima, com o corpo inteiro.",
-   "quem": "T5 (o efeito)"
   }
  ]
 }
