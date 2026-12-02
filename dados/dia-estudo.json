@@ -63,15 +63,15 @@
   },
   {
    "n": "T2-6",
-   "titulo": "A lança: quatro ataques novos (versão 2: sem os pontos)",
+   "titulo": "A lança: quatro ataques (versão 3: mais peso, um ataque por vez)",
    "midias": [
     {
      "tipo": "video",
-     "src": "midia/estudo/t2_6v2_lanca.mp4",
-     "capa": "midia/estudo/t2_6v2_lanca_capa.jpg"
+     "src": "midia/estudo/t2_6v3_lanca.mp4",
+     "capa": "midia/estudo/t2_6v3_lanca_capa.jpg"
     }
    ],
-   "e": "Você deu 4 na versão 1. O que mudou: entre duas poses muito diferentes, o corpo não se mistura mais em pontos. Agora, até a metade do caminho, a pose de antes anda na direção da nova; da metade em diante, a nova vem do mesmo lugar, e a troca é num quadro só. A lança continua solta, presa na mão, girando lisa o tempo todo. Os quatro ataques são os mesmos: a) golpe de lado; b) batida de cima; c) três estocadas; d) giro e estocada. Na velocidade do jogo e depois devagar. O que ainda está fraco: no meio da troca, o corpo estica um pouco por um quadro; na pose de costas, o cabelo continua pintado por código.",
+   "e": "Você deu 4 na versão 2 e escreveu que o golpe de lado ficou melhor. O golpe de lado ficou igual; nos outros três, mais peso: b) batida de cima: quando a lança bate no chão, ele para um instante e a lança dá um tranco; c) três estocadas: antes de cada uma ele recua a lança um pouco, e ela corre na mão pra frente (antes, a curta e a média eram pequenas demais); d) giro e estocada: depois do giro, a lança recua e corre pra frente na estocada longa. O vídeo agora mostra um ataque por vez, grande, com o nome de cada passo embaixo: primeiro 4 vezes mais lento, depois na velocidade do jogo, 2 vezes. O que ainda está fraco: na troca de pose, o corpo estica um pouco por um quadro; na pose de costas, o cabelo continua pintado por código.",
    "sentir": "Que cada golpe de lança tem um jeito próprio e pesa, sem o corpo piscar.",
    "quem": "T2 (o desenho; as poses do Retro Diffusion)",
    "custo": "nenhum a mais"
