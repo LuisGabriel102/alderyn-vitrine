@@ -63,5 +63,45 @@
   "sentir": "Que é ela, de relance.",
   "quem": "T2 (na OpenAI; os círculos por código)",
   "custo": "US$ 0,96 (os quatro rostos novos da escolha)"
+ },
+ {
+  "n": 5,
+  "titulo": "A Marika: cinco rostos, com o jeito dela",
+  "midias": [
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_r5_calma.jpg",
+    "alt": "A Marika: a calma",
+    "rotulo": "A calma"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_r5_sorriso.jpg",
+    "alt": "A Marika: o sorriso",
+    "rotulo": "O sorriso"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_r5_surpresa.jpg",
+    "alt": "A Marika: a surpresa",
+    "rotulo": "A surpresa"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_r5_cansaco.jpg",
+    "alt": "A Marika: o cansaço",
+    "rotulo": "O cansaço"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_r5_raiva.jpg",
+    "alt": "A Marika: a raiva",
+    "rotulo": "A raiva"
+   }
+  ],
+  "e": "Os cinco rostos refeitos com o jeito dela, depois da sua palavra (2/12): a calma de quem sabe um segredo; o sorriso de lado, olhando por baixo dos cílios; a surpresa de mentira, provocando; o cansaço de quem olha de cima, de pouco caso; a raiva fria, com um sorriso fino. O mesmo rosto 5 e a mesma roupa; os olhos claros e brilhantes, com um pouco dos círculos. Sua nota (2/12): 4 de 5.",
+  "sentir": "Que ela está sempre no controle.",
+  "quem": "T2 (na OpenAI, a partir do rosto 5; os círculos por código)",
+  "custo": "US$ 1,20 (mais US$ 1,20 da primeira rodada, que saiu comum demais)"
  }
 ]
