@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-12",
+   "titulo": "O sangue do golpe (versão 2)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_12v2_sangue.mp4",
+     "capa": "midia/estudo/t5_12v2_sangue_capa.jpg"
+    }
+   ],
+   "e": "A sua nota na versão 1 foi 4: \"os 3 estão iguais\". Agora são só duas colunas, 3 vezes mais perto, e o novo mudou mais. 1) O jato: o sangue sai do corte um pouco por vez (2 respingos por quadro, durante 5 quadros), sempre na mesma direção, e desenha um arco no ar. Hoje sai tudo de uma vez, num bolo de bolas iguais. 2) Os respingos voam como riscos e ficam redondos quando perdem a força. 3) O respingo que bate forte no chão solta 2 ou 3 pontos pequenos em volta. 4) No inimigo, a mancha escurece e fica cinza aos poucos, e de cada mancha grande sobe um pouco de cinza (2 ou 3 pontos claros). Hoje a mancha troca de cor de uma vez e apaga. No vídeo: duas vezes na velocidade do jogo, depois 4 vezes mais devagar. Gravado dentro do jogo, com o mesmo golpe nas duas colunas. Sem gasto. O que ainda está fraco: 1) o sangue novo só sai quando o branco do golpe acaba (8 quadros depois do de hoje), então o primeiro instante fica limpo; 2) o sangue é desenhado liso, não no pixel do boneco (o de hoje também); 3) os pontos de cinza são pequenos (1 ou 2 pixels).",
+   "sentir": "Que o corte abriu de verdade, e que o sangue do eco vira cinza no chão.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "T5-11",
    "titulo": "O aparo com o corpo pelo Retro Diffusion (versão 2)",
    "midias": [
