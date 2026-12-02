@@ -6,6 +6,22 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E5",
+   "titulo": "O golpe do inimigo 1 com peso (versão 8, escolha um)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e5_peso.mp4",
+     "capa": "midia/estudo/e5_peso_capa.jpg",
+     "rotulo": "O vídeo de perto: sem peso, com peso e com mais peso"
+    }
+   ],
+   "e": "Você sentiu que o golpe não tinha peso. O peso é a minha parte: a pausa no impacto, o tremor da tela, o clarão, o som e a câmera. Os vídeos de comparar vinham sem isso, pra mostrar o braço. Agora, com o mesmo golpe da versão 7 (a 60 por segundo): a) sem peso; b) com peso: no impacto, uma pausa curta, o tremor forte, o clarão e o som grave, e o vento da lâmina no corte; c) mais peso: ele segura a espada no alto um instante, corta duas vezes mais rápido, e no impacto a pausa e o tremor são maiores e a câmera chega perto. Escreva embaixo qual fica: b ou c.",
+   "sentir": "Que o golpe do inimigo dói.",
+   "quem": "T1 (o peso do motor; o desenho do Retro Diffusion)",
+   "custo": "nenhum a mais"
+  },
+  {
    "n": "T2-4",
    "titulo": "As duas espadas, refeitas (versão 3: o boneco de recorte)",
    "midias": [
@@ -18,28 +34,6 @@
    "e": "Você deu 2 na versão 2 e marcou: as espadas com cara de coladas, o movimento pula e o golpe não se entende. A causa dos três: as espadas iam por cima de desenhos do Retro Diffusion que mudam muito de um pro outro. A versão 3 é um boneco de recorte: 1) o corpo é o desenho do herói do jogo (o rosto, a roupa, as pernas); 2) cada braço tem duas peças, que giram no ombro e na junta do meio, e a mão vai até o ponto certo; 3) a espada do jogo fica presa em cada mão e anda junto com ela; 4) todo quadro é calculado, então nada pula. O golpe: ele arma as duas (a da frente sobe, a de trás vai pra trás), corta com as duas e elas fazem um X bem aberto na frente dele, e ele volta à guarda. No fim, a câmera lenta. No vídeo: a) o golpe do T6, b) a versão 2, c) a versão 3. Sem custo.",
    "sentir": "Que as espadas estão presas nas mãos, o movimento não pula e as duas atacam.",
    "quem": "T2 (o desenho)"
-  },
-  {
-   "n": "E5",
-   "titulo": "O golpe do inimigo 1: a espada sempre na mesma mão (versão 7, escolha um)",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e5_rd4_mao.jpg",
-     "alt": "A mão da espada: na versão 6 ela passa pra mão de trás no alto; na versão 7 fica sempre na mão da frente, a da luva",
-     "rotulo": "A mão da espada: a versão 6 e a versão 7"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e5_rd4.mp4",
-     "capa": "midia/estudo/e5_rd4_capa.jpg",
-     "rotulo": "O vídeo de perto: hoje, a versão 6 e a versão 7 a 30 e a 60 por segundo"
-    }
-   ],
-   "e": "Você viu que a mão que ataca era diferente da mão que estava na espada. Era verdade: a IA passava a espada pra mão de trás no alto, nas duas tentativas de antes. Fiz a terceira e última tentativa (mais US$ 0,25; total US$ 0,75), pedindo o golpe inteiro de uma vez com a espada sempre na mão da frente, a da luva de metal. Deu certo. No alto ele gira e fica de costas, pra ganhar impulso, e depois corta até a ponta ir pro chão. A roupa e os olhos continuam os do jogo. O que ainda está fraco: no corte, a ponta da espada tem um risco branco (o efeito da IA), e de costas a roupa é a da IA. Escreva embaixo qual fica: 30 ou 60.",
-   "sentir": "Que o inimigo ataca com a mesma mão do começo ao fim.",
-   "quem": "T1 (o corpo; o desenho do Retro Diffusion; o jeito vivo da T2)",
-   "custo": "US$ 0,75 (Retro Diffusion, 3 tentativas)"
   },
   {
    "n": "T2-5",
