@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-6",
+   "titulo": "A névoa do chefe (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_6_nevoa.mp4",
+     "capa": "midia/estudo/t5_6_nevoa_capa.jpg"
+    }
+   ],
+   "e": "O tema da segunda (07/12), feito antes. a) a de 01/12. b) a nova. A de 01/12 só mudava a cada 3 quadros e andava 4 pixels de uma vez (dá pra ver o tranco), em duas camadas que só deslizavam reto, com 3 tons e uma borda em escada. A nova anda todo quadro, de pixel em pixel. São três camadas em 6 tons; cada uma faz uma curva lenta, vai e volta, e fica mais forte e mais fraca, como quem respira. A borda some aos poucos. As brasas saem paradas e vão de um lado pro outro mais quanto mais alto. Tudo fecha uma volta de 16 segundos, pra rodar no jogo sem emenda. O que ainda está fraco: de longe ela ainda parece faixas deitadas; os fiapos não se enrolam.",
+   "sentir": "Ali tem coisa grande; a névoa está viva.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E5",
    "titulo": "O golpe do inimigo 1 pelo RD, com a cor do jogo (versão 6, escolha um)",
    "midias": [
