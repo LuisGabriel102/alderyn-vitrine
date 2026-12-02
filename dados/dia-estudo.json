@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-12",
+   "titulo": "O sangue do golpe (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_12_sangue.mp4",
+     "capa": "midia/estudo/t5_12_sangue_capa.jpg"
+    }
+   ],
+   "e": "O que mais se vê na luta, junto do acerto. Hoje: os respingos nascem todos no mesmo quadro, num bolo vermelho em cima do inimigo branco, e o bolo fica parado a pausa inteira do golpe (8 quadros); os respingos são bolas grandes; no chão, cada respingo vira mancha larga num quadro só, e a mancha fica escura e depois cinza de uma vez. No vídeo, a luta de verdade (o mesmo golpe nos três), primeiro na velocidade do jogo e depois 4 vezes mais devagar: a) hoje no jogo; b) o novo: na pausa do golpe o inimigo branco fica limpo, e o jato sai quando o corpo volta a andar, em 3 quadros, aberto pro lado de fora; um borrifo fino que o ar freia e que some antes do chão, e respingos menores, cada um um risco do tamanho da velocidade dele; no chão o respingo se alarga em 5 quadros e às vezes solta um respingo pequeno que pula; a mancha escurece e vira cinza aos poucos, e dela sobe um fio de cinza; c) o mesmo, num vermelho mais escuro. Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: o sangue sai sempre do mesmo ponto do peito, não do lugar exato onde a lâmina bateu.",
+   "sentir": "Que o golpe entrou de verdade, sem tirar o olho do inimigo.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E4",
    "titulo": "A defesa do herói com o corpo (versão 3: as poses do Retro Diffusion)",
    "midias": [
