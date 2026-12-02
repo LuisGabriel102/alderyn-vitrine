@@ -3,49 +3,6 @@
  "rotulo": "O estudo",
  "quando": "de 02/12 a 08/12, uma animação por vez",
  "tema": "a fluidez (T1 e T5)",
- "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui assim que fica pronta, a mais nova em cima, com o antes e o depois. Dê a nota embaixo dela: a próxima versão vem com o que você disser.",
- "pecas": [
-  {
-   "n": "E2",
-   "titulo": "O golpe de espada com o corpo inteiro (versão 2: o braço reto)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e2_golpe_v2.mp4",
-     "capa": "midia/estudo/e2_golpe_v2_capa.jpg"
-    }
-   ],
-   "e": "A sua nota da versão 1 (3 de 5): no ataque, o braço tem de ir longe, sem voltar pra dentro. a) o golpe de hoje do jogo. b) a versão 1. c) a versão 2: do começo da descida até o fim do golpe, o braço fica reto, quase todo aberto, e só relaxa na volta. A espada chega mais longe, então o quadro do herói ficou mais largo nesse golpe. O que ainda está fraco: no meio da descida só cabem 2 desenhos; o pé de trás não empurra; a capa ainda não segue o corpo (é a parte do T5).",
-   "sentir": "Que o golpe chega longe, com o peso do corpo inteiro atrás.",
-   "quem": "T1 (o corpo)"
-  },
-  {
-   "n": "E2",
-   "titulo": "O golpe de espada com o corpo inteiro (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e2_golpe_corpo_inteiro.mp4",
-     "capa": "midia/estudo/e2_golpe_corpo_inteiro_capa.jpg"
-    }
-   ],
-   "e": "O golpe de cima, no mesmo tempo do jogo (1 segundo, o golpe chega no mesmo instante), com o mesmo rastro branco que você aprovou. a) o de hoje, como está no jogo. b) com o corpo inteiro: o corpo vai primeiro, a mão depois e a espada por último; na descida a mão vem antes e a espada estala no fim; embaixo a espada passa um pouco do ponto e volta; o pé da frente dá o passo e fica firme. O que ainda está fraco: no meio da descida só cabem 2 desenhos, e a espada pula ali; o pé de trás não empurra; a capa ainda não segue o corpo (é a parte do T5).",
-   "sentir": "Que o peso do corpo inteiro vai no golpe, uma parte puxando a outra.",
-   "quem": "T1 (o corpo)"
-  },
-  {
-   "n": "E1",
-   "titulo": "O braço solto na carga da magia (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e1_braco_solto.mp4",
-     "capa": "midia/estudo/e1_braco_solto_capa.jpg"
-    }
-   ],
-   "e": "Aprovada por você (nota 5, \"está perfeito\"): vai pro jogo no pacote de 09/12. A carga B que você escolheu, com o mesmo efeito nas três. a) a de hoje: o corpo tem 6 poses e troca de uma vez, então o braço fica preso. b) o braço solto: uma pose a cada 2 quadros; a mão sobe em curva; a cintura vai primeiro, a mão depois e o cajado por último, um depois do outro, como uma onda; na carga o corpo continua mexendo; o pé da frente dá o passo. c) o mesmo, com o giro do braço e da perna mais liso. O que ainda está fraco: a mão de trás mexe pouco (mais que isso aparece um defeito do desenho atrás do braço); a capa ainda não segue o corpo (é a parte do T5); a ponta do cajado muda de forma em alguns quadros.",
-   "sentir": "Que o braço leva o cajado, solto, e nada fica parado de todo.",
-   "quem": "T1 (o corpo); T5 (o efeito da carga B)"
-  }
- ]
+ "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na área do T1) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
+ "pecas": []
 }
