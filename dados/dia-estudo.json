@@ -77,6 +77,21 @@
    "sentir": "Que cada golpe de lança tem um jeito próprio e pesa.",
    "quem": "T2 (o desenho; as poses do Retro Diffusion)",
    "custo": "US$ 1,26 (Retro Diffusion: 7 poses, uma refeita)"
+  },
+  {
+   "n": "T2-4",
+   "titulo": "As duas espadas, refeitas (versão 5: uma espada em cada mão, as do jogo)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_4v5_duas.mp4",
+     "capa": "midia/estudo/t2_4v5_duas_capa.jpg"
+    }
+   ],
+   "e": "Você deu 1 na versão 4 e escolheu o jeito novo: uma espada em cada mão, e as espadas do jogo por cima do corpo desenhado pelo Retro Diffusion. O Retro Diffusion desenhou 3 poses com a roupa igual: a guarda (a espada de trás erguida), o corte baixo e o X. O código tira as espadas dele do desenho e põe as do jogo, uma em cada mão; entre uma pose e outra, cada espada anda presa na mão e gira lisa. O golpe: primeiro a espada de trás desce num corte forte; depois o X: a da frente desce e a de trás sobe, as duas formam um X na frente dele. No X o Retro Diffusion tinha pintado a cabeça de preto: a cabeça da guarda voltou por código. No vídeo: a) com duas espadas; b) a mesma animação com uma espada e uma faca, sem desenho novo: é assim que a troca de arma vai funcionar. Na velocidade do jogo e depois devagar. O que ainda está fraco: as espadas do jogo são mais finas que as do Retro Diffusion; entre duas poses o corpo se mistura em pontos por 2 ou 3 quadros.",
+   "sentir": "Que ele ataca com as duas mãos, e que dá pra trocar cada espada.",
+   "quem": "T2 (o desenho; as poses do Retro Diffusion; as espadas do jogo)",
+   "custo": "US$ 0,36 (Retro Diffusion: 2 poses)"
   }
  ]
 }
