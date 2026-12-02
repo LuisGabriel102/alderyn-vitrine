@@ -17,14 +17,16 @@ function midia(m) {
 function lado(itens) {
   return '<div class="lado' + (itens.length > 2 ? ' muitos' : '') + '">' + itens.map(([rot, m]) => '<figure>' + (rot ? '<figcaption>' + esc(rot) + '</figcaption>' : '') + midia(m) + '</figure>').join('') + '</div>';
 }
-// As notas do Gabriel: embaixo de cada peca, a nota de 1 a 5, os botoes e uma caixa. O Enviar grava a nota como um issue no
-// projeto privado alderyn-notas pela API do GitHub, com a chave que ele cola uma vez em cada aparelho (fica so no navegador
-// dele e so serve pras notas). Toda nota entra antes na fila deste aparelho: sem internet ou sem chave, ela espera e vai depois.
+// As notas do Gabriel: embaixo de cada peca, a nota de 1 a 5, os botoes e uma caixa. Tudo se grava SOZINHO (2/12, o pedido dele):
+// cada clique ou texto vira o estado da peca, e a peca tem UM issue no projeto privado alderyn-notas (feito na primeira vez e
+// atualizado depois, e aberto de novo se o T2 ja tinha fechado), pela API do GitHub, com a chave que ele cola uma vez em cada aparelho
+// (fica so no navegador dele e so serve pras notas). O que ele marcou volta marcado quando ele abre a pagina de novo.
+// Sem internet ou sem chave, a ultima versao de cada peca espera neste aparelho e vai depois.
 const NOTAS_API = 'https://api.github.com/repos/LuisGabriel102/alderyn-notas';
 const CHAVE_URL = 'https://github.com/settings/personal-access-tokens/new?name=Vitrine+notas' +
   '&description=So+grava+as+notas+da+vitrine+no+alderyn-notas&target_name=LuisGabriel102&expires_in=90&issues=write';
 const REACOES = ['❤️ Amei', '👍 Bom', '😐 Mais ou menos', '👎 Não curti'];
-const K_CHAVE = 'vitrine_notas_chave', K_FILA = 'vitrine_notas_fila';
+const K_CHAVE = 'vitrine_notas_chave', K_FILA = 'vitrine_notas_fila', K_ISSUES = 'vitrine_notas_issues', K_ESTADO = 'vitrine_notas_estado';
 let DIA = { n: '', tema: '', rotulo: '' };
 const MEM = {};
 const local = {
@@ -34,6 +36,15 @@ const local = {
 // o nome do dia: 'Dia N', ou o rotulo dele (a pagina do estudo da fluidez, do T1 e do T5, nao tem numero)
 const nomeDia = d => d.rotulo || 'Dia ' + d.n;
 const hora = () => new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+const chaveDe = v => String(DIA.n) + '|' + v.dataset.alvo;
+function fila() {
+  const f = local.ler(K_FILA, {});
+  if (!Array.isArray(f)) return f;
+  const m = {};                                                         // a fila antiga (lista de notas do Enviar): por peca
+  for (const x of f) m[(x.dia || '') + '|' + x.alvo] = Object.assign({ chave: (x.dia || '') + '|' + x.alvo }, x);
+  local.por(K_FILA, m);
+  return m;
+}
 
 function voto(alvo, o) {
   o = o || {};
@@ -43,44 +54,42 @@ function voto(alvo, o) {
   const bts = (o.botoes || REACOES).map(b => '<button type="button" class="reac" data-r="' + esc(b) + '" aria-pressed="false">' + esc(b) + '</button>').join('');
   return '<div class="voto' + (o.classe ? ' ' + o.classe : '') + '" data-alvo="' + esc(alvo) + '">' +
     (o.titulo ? '<p class="voto-tit">' + esc(o.titulo) + '</p>' : '') + nota + (bts ? '<div class="reacoes">' + bts + '</div>' : '') +
-    '<textarea rows="2" aria-label="O que você quer dizer" placeholder="Escreva aqui, se quiser"></textarea>' +
-    '<button type="button" class="enviar" aria-disabled="true">Enviar</button>' +
-    '<p class="falta">Dê uma nota, aperte um botão ou escreva algo antes de enviar.</p>' +
+    '<textarea rows="2" aria-label="O que você quer dizer" placeholder="Escreva aqui, se quiser (fica salvo sozinho)"></textarea>' +
     '<p class="estado" role="status" aria-live="polite"></p></div>';
 }
+function lerVoto(v) {
+  return { nota: +(v.dataset.nota || 0), r: v.dataset.r || '', txt: v.querySelector('textarea').value.trim() };
+}
 function montarNota(v) {
-  const n = +(v.dataset.nota || 0), r = v.dataset.r || '', txt = v.querySelector('textarea').value.trim();
-  if (!n && !r && !txt) return null;
+  const { nota: n, r, txt } = lerVoto(v);
   const alvo = v.dataset.alvo;
-  const titulo = ['Vitrine', nomeDia(DIA), alvo.split(' — ')[0], n ? 'nota ' + n : '', r].filter(Boolean).join(' · ');
+  const vazio = !n && !r && !txt;
+  const titulo = ['Vitrine', nomeDia(DIA), alvo.split(' — ')[0], n ? 'nota ' + n : '', r, vazio ? '(sem nota)' : ''].filter(Boolean).join(' · ');
   const corpo = [nomeDia(DIA) + ' — ' + DIA.tema, alvo];
   if (n) corpo.push('Nota: ' + n + ' de 5');
   if (r) corpo.push('Botão: ' + r);
   if (txt) corpo.push('', 'Comentário:', txt);
-  corpo.push('', '(enviado pela vitrine em ' + new Date().toLocaleString('pt-BR') + ')');
-  return { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), dia: String(DIA.n), alvo, titulo, corpo: corpo.join('\n') };
+  if (vazio) corpo.push('Ele desmarcou tudo: a peça ficou sem nota.');
+  corpo.push('', '(gravado pela vitrine em ' + new Date().toLocaleString('pt-BR') + ')');
+  return { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), chave: chaveDe(v), dia: String(DIA.n), alvo, titulo, corpo: corpo.join('\n'), vazio };
 }
 function atualizarVoto(v) {
-  const n = +(v.dataset.nota || 0), r = v.dataset.r || '', txt = v.querySelector('textarea').value.trim();
+  const { nota: n, r } = lerVoto(v);
   v.querySelectorAll('.est').forEach(e => { e.classList.toggle('on', +e.dataset.nota <= n); e.setAttribute('aria-pressed', String(+e.dataset.nota === n)); });
   const t = v.querySelector('.nota-txt'); if (t) t.textContent = n ? n + ' de 5' : '';
   v.querySelectorAll('.reac').forEach(e => { const on = e.dataset.r === r; e.classList.toggle('on', on); e.setAttribute('aria-pressed', String(on)); });
-  const vazio = !n && !r && !txt;
-  v.querySelector('.enviar').setAttribute('aria-disabled', String(vazio));
-  if (!vazio) v.classList.remove('pede');
 }
-function votoDe(nota) {
-  if (!nota || nota.dia !== String(DIA.n)) return null;
-  return [...document.querySelectorAll('.voto')].find(x => x.dataset.alvo === nota.alvo) || null;
+function votoDe(chave) {
+  return [...document.querySelectorAll('.voto')].find(x => chaveDe(x) === chave) || null;
 }
-function marcar(nota, txt, tipo) {
-  const v = votoDe(nota); if (!v) return;
+function marcar(chave, txt, tipo) {
+  const v = votoDe(chave); if (!v) return;
   const e = v.querySelector('.estado'); e.textContent = txt; e.dataset.tipo = tipo || '';
 }
 function resumoFila() {
   const el = $('#fila-estado'); if (!el) return;
-  const n = local.ler(K_FILA, []).length;
-  el.textContent = n ? 'Neste aparelho, ' + (n === 1 ? '1 nota espera' : n + ' notas esperam') + ' para ir.' : '';
+  const n = Object.keys(fila()).length;
+  el.textContent = n ? 'Neste aparelho, ' + (n === 1 ? '1 peça espera' : n + ' peças esperam') + ' para ir.' : '';
   const ok = $('#chave-ok'); if (ok) ok.hidden = !local.ler(K_CHAVE, '');
 }
 function painelChave() {
@@ -124,74 +133,105 @@ async function guardarChave(p) {
   resumoFila();
   enviarFila();
 }
-let enviando = false;
+function gravarDepois(v, ms) {
+  // guarda na hora o que ele marcou (volta marcado se a pagina abrir de novo) e grava no GitHub um pouco depois (junta cliques)
+  const est = local.ler(K_ESTADO, {}); est[chaveDe(v)] = lerVoto(v); local.por(K_ESTADO, est);
+  clearTimeout(v._t);
+  marcar(chaveDe(v), '', '');
+  v._t = setTimeout(() => gravar(v), ms);
+}
+function gravar(v) {
+  clearTimeout(v._t); v._t = 0;
+  const nota = montarNota(v);
+  const f = fila();
+  if (nota.vazio && !local.ler(K_ISSUES, {})[nota.chave]) { delete f[nota.chave]; local.por(K_FILA, f); resumoFila(); return; }
+  f[nota.chave] = nota; local.por(K_FILA, f);
+  enviarFila();
+}
+let enviando = false, deNovo = false;
 async function enviarFila() {
-  if (enviando) return;
-  enviando = true;
+  if (enviando) { deNovo = true; return; }
+  enviando = true; deNovo = false;
+  let parou = false;
   try {
     const chave = local.ler(K_CHAVE, '');
-    const fila = local.ler(K_FILA, []);
-    if (!fila.length) return;
+    const pend = Object.values(fila());
+    if (!pend.length) return;
     if (!chave) {
-      fila.forEach(nota => marcar(nota, 'A nota ficou neste aparelho. Falta a chave (só uma vez): os passos estão logo abaixo.', 'espera'));
-      mostrarChave(votoDe(fila[fila.length - 1]), '');
-      return;
+      pend.forEach(nota => marcar(nota.chave, 'Ficou neste aparelho. Falta a chave (só uma vez): os passos estão logo abaixo.', 'espera'));
+      mostrarChave(votoDe(pend[pend.length - 1].chave), '');
+      parou = true; return;
     }
-    for (const nota of fila) {
-      marcar(nota, 'Enviando…', 'indo');
-      let r;
+    const cab = { Authorization: 'Bearer ' + chave, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' };
+    for (const nota of pend) {
+      marcar(nota.chave, 'Enviando…', 'indo');
+      const issues = local.ler(K_ISSUES, {});
+      let r, num = issues[nota.chave];
       try {
-        r = await fetch(NOTAS_API + '/issues', { method: 'POST',
-          headers: { Authorization: 'Bearer ' + chave, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
-          body: JSON.stringify({ title: nota.titulo, body: nota.corpo, labels: ['vitrine'] }) });
-      } catch (e) { marcar(nota, 'Sem internet agora. A nota ficou neste aparelho e vai sozinha depois.', 'espera'); return; }
-      if (r.status === 201) {
-        local.por(K_FILA, local.ler(K_FILA, []).filter(x => x.id !== nota.id));
-        marcar(nota, 'Salvo ✓ às ' + hora() + '. Eu vejo antes das 18h.', 'ok');
+        if (num) {
+          r = await fetch(NOTAS_API + '/issues/' + num, { method: 'PATCH', headers: cab, body: JSON.stringify({ title: nota.titulo, body: nota.corpo, state: 'open' }) });
+          if (r.status === 404 || r.status === 410) { delete issues[nota.chave]; local.por(K_ISSUES, issues); num = 0; }
+        }
+        if (!num) r = await fetch(NOTAS_API + '/issues', { method: 'POST', headers: cab, body: JSON.stringify({ title: nota.titulo, body: nota.corpo, labels: ['vitrine'] }) });
+      } catch (e) { marcar(nota.chave, 'Sem internet agora. Ficou neste aparelho e vai sozinho depois.', 'espera'); parou = true; return; }
+      if (r.status === 200 || r.status === 201) {
+        if (r.status === 201) { const j = await r.json().catch(() => ({})); if (j.number) { const is = local.ler(K_ISSUES, {}); is[nota.chave] = j.number; local.por(K_ISSUES, is); } }
+        const f = fila(); if (f[nota.chave] && f[nota.chave].id === nota.id) { delete f[nota.chave]; local.por(K_FILA, f); }
+        marcar(nota.chave, nota.vazio ? 'Sem nota (salvo ✓ às ' + hora() + ').' : 'Salvo ✓ às ' + hora() + '. Eu vejo antes das 18h.', 'ok');
         continue;
       }
       if (r.status === 401) {
-        marcar(nota, 'A nota ficou neste aparelho. A chave não serve mais: faça uma nova pelos passos logo abaixo.', 'erro');
-        mostrarChave(votoDe(nota), 'A chave deste aparelho não serve mais (errada ou fora do prazo). Faça uma nova pelo passo 1.');
-        return;
+        marcar(nota.chave, 'Ficou neste aparelho. A chave não serve mais: faça uma nova pelos passos logo abaixo.', 'erro');
+        mostrarChave(votoDe(nota.chave), 'A chave deste aparelho não serve mais (errada ou fora do prazo). Faça uma nova pelo passo 1.');
+        parou = true; return;
       }
       if (r.status === 403 || r.status === 404) {
-        marcar(nota, 'A nota ficou neste aparelho. A chave não abre o projeto das notas: faça uma nova pelos passos logo abaixo.', 'erro');
-        mostrarChave(votoDe(nota), 'A chave não abre o projeto das notas. Faça uma nova pelo passo 1, marque alderyn-notas no passo 3 e confira o passo 4.');
-        return;
+        marcar(nota.chave, 'Ficou neste aparelho. A chave não abre o projeto das notas: faça uma nova pelos passos logo abaixo.', 'erro');
+        mostrarChave(votoDe(nota.chave), 'A chave não abre o projeto das notas. Faça uma nova pelo passo 1, marque alderyn-notas no passo 3 e confira o passo 4.');
+        parou = true; return;
       }
-      marcar(nota, 'Não deu agora (o GitHub respondeu ' + r.status + '). A nota ficou neste aparelho e vai sozinha depois.', 'espera');
-      return;
+      marcar(nota.chave, 'Não deu agora (o GitHub respondeu ' + r.status + '). Ficou neste aparelho e vai sozinho depois.', 'espera');
+      parou = true; return;
     }
-  } finally { enviando = false; resumoFila(); }
+  } finally {
+    enviando = false; resumoFila();
+    if (!parou && (deNovo || Object.keys(fila()).length)) setTimeout(enviarFila, 0);
+  }
 }
 function ligarVotos(raiz) {
+  // o que ele ja tinha marcado neste aparelho volta marcado
+  const est = local.ler(K_ESTADO, {}), issues = local.ler(K_ISSUES, {}), f = fila();
+  raiz.querySelectorAll('.voto').forEach(v => {
+    const e = est[chaveDe(v)]; if (!e) return;
+    if (e.nota) v.dataset.nota = String(e.nota);
+    if (e.r) v.dataset.r = e.r;
+    if (e.txt) v.querySelector('textarea').value = e.txt;
+    atualizarVoto(v);
+    if (f[chaveDe(v)]) marcar(chaveDe(v), 'Ficou neste aparelho e vai sozinho.', 'espera');
+    else if (issues[chaveDe(v)]) marcar(chaveDe(v), 'Salvo ✓', 'ok');
+  });
   raiz.addEventListener('click', ev => {
     if (ev.target.closest('#chave')) return;
     if (ev.target.closest('.esquecer')) { local.por(K_CHAVE, null); resumoFila(); return; }
     const v = ev.target.closest('.voto'); if (!v) return;
-    if (ev.target.closest('.enviar')) {
-      const nota = montarNota(v);
-      if (!nota) { v.classList.add('pede'); return; }
-      v.classList.remove('pede');
-      local.por(K_FILA, local.ler(K_FILA, []).concat([nota]));
-      enviarFila();
-      return;
-    }
     const b = ev.target.closest('button'); if (!b) return;
     if (b.classList.contains('est')) v.dataset.nota = v.dataset.nota === b.dataset.nota ? '' : b.dataset.nota;
     else if (b.classList.contains('reac')) v.dataset.r = v.dataset.r === b.dataset.r ? '' : b.dataset.r;
     else return;
-    v.querySelector('.estado').textContent = '';
     atualizarVoto(v);
+    gravarDepois(v, 900);
   });
   raiz.addEventListener('input', ev => {
     if (ev.target.closest('#chave')) return;
-    const v = ev.target.closest('.voto'); if (v) { v.querySelector('.estado').textContent = ''; atualizarVoto(v); }
+    const v = ev.target.closest('.voto'); if (v) gravarDepois(v, 1800);
+  });
+  raiz.addEventListener('focusout', ev => {                             // saiu da caixa de texto: grava na hora
+    if (ev.target.matches && ev.target.matches('.voto textarea')) { const v = ev.target.closest('.voto'); if (v && v._t) gravar(v); }
   });
   window.addEventListener('online', enviarFila);
+  window.addEventListener('pagehide', () => raiz.querySelectorAll('.voto').forEach(v => { if (v._t) gravar(v); }));
   resumoFila();
-  if (local.ler(K_CHAVE, '') && local.ler(K_FILA, []).length) enviarFila();
+  if (local.ler(K_CHAVE, '') && Object.keys(fila()).length) enviarFila();
 }
 
 function peca(p, extraClasse, comVoto) {
@@ -247,8 +287,9 @@ async function dia() {
   DIA = { n: d.n, tema: d.tema || '', rotulo: d.rotulo || '' };
   let h = '<h1>' + esc(nomeDia(d)) + ': ' + esc(d.tema) + '</h1><p class="sub">' + esc(d.quando) + '</p>';
   if (d.abertura) h += '<p>' + esc(d.abertura) + '</p>';
-  h += '<div class="como"><strong>Para responder, embaixo de cada peça:</strong> dê a nota de 1 a 5, aperte um botão ou escreva, e aperte <strong>Enviar</strong>. ' +
-    'A nota fica salva num projeto privado: só você e a equipe leem. Na primeira vez em cada aparelho, a página pede uma chave, e os passos aparecem ali. ' +
+  h += '<div class="como"><strong>Para responder, embaixo de cada peça:</strong> dê a nota de 1 a 5, aperte um botão ou escreva. ' +
+    'Fica salvo sozinho, na hora: aparece <strong>Salvo ✓</strong>. Se mudar de ideia, é só mudar: vale a última. ' +
+    'A nota fica num projeto privado: só você e a equipe leem. Na primeira vez em cada aparelho, a página pede uma chave, e os passos aparecem ali. ' +
     'O chat do design continua valendo.' +
     '<p id="chave-ok" class="chave-ok" hidden>Chave guardada neste aparelho. <button type="button" class="esquecer">Esquecer a chave deste aparelho</button></p>' +
     '<p id="fila-estado" class="fila-estado" role="status" aria-live="polite"></p></div>';
