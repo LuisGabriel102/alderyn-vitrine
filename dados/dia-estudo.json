@@ -20,22 +20,6 @@
    "quem": "T2 (o desenho)"
   },
   {
-   "n": "E5",
-   "titulo": "O golpe do inimigo 1 com peso (versão 8, escolha um)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e5_peso.mp4",
-     "capa": "midia/estudo/e5_peso_capa.jpg",
-     "rotulo": "O vídeo de perto: sem peso, com peso e com mais peso"
-    }
-   ],
-   "e": "Você sentiu que o golpe não tinha peso. O peso é a minha parte: a pausa no impacto, o tremor da tela, o clarão, o som e a câmera. Os vídeos de comparar vinham sem isso, pra mostrar o braço. Agora, com o mesmo golpe da versão 7 (a 60 por segundo): a) sem peso; b) com peso: no impacto, uma pausa curta, o tremor forte, o clarão e o som grave, e o vento da lâmina no corte; c) mais peso: ele segura a espada no alto um instante, corta duas vezes mais rápido, e no impacto a pausa e o tremor são maiores e a câmera chega perto. Escreva embaixo qual fica: b ou c.",
-   "sentir": "Que o golpe do inimigo dói.",
-   "quem": "T1 (o peso do motor; o desenho do Retro Diffusion)",
-   "custo": "nenhum a mais"
-  },
-  {
    "n": "T2-4",
    "titulo": "As duas espadas, refeitas (versão 3: o boneco de recorte)",
    "midias": [
