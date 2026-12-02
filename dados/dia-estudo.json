@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-3",
+   "titulo": "A lança com mais movimento (escolha a b ou a c)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_3_lanca.mp4",
+     "capa": "midia/estudo/t2_3_lanca_capa.jpg"
+    }
+   ],
+   "e": "Você disse na T2-2: só falta o da lança ter mais movimento. Nos 7 desenhos do parado da lança, ela está reta e deitada em todos, e o corpo quase não sai do lugar (menos de 1 pixel): não tinha movimento pra seguir. Então: 1) o corpo respira mais (o movimento liso dos desenhos, 2 vezes na b e 3 vezes na c); 2) a lança anda inteira e reta junto com a mão da frente, e a ponta sobe e desce um pouco, logo depois do corpo; 3) a lança passa na frente do corpo: quando ela sobe, o pedaço do corpo que estava atrás dela é preenchido com as cores do próprio desenho.",
+   "sentir": "Que ele respira com a lança pronta, sem a lança ficar parada.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "E5",
    "titulo": "O inimigo 1 vivo, com o braço consertado no ataque (versão 2, escolha um)",
    "midias": [
