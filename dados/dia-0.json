@@ -2,7 +2,7 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "Hoje o laboratório se montou. A estreia: a Marika como ela está hoje no jogo, parada (ela ganha vida no dia 5), e os primeiros testes da magia, que é o tema de amanhã.",
+ "abertura": "Hoje o laboratório se montou. A estreia: a Marika como ela está hoje no jogo, parada (ela ganha vida no dia 5), e os primeiros testes da magia, que é o tema de amanhã. Novo em 2/12: a Marika com as cores novas, no A contra B lá embaixo.",
  "pecas": [
   {
    "n": 1,
@@ -33,7 +33,7 @@
     }
    ],
    "e": "O boneco do mapa como está hoje, parado e sozinho, ampliado sem borrar: de frente, de um lado, do outro e de costas.",
-   "sentir": "Que é a mesma pessoa do retrato. Hoje não é: o cabelo do boneco é cinza, e o do retrato é acobreado, em trança (o pedido 1, abaixo).",
+   "sentir": "Que é a mesma pessoa do retrato. Hoje não é: o cabelo do boneco é cinza, e o do retrato é acobreado, em trança. O boneco vai ser refeito com as cores novas (o pedido 1, abaixo).",
    "quem": "T2 (já estava no jogo)",
    "custo": "nenhum (já estava no jogo)"
   },
@@ -80,15 +80,31 @@
    "quem": "T5 (os efeitos, por código)"
   }
  ],
- "ab": null,
+ "ab": {
+  "pergunta": "A Marika nova: o cabelo no vermelho escuro (A) ou no vermelho vivo (B)?",
+  "a": {
+   "tipo": "imagem",
+   "src": "midia/dia-0/marika_cor_a.png",
+   "alt": "A Marika com o cabelo vermelho escuro e os olhos novos",
+   "quadro": true
+  },
+  "b": {
+   "tipo": "imagem",
+   "src": "midia/dia-0/marika_cor_b.png",
+   "alt": "A Marika com o cabelo vermelho vivo e os olhos novos",
+   "quadro": true
+  },
+  "nota": "O mesmo retrato de hoje, só com as cores trocadas: o cabelo e a trança, e os olhos claros e brilhantes, sem anel em volta. O rosto, a roupa e a gola ficam iguais. A: o vermelho escuro, puxado pro roxo, perto de #722F37. B: o vermelho vivo e fundo, perto de #8A0303. A cor que você escolher vai pro retrato, pros rostos do dia 5 e pro boneco do mapa.",
+  "quem": "T2 (por código, sem custo)"
+ },
  "ousada": null,
  "pedidos": [
   {
    "n": "Pedido 1",
-   "o_que": "O boneco do mapa da Marika com o cabelo e a roupa do retrato",
-   "preco": "US$ 0,24",
-   "onde": "OpenAI, a verba do laboratório",
-   "nota": "Espera o seu sim."
+   "o_que": "O boneco do mapa da Marika refeito, no tamanho e no capricho do boneco do herói, com a cor que você escolher acima (as quatro vistas e o andar)",
+   "preco": "uns US$ 0,84 (com refazer, até US$ 2,52)",
+   "onde": "Retro Diffusion (o mesmo jeito do boneco do herói; não sai do dinheiro do herói)",
+   "nota": "Espera o seu sim e a escolha da cor. O pedido de ontem (US$ 0,24, OpenAI) saiu."
   }
  ]
 }
