@@ -92,15 +92,15 @@
   },
   {
    "n": "T2-6",
-   "titulo": "A lança: quatro ataques (versão 3: mais peso, um ataque por vez)",
+   "titulo": "A lança: quatro ataques (versão 4: o rosto não fica mais preto)",
    "midias": [
     {
      "tipo": "video",
-     "src": "midia/estudo/t2_6v3_lanca.mp4",
-     "capa": "midia/estudo/t2_6v3_lanca_capa.jpg"
+     "src": "midia/estudo/t2_6v4_lanca.mp4",
+     "capa": "midia/estudo/t2_6v4_lanca_capa.jpg"
     }
    ],
-   "e": "Você deu 4 na versão 2 e escreveu que o golpe de lado ficou melhor. O golpe de lado ficou igual; nos outros três, mais peso: b) batida de cima: quando a lança bate no chão, ele para um instante e a lança dá um tranco; c) três estocadas: antes de cada uma ele recua a lança um pouco, e ela corre na mão pra frente (antes, a curta e a média eram pequenas demais); d) giro e estocada: depois do giro, a lança recua e corre pra frente na estocada longa. O vídeo agora mostra um ataque por vez, grande, com o nome de cada passo embaixo: primeiro 4 vezes mais lento, depois na velocidade do jogo, 2 vezes. O que ainda está fraco: na troca de pose, o corpo estica um pouco por um quadro; na pose de costas, o cabelo continua pintado por código.",
+   "e": "Você deu 4 na versão 3 e escreveu que o rosto fica preto no meio do ataque. Era o desenho do Retro Diffusion: no fim do golpe de lado e na batida, com a lança no alto, o rosto inteiro saiu preto (na guarda é só a faixa escura nos olhos). Agora, nas duas, o rosto é o da guarda: o cabelo, a faixa nos olhos e a pele, do tamanho da cabeça da pose. O resto é igual à versão 3: a) golpe de lado; b) batida de cima (para um instante e a lança dá um tranco); c) três estocadas; d) giro e estocada. Um ataque por vez, com o nome de cada passo embaixo: 4 vezes mais lento e depois na velocidade do jogo. O que ainda está fraco: na troca de pose, o corpo estica um pouco por um quadro; na pose de costas, o cabelo continua pintado por código.",
    "sentir": "Que cada golpe de lança tem um jeito próprio e pesa, sem o corpo piscar.",
    "quem": "T2 (o desenho; as poses do Retro Diffusion)",
    "custo": "nenhum a mais"
