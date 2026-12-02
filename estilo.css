@@ -63,5 +63,28 @@ img.midia.pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
 .pedidos .preco { color: var(--brasa); font-weight: 700; white-space: nowrap; }
 .como { background: #1f1710; border: 1px solid #4a3218; border-radius: 12px; padding: 12px 14px; margin: 14px 0; }
 .vazio { color: var(--fraco); font-style: italic; }
+/* as notas do Gabriel (embaixo de cada peca) */
+.voto { border-top: 1px solid var(--linha); margin-top: 14px; padding-top: 12px; display: grid; gap: 10px; }
+.voto-geral { background: var(--cartao); border: 1px solid var(--linha); border-radius: 16px; padding: 16px; margin-top: 0; }
+.voto-tit { font-weight: 700; }
+.notas { display: flex; align-items: center; flex-wrap: wrap; gap: 2px; }
+.notas .est { font: inherit; font-size: 1.6em; line-height: 1; background: none; border: 0; color: #4a4a55; cursor: pointer; padding: 4px; min-width: 44px; min-height: 44px; border-radius: 8px; }
+.notas .est.on { color: var(--brasa); }
+.nota-txt { color: var(--fraco); font-size: 0.85em; margin-left: 8px; }
+.reacoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.reac { font: inherit; font-size: 0.9em; color: var(--texto); background: #24242b; border: 1px solid var(--linha); border-radius: 99px; padding: 8px 16px; cursor: pointer; min-height: 44px; }
+.reac:hover { border-color: var(--brasa); }
+.reac.on { background: var(--brasa); color: #1a1006; border-color: var(--brasa); font-weight: 700; }
+.voto textarea { font: inherit; font-size: 0.9em; color: var(--texto); background: #141418; border: 1px solid var(--linha); border-radius: 10px; padding: 10px 12px; width: 100%; resize: vertical; }
+.voto textarea::placeholder { color: #707080; }
+.enviar { justify-self: start; display: inline-block; padding: 10px 26px; min-height: 44px; border-radius: 10px; background: var(--brasa-forte); color: #1a1006; font-weight: 800; text-decoration: none; cursor: pointer; }
+.enviar[aria-disabled="true"] { background: #2c2c34; color: var(--fraco); cursor: default; }
+.voto button:focus-visible, .enviar:focus-visible, .voto textarea:focus-visible { outline: 2px solid var(--brasa); outline-offset: 2px; }
+.voto .dica, .voto .falta, .voto .ok { font-size: 0.8em; margin: 0; }
+.voto .dica { color: var(--fraco); }
+.voto .falta, .voto .ok { display: none; color: var(--brasa); }
+.voto.pede .falta, .voto.foi .ok { display: block; }
+.voto.foi .dica { display: none; }
+.pedidos .voto { margin-top: 12px; }
 footer { color: var(--fraco); font-size: 0.8em; margin-top: 40px; border-top: 1px solid var(--linha); padding-top: 12px; }
 @media (max-width: 520px) { body { font-size: 19px; } .peca .num { font-size: 1.9em; } }
