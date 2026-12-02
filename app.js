@@ -287,22 +287,43 @@ async function capa() {
 const AREAS = [['area-t1', 'T1', 'A vitrine do T1: o corpo', 'Os golpes, a defesa, os inimigos e o andar: o corpo no tempo.'],
   ['area-t5', 'T5', 'A vitrine do T5: os efeitos', 'A capa, o cabelo, o rastro da arma, a cinza e o fogo: o que segue o corpo.'],
   ['area-t2', 'T2', 'A vitrine do T2: o desenho', 'O desenho na hora do giro e da curva: o giro que não treme e o braço que faz curva.']];
+// (T1, 02/12: o Gabriel, "tem muitos videos la; separe cada secao pra cada terminal apresentar") a capa mostra so um
+// botao por terminal (quantas animacoes esperam a nota dele); cada botao abre index.html?t=T1 (ou T5, T2), a pagina so
+// daquele terminal, com as animacoes e a nota, e o caminho de volta.
 async function areaT1() {
   const box = $('#areas'); if (!box) return;
   let d;
   try { d = await ler('dados/dia-estudo.json'); } catch (e) { return; }
   DIA = { n: d.n, tema: d.tema || '', rotulo: d.rotulo || '' };
-  let alguma = false;
-  for (const [id, quem, titulo, sobre] of AREAS) {
-    const el = document.getElementById(id); if (!el) continue;
-    const minhas = (d.pecas || []).filter(p => String(p.quem || '').startsWith(quem));
-    el.innerHTML = '<h2>' + esc(titulo) + '</h2><p class="sub">' + esc(sobre) + '</p>' +
-      (minhas.length ? '<p class="sub">A mais nova em cima. A nota embaixo de cada uma fica salva sozinha.</p>' + minhas.map(p => peca(p, '', 'Peça ' + p.n)).join('')
-                     : '<p class="vazio">Nada esperando a sua nota agora.</p>');
-    el.hidden = false;
-    if (minhas.length) alguma = true;
+  const qual = String(new URLSearchParams(location.search).get('t') || '').toUpperCase();
+  const sel = AREAS.find(a => a[1] === qual);
+  const nav = $('.ir-para', box);
+  const deles = quem => (d.pecas || []).filter(p => String(p.quem || '').startsWith(quem));
+  if (!sel) {
+    // a capa: so os botoes, um por terminal
+    for (const [id] of AREAS) { const el = document.getElementById(id); if (el) { el.hidden = true; el.innerHTML = ''; } }
+    if (nav) nav.innerHTML = '<h2>As vitrines dos terminais</h2><p class="sub">Escolha uma. Cada uma abre numa página só dela.</p>' +
+      AREAS.map(([id, quem, titulo, sobre]) => {
+        const n = deles(quem).length;
+        return '<a class="cartao-t ' + id + '" href="index.html?t=' + quem + '"><strong>' + esc(titulo.replace(/^A vitrine do /, '')) + '</strong>' +
+          '<span class="sobre">' + esc(sobre) + '</span><span class="conta">' + (n ? n + (n > 1 ? ' animações esperando' : ' animação esperando') + ' a sua nota' : 'Nada esperando a sua nota agora') + '</span></a>';
+      }).join('');
+    return;
   }
-  if (alguma) ligarVotos(box);
+  // a pagina de um terminal so: a vitrine dele, a volta, e sem os dias
+  const [id, quem, titulo, sobre] = sel;
+  document.title = titulo + ' · Vitrine do laboratório';
+  if (nav) nav.innerHTML = '<a class="voltar" href="index.html">← Voltar pras vitrines</a>';
+  for (const [outro] of AREAS) { const el = document.getElementById(outro); if (el && outro !== id) { el.hidden = true; el.innerHTML = ''; } }
+  const dias = $('#dias');
+  if (dias) { dias.hidden = true; const h = dias.previousElementSibling; if (h && h.tagName === 'H2') h.hidden = true; }
+  const el = document.getElementById(id); if (!el) return;
+  const minhas = deles(quem);
+  el.innerHTML = '<h2>' + esc(titulo) + '</h2><p class="sub">' + esc(sobre) + '</p>' +
+    (minhas.length ? '<p class="sub">A mais nova em cima. A nota embaixo de cada uma fica salva sozinha.</p>' + minhas.map(p => peca(p, '', 'Peça ' + p.n)).join('')
+                   : '<p class="vazio">Nada esperando a sua nota agora.</p>');
+  el.hidden = false;
+  if (minhas.length) ligarVotos(box);
 }
 async function dia() {
   const n = new URLSearchParams(location.search).get('d') || '0';

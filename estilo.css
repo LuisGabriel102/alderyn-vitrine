@@ -116,3 +116,14 @@ footer { color: var(--fraco); font-size: 0.8em; margin-top: 40px; border-top: 1p
 .area-t1 { border-left: 6px solid #f0a050; }
 .area-t5 { border-left: 6px solid #e8603a; }
 .area-t2 { border-left: 6px solid #7fb8d8; }
+/* (T1, 02/12) a capa: um botao grande por terminal; cada um abre a pagina so dele */
+.ir-para h2 { margin: 0.9em 0 0.2em; }
+.cartao-t { display: block; border: 1px solid var(--linha); border-left: 8px solid #888; border-radius: 16px; padding: 16px 18px; margin: 14px 0; background: #15151a; color: var(--texto); text-decoration: none; }
+.cartao-t strong { display: block; font-size: 1.35em; margin-bottom: 4px; }
+.cartao-t .sobre { display: block; color: #b8b8c4; }
+.cartao-t .conta { display: block; margin-top: 8px; font-weight: 700; color: var(--brasa); }
+.cartao-t:focus-visible { outline: 2px solid var(--brasa); outline-offset: 2px; }
+.cartao-t.area-t1 { border-left-color: #f0a050; }
+.cartao-t.area-t5 { border-left-color: #e8603a; }
+.cartao-t.area-t2 { border-left-color: #7fb8d8; }
+.voltar { display: inline-block; margin: 10px 0 4px; padding: 10px 16px; border: 1px solid var(--linha); border-radius: 12px; color: var(--texto); text-decoration: none; font-weight: 700; }
