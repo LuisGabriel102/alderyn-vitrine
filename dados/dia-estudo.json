@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-5",
+   "titulo": "A capa que vem depois do corpo (versão 2: o broche livre)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_5_capa_v2.mp4",
+     "capa": "midia/estudo/t5_5_capa_v2_capa.jpg"
+    }
+   ],
+   "e": "A sua nota da versão 1 (5 de 5): muito boa, só cuidado que o pano quase escondia o broche redondo do ombro. a) o parado do T2 como você aprovou. b) a versão 1. c) a nova: o broche agora fica presa ao corpo, por cima do pano, inteira como no parado do T2. A capa continua vindo depois do corpo: junto no ombro, até 5 quadros depois na barra. O resto igual.",
+   "sentir": "O pano tem peso: o corpo mexe e a capa vem depois.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E5",
    "titulo": "O inimigo 1: o braço fazendo o movimento do golpe (versão 3, escolha um)",
    "midias": [
