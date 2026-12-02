@@ -317,7 +317,7 @@ async function dia() {
     '<p id="chave-ok" class="chave-ok" hidden>Chave guardada neste aparelho. <button type="button" class="esquecer">Esquecer a chave deste aparelho</button></p>' +
     '<p id="fila-estado" class="fila-estado" role="status" aria-live="polite"></p></div>';
   h += (d.pecas || []).map(p => peca(p, '', 'Peça ' + (p.n != null ? p.n : ''))).join('');
-  if (!(d.pecas || []).length) h += '<p class="vazio">As peças chegam às 18h.</p>';
+  if (!(d.pecas || []).length) h += '<p class="vazio">' + esc(d.sem_pecas || 'As peças chegam às 18h.') + '</p>';
   h += duelo(d.ab);
   if (d.ousada) h += '<h2>A ousada do dia</h2>' + peca(d.ousada, 'ousada', 'Ousada');
   h += pedidos(d.pedidos);

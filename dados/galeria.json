@@ -66,46 +66,6 @@
  },
  {
   "n": 5,
-  "titulo": "A Marika: cinco rostos, com o jeito dela",
-  "midias": [
-   {
-    "tipo": "imagem",
-    "src": "midia/galeria/marika_r5_calma.jpg",
-    "alt": "A Marika: a calma",
-    "rotulo": "A calma"
-   },
-   {
-    "tipo": "imagem",
-    "src": "midia/galeria/marika_r5_sorriso.jpg",
-    "alt": "A Marika: o sorriso",
-    "rotulo": "O sorriso"
-   },
-   {
-    "tipo": "imagem",
-    "src": "midia/galeria/marika_r5_surpresa.jpg",
-    "alt": "A Marika: a surpresa",
-    "rotulo": "A surpresa"
-   },
-   {
-    "tipo": "imagem",
-    "src": "midia/galeria/marika_r5_cansaco.jpg",
-    "alt": "A Marika: o cansaço",
-    "rotulo": "O cansaço"
-   },
-   {
-    "tipo": "imagem",
-    "src": "midia/galeria/marika_r5_raiva.jpg",
-    "alt": "A Marika: a raiva",
-    "rotulo": "A raiva"
-   }
-  ],
-  "e": "Os cinco rostos refeitos com o jeito dela, depois da sua palavra (2/12): a calma de quem sabe um segredo; o sorriso de lado, olhando por baixo dos cílios; a surpresa de mentira, provocando; o cansaço de quem olha de cima, de pouco caso; a raiva fria, com um sorriso fino. O mesmo rosto 5 e a mesma roupa; os olhos claros e brilhantes, com um pouco dos círculos. Sua nota (2/12): 4 de 5.",
-  "sentir": "Que ela está sempre no controle.",
-  "quem": "T2 (na OpenAI, a partir do rosto 5; os círculos por código)",
-  "custo": "US$ 1,20 (mais US$ 1,20 da primeira rodada, que saiu comum demais)"
- },
- {
-  "n": 6,
   "titulo": "A Marika no jeito dos outros",
   "midias": [
    {
@@ -121,7 +81,7 @@
   "custo": "US$ 0,24"
  },
  {
-  "n": 7,
+  "n": 6,
   "titulo": "O vendedor refeito no mapa",
   "antes": {
    "tipo": "imagem",
@@ -141,5 +101,136 @@
   "sentir": "Que é o mesmo vendedor, no mesmo jogo que os outros.",
   "quem": "T2 (Retro Diffusion)",
   "custo": "US$ 1,38"
+ },
+ {
+  "titulo": "Rosto pra quem não tinha",
+  "midias": [
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/rosto_capitao_depois.jpg",
+    "alt": "O Capitão, com rosto",
+    "quadro": true,
+    "rotulo": "O Capitão (4 de 5)"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/rosto_mestre2_depois.jpg",
+    "alt": "O mestre 2, com rosto",
+    "quadro": true,
+    "rotulo": "O mestre 2 (5 de 5)"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/rosto_mestre3_depois.jpg",
+    "alt": "O mestre 3, com rosto",
+    "quadro": true,
+    "rotulo": "O mestre 3 (5 de 5)"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/rosto_mestre4_depois.jpg",
+    "alt": "O mestre 4, com rosto",
+    "quadro": true,
+    "rotulo": "O mestre 4 (5 de 5)"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/rosto_eco5_depois.jpg",
+    "alt": "O eco 5, com rosto",
+    "quadro": true,
+    "rotulo": "O eco 5 (5 de 5)"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/rosto_sa2_12_depois.jpg",
+    "alt": "SA2.12, com rosto",
+    "quadro": true,
+    "rotulo": "SA2.12 (5 de 5)"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/rosto_sa3_28_depois.jpg",
+    "alt": "SA3.28, com rosto",
+    "quadro": true,
+    "rotulo": "SA3.28 (5 de 5)"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/rosto_sa3_13_depois.jpg",
+    "alt": "SA3.13, com rosto",
+    "quadro": true,
+    "rotulo": "SA3.13 (5 de 5)"
+   }
+  ],
+  "e": "O mesmo retrato de cada um, agora com o rosto à mostra. Suas notas (2/12) estão no nome de cada um.",
+  "sentir": "Que dá pra ver quem é e o que sente.",
+  "quem": "T2 (na OpenAI)",
+  "custo": "US$ 1,92",
+  "n": 7
+ },
+ {
+  "titulo": "O ferreiro, frio de verdade",
+  "antes": {
+   "tipo": "imagem",
+   "src": "midia/galeria/ferreiro_frio_antes.jpg",
+   "alt": "O ferreiro frio, antes",
+   "quadro": true
+  },
+  "depois": {
+   "tipo": "imagem",
+   "src": "midia/galeria/ferreiro_frio_depois.jpg",
+   "alt": "O ferreiro frio de verdade",
+   "quadro": true
+  },
+  "e": "Em cor, com a pele fria, gelo na barba e nos braços e a luz fria. Sua nota (2/12): 5 de 5.",
+  "sentir": "Que ele está congelando.",
+  "quem": "T2 (na OpenAI)",
+  "custo": "US$ 0,24",
+  "n": 8
+ },
+ {
+  "titulo": "A Marika no estilo novo: cinco rostos",
+  "midias": [
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_p_calma.jpg",
+    "alt": "A Marika: a calma",
+    "quadro": true,
+    "rotulo": "A calma"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_p_sorriso.jpg",
+    "alt": "A Marika: o sorriso",
+    "quadro": true,
+    "rotulo": "O sorriso"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_p_surpresa.jpg",
+    "alt": "A Marika: a surpresa",
+    "quadro": true,
+    "rotulo": "A surpresa"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_p_cansaco.jpg",
+    "alt": "A Marika: o cansaço",
+    "quadro": true,
+    "rotulo": "O cansaço"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_p_raiva.jpg",
+    "alt": "A Marika: a raiva",
+    "quadro": true,
+    "rotulo": "A raiva"
+   }
+  ],
+  "e": "Os cinco rostos de humor no estilo novo, no jeito dela. Sua nota (2/12): 5 de 5.",
+  "sentir": "Que ela está sempre no controle.",
+  "quem": "T2 (na OpenAI)",
+  "custo": "US$ 1,20",
+  "n": 9
  }
 ]
