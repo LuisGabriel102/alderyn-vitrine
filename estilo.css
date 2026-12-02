@@ -127,3 +127,9 @@ footer { color: var(--fraco); font-size: 0.8em; margin-top: 40px; border-top: 1p
 .cartao-t.area-t5 { border-left-color: #e8603a; }
 .cartao-t.area-t2 { border-left-color: #7fb8d8; }
 .voltar { display: inline-block; margin: 10px 0 4px; padding: 10px 16px; border: 1px solid var(--linha); border-radius: 12px; color: var(--texto); text-decoration: none; font-weight: 700; }
+/* os botoes dos terminais nao herdam o jeito de pilula dos links do menu */
+.ir-para a.cartao-t { display: block; border-radius: 16px; padding: 16px 18px; margin: 14px 0; background: #15151a; font-size: 1em; white-space: normal; text-align: left; }
+.ir-para a.cartao-t.area-t1 { border-left: 8px solid #f0a050; }
+.ir-para a.cartao-t.area-t5 { border-left: 8px solid #e8603a; }
+.ir-para a.cartao-t.area-t2 { border-left: 8px solid #7fb8d8; }
+.ir-para a.voltar { border-radius: 12px; }
