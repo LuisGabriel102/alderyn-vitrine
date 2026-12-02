@@ -2,7 +2,7 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui (a Teoritta, o ferreiro e o vendedor, que você já avaliou, voltam só na comparação). Aqui ficam as peças 19 a 23: os personagens do caminho do círculo 1, pra comparar com a Marika. Logo entram o teste da Marika no jeito dos outros e o vendedor refeito no mapa.",
+ "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. Ficam as peças 19 a 23 (os personagens do caminho do círculo 1), a 24 (a Marika no jeito dos outros, o teste), a 25 (a folha com todos os personagens do jogo) e da 26 à 61 (cada um deles, pra nota). O vendedor refeito no mapa entra logo.",
  "pecas": [
   {
    "n": 19,
@@ -133,6 +133,618 @@
    "e": "O retrato que está no jogo. O boneco do mapa dele no jogo ainda é do kit do RPG Maker: não dá pra mostrar aqui, e pode ser refeito no jeito do herói.",
    "sentir": "Que você reconhece quem é, de relance.",
    "quem": "T2 (já estava no jogo)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 24,
+   "titulo": "A Marika no jeito dos outros (teste)",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/cmp_marika_agora.png",
+    "alt": "A Marika nova",
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/cmp_marika_padrao.png",
+    "alt": "A Marika no jeito dos outros",
+    "quadro": true
+   },
+   "e": "O mesmo rosto 5, redesenhado com o contorno mais grosso, a sombra mais marcada e a cor mais forte, como o ferreiro e o vendedor.",
+   "sentir": "Que ela fica no mesmo jogo que os outros.",
+   "quem": "T2 (na OpenAI)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 25,
+   "titulo": "Todos os personagens do jogo, a folha",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_folha.jpg",
+     "alt": "Todos os personagens do jogo, numerados",
+     "quadro": true
+    }
+   ],
+   "e": "Todos os personagens do jogo inteiro, numerados, no mesmo tamanho, a pedido seu: os do círculo 1 e os dos círculos seguintes (estes só pelo código). Logo abaixo, um por peça, pra nota de cada um.",
+   "sentir": "Que dá pra ver se todos seguem o mesmo jeito.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 26,
+   "titulo": "Todos: A Teoritta, no começo",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_01.jpg",
+     "alt": "A Teoritta, no começo",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 27,
+   "titulo": "Todos: A Teoritta, no nível 5",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_02.jpg",
+     "alt": "A Teoritta, no nível 5",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 28,
+   "titulo": "Todos: A Teoritta, no nível 10",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_03.jpg",
+     "alt": "A Teoritta, no nível 10",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 29,
+   "titulo": "Todos: A Teoritta, no nível 20",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_04.jpg",
+     "alt": "A Teoritta, no nível 20",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 30,
+   "titulo": "Todos: O ferreiro",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_05.jpg",
+     "alt": "O ferreiro",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 31,
+   "titulo": "Todos: O ferreiro, frio",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_06.jpg",
+     "alt": "O ferreiro, frio",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 32,
+   "titulo": "Todos: O vendedor",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_07.jpg",
+     "alt": "O vendedor",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 33,
+   "titulo": "Todos: O Desanimado",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_08.jpg",
+     "alt": "O Desanimado",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 34,
+   "titulo": "Todos: O Capitão",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_09.jpg",
+     "alt": "O Capitão",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 35,
+   "titulo": "Todos: O mestre 2",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_10.jpg",
+     "alt": "O mestre 2",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 36,
+   "titulo": "Todos: O mestre 3",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_11.jpg",
+     "alt": "O mestre 3",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 37,
+   "titulo": "Todos: O mestre 4",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_12.jpg",
+     "alt": "O mestre 4",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 38,
+   "titulo": "Todos: O Caçador Cansado",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_13.jpg",
+     "alt": "O Caçador Cansado",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 39,
+   "titulo": "Todos: A Fuji",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_14.jpg",
+     "alt": "A Fuji",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 40,
+   "titulo": "Todos: A Fuji, nova",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_15.jpg",
+     "alt": "A Fuji, nova",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 41,
+   "titulo": "Todos: O eco 1",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_16.jpg",
+     "alt": "O eco 1",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 42,
+   "titulo": "Todos: O eco 2",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_17.jpg",
+     "alt": "O eco 2",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 43,
+   "titulo": "Todos: O eco 3",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_18.jpg",
+     "alt": "O eco 3",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 44,
+   "titulo": "Todos: O eco 4",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_19.jpg",
+     "alt": "O eco 4",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 45,
+   "titulo": "Todos: O eco 5",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_20.jpg",
+     "alt": "O eco 5",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 46,
+   "titulo": "Todos: O eco 6",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_21.jpg",
+     "alt": "O eco 6",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 47,
+   "titulo": "Todos: O eco 7",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_22.jpg",
+     "alt": "O eco 7",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 48,
+   "titulo": "Todos: O eco 8",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_23.jpg",
+     "alt": "O eco 8",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 49,
+   "titulo": "Todos: SA2.11",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_24.jpg",
+     "alt": "SA2.11",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 50,
+   "titulo": "Todos: SA2.12",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_25.jpg",
+     "alt": "SA2.12",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 51,
+   "titulo": "Todos: SA2.13",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_26.jpg",
+     "alt": "SA2.13",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 52,
+   "titulo": "Todos: SA2.14",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_27.jpg",
+     "alt": "SA2.14",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 53,
+   "titulo": "Todos: SA3.13",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_28.jpg",
+     "alt": "SA3.13",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 54,
+   "titulo": "Todos: SA3.14",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_29.jpg",
+     "alt": "SA3.14",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 55,
+   "titulo": "Todos: SA3.28",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_30.jpg",
+     "alt": "SA3.28",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 56,
+   "titulo": "Todos: SA3.29",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_31.jpg",
+     "alt": "SA3.29",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 57,
+   "titulo": "Todos: SA4.17",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_32.jpg",
+     "alt": "SA4.17",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 58,
+   "titulo": "Todos: SA4.19",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_33.jpg",
+     "alt": "SA4.19",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 59,
+   "titulo": "Todos: A Marika antiga",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_34.jpg",
+     "alt": "A Marika antiga",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 60,
+   "titulo": "Todos: A Marika nova",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_35.jpg",
+     "alt": "A Marika nova",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 61,
+   "titulo": "Todos: A Marika no padrão (teste)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/todos_36.jpg",
+     "alt": "A Marika no padrão (teste)",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato de hoje, no jeito de agora.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (o que já existe)",
    "custo": "nenhum"
   }
  ],
