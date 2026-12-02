@@ -393,5 +393,19 @@
   "e": "A sua nota da versão 2 (3 de 5): ficou muito mais perto. a) ela inteira; b) de perto. Agora o movimento desce pela trança como uma onda: ela faz uma curva em S, e a ponta chega quase 1 segundo depois do corpo, indo uns 8 pixels pra cada lado. O cabelo do lado da cabeça vai junto com a trança, como uma corrente só. A cabeça vai um pouco pro lado (1 grau) com o respiro, um pouco depois dele. A fita do laço e as mechas do lado do rosto continuam vindo depois. O rosto (a boca e os olhos) nunca anda solto. Por código, sem desenho novo. O que ainda está fraco: ela ainda não pisca (o piscar é do T1); a trança não gira em volta de si. Sua nota (2/12): 5 de 5, Amei; maravilhoso.",
   "sentir": "Que ela está viva, esperando.",
   "quem": "T5 (o efeito)"
+ },
+ {
+  "n": 21,
+  "titulo": "O fogo pequeno do mapa",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t5_8_fogo.mp4",
+    "capa": "midia/galeria/t5_8_fogo_capa.jpg"
+   }
+  ],
+  "e": "O raio-x dos efeitos (medi no jogo, quadro a quadro, cada efeito sozinho) achou três pontos duros. Este é o primeiro: o fogo pequeno do mapa (o da forja e o dos mapas) troca de desenho a cada 18 quadros, e em cada troca metade dele muda de uma vez; entre uma troca e outra ele fica parado. No vídeo, a forja do jogo com a luz dela, de perto. Primeiro o fogo pequeno: a) hoje no jogo; b) por código (a gota que sobe, o jeito da fogueira C que você aprovou); c) o desenho do jogo vivo (o mesmo desenho, com uma onda de calor que sobe por dentro dele, todo quadro). Depois a fogueira com as lâminas: a) hoje; b) por código (o fogo sobe entre as lâminas do desenho, e as faíscas saem rápido e o ar freia). Nos novos, o fogo muda um pouco a cada quadro e nunca para; o laço de 2 segundos fecha sem emenda. Sem desenho novo e sem gasto. Pro fogo pequeno, escolha b ou c. O que ainda está fraco: a fogueira por código tem uma língua grande no meio (o desenho tem várias, entre as lâminas); a luz em volta do fogo da forja ainda treme (é a próxima peça, a T5-9). Sua nota (2/12): 5 de 5; por código ficou muito melhor.",
+  "sentir": "Que o fogo está queimando de verdade.",
+  "quem": "T5 (o efeito)"
  }
 ]
