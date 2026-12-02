@@ -2,772 +2,232 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. Ficam as peças 19 a 23 (os personagens do caminho do círculo 1), a 24 (a Marika no jeito dos outros, o teste), a 25 (a folha com todos os personagens do jogo) e da 26 à 61 (cada um deles, pra nota). E a 62: o vendedor refeito no mapa.",
+ "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. Os rostos novos de quem não tinha rosto (peças 63 a 70), o ferreiro frio de verdade (71) e a Marika no estilo novo (72).",
  "pecas": [
   {
-   "n": 19,
-   "titulo": "Os retratos lado a lado, com todos do caminho do círculo 1",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_teoritta.png",
-     "alt": "A Teoritta, no começo",
-     "quadro": true,
-     "rotulo": "A Teoritta, no começo"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_ferreiro.png",
-     "alt": "O ferreiro",
-     "quadro": true,
-     "rotulo": "O ferreiro"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_vendedor.png",
-     "alt": "O vendedor",
-     "quadro": true,
-     "rotulo": "O vendedor"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_desanimado.png",
-     "alt": "O Desanimado",
-     "quadro": true,
-     "rotulo": "O Desanimado"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_capitao.png",
-     "alt": "O Capitão",
-     "quadro": true,
-     "rotulo": "O Capitão"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_cacador.png",
-     "alt": "O Caçador Cansado",
-     "quadro": true,
-     "rotulo": "O Caçador Cansado"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_marika_antes.png",
-     "alt": "A Marika antiga",
-     "quadro": true,
-     "rotulo": "A Marika antiga"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_marika_agora.png",
-     "alt": "A Marika nova",
-     "quadro": true,
-     "rotulo": "A Marika nova"
-    }
-   ],
-   "e": "Os retratos que estão no jogo, no mesmo tamanho, e a Marika antiga e a nova (o rosto 5). Os do caminho opcional ficaram de fora, pra não estragar: se você conheceu algum, me diga quem.",
-   "sentir": "Que dá pra ver se a Marika segue o mesmo jeito de desenho dos outros.",
-   "quem": "T2 (o que já estava no jogo; a Marika nova é a nova)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 20,
-   "titulo": "Os bonecos do mapa lado a lado, com o nome de cada um",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_bonecos.png",
-     "alt": "Os bonecos do mapa: o herói, o ferreiro, o vendedor, a Marika antiga e a Marika nova",
-     "quadro": true,
-     "pixel": true
-    }
-   ],
-   "e": "De frente e parados, no tamanho do jogo (ampliados sem borrar), com o nome embaixo. A do lado da Marika nova é a Marika antiga.",
-   "sentir": "Que dá pra ver se todos seguem o mesmo jeito.",
-   "quem": "T2 (o que já estava no jogo)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 21,
-   "titulo": "O Desanimado",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_desanimado.png",
-     "alt": "O Desanimado",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato que está no jogo. O boneco do mapa dele no jogo ainda é do kit do RPG Maker: não dá pra mostrar aqui, e pode ser refeito no jeito do herói.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (já estava no jogo)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 22,
-   "titulo": "O Capitão",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_capitao.png",
-     "alt": "O Capitão",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato que está no jogo. O boneco do mapa dele no jogo ainda é do kit do RPG Maker: não dá pra mostrar aqui, e pode ser refeito no jeito do herói.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (já estava no jogo)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 23,
-   "titulo": "O Caçador Cansado",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/cmp_cacador.png",
-     "alt": "O Caçador Cansado",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato que está no jogo. O boneco do mapa dele no jogo ainda é do kit do RPG Maker: não dá pra mostrar aqui, e pode ser refeito no jeito do herói.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (já estava no jogo)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 24,
-   "titulo": "A Marika no jeito dos outros (teste)",
+   "n": 63,
+   "titulo": "O Capitão, com rosto",
    "antes": {
     "tipo": "imagem",
-    "src": "midia/dia-0/cmp_marika_agora.png",
-    "alt": "A Marika nova",
+    "src": "midia/dia-0/rosto_capitao_antes.jpg",
+    "alt": "O Capitão, antes",
     "quadro": true
    },
    "depois": {
     "tipo": "imagem",
-    "src": "midia/dia-0/cmp_marika_padrao.png",
-    "alt": "A Marika no jeito dos outros",
+    "src": "midia/dia-0/rosto_capitao_depois.jpg",
+    "alt": "O Capitão, com rosto",
     "quadro": true
    },
-   "e": "O mesmo rosto 5, redesenhado com o contorno mais grosso, a sombra mais marcada e a cor mais forte, como o ferreiro e o vendedor.",
-   "sentir": "Que ela fica no mesmo jogo que os outros.",
-   "quem": "T2 (na OpenAI)",
+   "e": "O mesmo retrato, a mesma roupa e o mesmo jeito; agora com o rosto à mostra, como você pediu.",
+   "sentir": "Que dá pra ver quem é e o que sente.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
    "custo": "US$ 0,24"
   },
   {
-   "n": 25,
-   "titulo": "Todos os personagens do jogo, a folha",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_folha.jpg",
-     "alt": "Todos os personagens do jogo, numerados",
-     "quadro": true
-    }
-   ],
-   "e": "Todos os personagens do jogo inteiro, numerados, no mesmo tamanho, a pedido seu: os do círculo 1 e os dos círculos seguintes (estes só pelo código). Logo abaixo, um por peça, pra nota de cada um.",
-   "sentir": "Que dá pra ver se todos seguem o mesmo jeito.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 26,
-   "titulo": "Todos: A Teoritta, no começo",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_01.jpg",
-     "alt": "A Teoritta, no começo",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 27,
-   "titulo": "Todos: A Teoritta, no nível 5",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_02.jpg",
-     "alt": "A Teoritta, no nível 5",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 28,
-   "titulo": "Todos: A Teoritta, no nível 10",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_03.jpg",
-     "alt": "A Teoritta, no nível 10",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 29,
-   "titulo": "Todos: A Teoritta, no nível 20",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_04.jpg",
-     "alt": "A Teoritta, no nível 20",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 30,
-   "titulo": "Todos: O ferreiro",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_05.jpg",
-     "alt": "O ferreiro",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 31,
-   "titulo": "Todos: O ferreiro, frio",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_06.jpg",
-     "alt": "O ferreiro, frio",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 32,
-   "titulo": "Todos: O vendedor",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_07.jpg",
-     "alt": "O vendedor",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 33,
-   "titulo": "Todos: O Desanimado",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_08.jpg",
-     "alt": "O Desanimado",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 34,
-   "titulo": "Todos: O Capitão",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_09.jpg",
-     "alt": "O Capitão",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 35,
-   "titulo": "Todos: O mestre 2",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_10.jpg",
-     "alt": "O mestre 2",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 36,
-   "titulo": "Todos: O mestre 3",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_11.jpg",
-     "alt": "O mestre 3",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 37,
-   "titulo": "Todos: O mestre 4",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_12.jpg",
-     "alt": "O mestre 4",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 38,
-   "titulo": "Todos: O Caçador Cansado",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_13.jpg",
-     "alt": "O Caçador Cansado",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 39,
-   "titulo": "Todos: A Fuji",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_14.jpg",
-     "alt": "A Fuji",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 40,
-   "titulo": "Todos: A Fuji, nova",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_15.jpg",
-     "alt": "A Fuji, nova",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 41,
-   "titulo": "Todos: O eco 1",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_16.jpg",
-     "alt": "O eco 1",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 42,
-   "titulo": "Todos: O eco 2",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_17.jpg",
-     "alt": "O eco 2",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 43,
-   "titulo": "Todos: O eco 3",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_18.jpg",
-     "alt": "O eco 3",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 44,
-   "titulo": "Todos: O eco 4",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_19.jpg",
-     "alt": "O eco 4",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 45,
-   "titulo": "Todos: O eco 5",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_20.jpg",
-     "alt": "O eco 5",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 46,
-   "titulo": "Todos: O eco 6",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_21.jpg",
-     "alt": "O eco 6",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 47,
-   "titulo": "Todos: O eco 7",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_22.jpg",
-     "alt": "O eco 7",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 48,
-   "titulo": "Todos: O eco 8",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_23.jpg",
-     "alt": "O eco 8",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 49,
-   "titulo": "Todos: SA2.11",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_24.jpg",
-     "alt": "SA2.11",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 50,
-   "titulo": "Todos: SA2.12",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_25.jpg",
-     "alt": "SA2.12",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 51,
-   "titulo": "Todos: SA2.13",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_26.jpg",
-     "alt": "SA2.13",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 52,
-   "titulo": "Todos: SA2.14",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_27.jpg",
-     "alt": "SA2.14",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 53,
-   "titulo": "Todos: SA3.13",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_28.jpg",
-     "alt": "SA3.13",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 54,
-   "titulo": "Todos: SA3.14",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_29.jpg",
-     "alt": "SA3.14",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 55,
-   "titulo": "Todos: SA3.28",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_30.jpg",
-     "alt": "SA3.28",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 56,
-   "titulo": "Todos: SA3.29",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_31.jpg",
-     "alt": "SA3.29",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 57,
-   "titulo": "Todos: SA4.17",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_32.jpg",
-     "alt": "SA4.17",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 58,
-   "titulo": "Todos: SA4.19",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_33.jpg",
-     "alt": "SA4.19",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 59,
-   "titulo": "Todos: A Marika antiga",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_34.jpg",
-     "alt": "A Marika antiga",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 60,
-   "titulo": "Todos: A Marika nova",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_35.jpg",
-     "alt": "A Marika nova",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 61,
-   "titulo": "Todos: A Marika no padrão (teste)",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/todos_36.jpg",
-     "alt": "A Marika no padrão (teste)",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato de hoje, no jeito de agora.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (o que já existe)",
-   "custo": "nenhum"
-  },
-  {
-   "n": 62,
-   "titulo": "O vendedor refeito no mapa, antes e depois",
+   "n": 64,
+   "titulo": "O mestre 2, com rosto",
    "antes": {
     "tipo": "imagem",
-    "src": "midia/dia-0/vendedor_mapa_antes.png",
-    "alt": "O boneco do mapa antigo do vendedor",
-    "quadro": true,
-    "pixel": true
+    "src": "midia/dia-0/rosto_mestre2_antes.jpg",
+    "alt": "O mestre 2, antes",
+    "quadro": true
    },
    "depois": {
     "tipo": "imagem",
-    "src": "midia/dia-0/vendedor_mapa_novo.gif",
-    "alt": "O boneco do mapa novo do vendedor andando",
-    "quadro": true,
-    "pixel": true
+    "src": "midia/dia-0/rosto_mestre2_depois.jpg",
+    "alt": "O mestre 2, com rosto",
+    "quadro": true
    },
-   "e": "O boneco do mapa novo do vendedor, no jeito do herói e da Marika (em cima, o herói à esquerda e a Marika à direita, pra comparar), andando nas quatro direções: em cima, de frente; embaixo, pra esquerda, pra direita e de costas.",
-   "sentir": "Que é o mesmo vendedor, no mesmo jogo que os outros.",
-   "quem": "T2 (Retro Diffusion)",
-   "custo": "US$ 1,38 (com uma primeira tentativa que saiu sem forma)"
+   "e": "O mesmo retrato, a mesma roupa e o mesmo jeito; agora com o rosto à mostra, como você pediu.",
+   "sentir": "Que dá pra ver quem é e o que sente.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 65,
+   "titulo": "O mestre 3, com rosto",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_mestre3_antes.jpg",
+    "alt": "O mestre 3, antes",
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_mestre3_depois.jpg",
+    "alt": "O mestre 3, com rosto",
+    "quadro": true
+   },
+   "e": "O mesmo retrato, a mesma roupa e o mesmo jeito; agora com o rosto à mostra, como você pediu.",
+   "sentir": "Que dá pra ver quem é e o que sente.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 66,
+   "titulo": "O mestre 4, com rosto",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_mestre4_antes.jpg",
+    "alt": "O mestre 4, antes",
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_mestre4_depois.jpg",
+    "alt": "O mestre 4, com rosto",
+    "quadro": true
+   },
+   "e": "O mesmo retrato, a mesma roupa e o mesmo jeito; agora com o rosto à mostra, como você pediu.",
+   "sentir": "Que dá pra ver quem é e o que sente.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 67,
+   "titulo": "O eco 5, com rosto",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_eco5_antes.jpg",
+    "alt": "O eco 5, antes",
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_eco5_depois.jpg",
+    "alt": "O eco 5, com rosto",
+    "quadro": true
+   },
+   "e": "O mesmo retrato, a mesma roupa e o mesmo jeito; agora com o rosto à mostra, como você pediu.",
+   "sentir": "Que dá pra ver quem é e o que sente.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 68,
+   "titulo": "SA2.12, com rosto",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_sa2_12_antes.jpg",
+    "alt": "SA2.12, antes",
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_sa2_12_depois.jpg",
+    "alt": "SA2.12, com rosto",
+    "quadro": true
+   },
+   "e": "O mesmo retrato, a mesma roupa e o mesmo jeito; agora com o rosto à mostra, como você pediu.",
+   "sentir": "Que dá pra ver quem é e o que sente.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 69,
+   "titulo": "SA3.28, com rosto",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_sa3_28_antes.jpg",
+    "alt": "SA3.28, antes",
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_sa3_28_depois.jpg",
+    "alt": "SA3.28, com rosto",
+    "quadro": true
+   },
+   "e": "O mesmo retrato, a mesma roupa e o mesmo jeito; agora com o rosto à mostra, como você pediu.",
+   "sentir": "Que dá pra ver quem é e o que sente.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 70,
+   "titulo": "SA3.13, com rosto",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_sa3_13_antes.jpg",
+    "alt": "SA3.13, antes",
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/rosto_sa3_13_depois.jpg",
+    "alt": "SA3.13, com rosto",
+    "quadro": true
+   },
+   "e": "O mesmo retrato, a mesma roupa e o mesmo jeito; agora com o rosto à mostra, como você pediu.",
+   "sentir": "Que dá pra ver quem é e o que sente.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 71,
+   "titulo": "O ferreiro, frio de verdade",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/ferreiro_frio_antes.jpg",
+    "alt": "O ferreiro frio, antes",
+    "quadro": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/ferreiro_frio_depois.jpg",
+    "alt": "O ferreiro frio de verdade",
+    "quadro": true
+   },
+   "e": "O ferreiro frio, agora em cor: a pele fria, gelo na barba e nos braços, a luz fria, em vez do preto e branco.",
+   "sentir": "Que ele está congelando.",
+   "quem": "T2 (na OpenAI, a partir do retrato de hoje)",
+   "custo": "US$ 0,24"
+  },
+  {
+   "n": 72,
+   "titulo": "A Marika no estilo novo: cinco rostos",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_p_calma.jpg",
+     "alt": "A Marika: a calma",
+     "quadro": true,
+     "rotulo": "A calma"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_p_sorriso.jpg",
+     "alt": "A Marika: o sorriso",
+     "quadro": true,
+     "rotulo": "O sorriso"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_p_surpresa.jpg",
+     "alt": "A Marika: a surpresa",
+     "quadro": true,
+     "rotulo": "A surpresa"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_p_cansaco.jpg",
+     "alt": "A Marika: o cansaço",
+     "quadro": true,
+     "rotulo": "O cansaço"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_p_raiva.jpg",
+     "alt": "A Marika: a raiva",
+     "quadro": true,
+     "rotulo": "A raiva"
+    }
+   ],
+   "e": "A calma, o sorriso, a surpresa, o cansaço e a raiva, na base que você aprovou (o contorno grosso, a cor forte). As sete poses dela no estilo novo ficaram guardadas para o jogo.",
+   "sentir": "Que ela está sempre no controle.",
+   "quem": "T2 (na OpenAI, a partir da base aprovada)",
+   "custo": "US$ 1,20"
   }
  ],
  "ousada": null,

@@ -103,5 +103,43 @@
   "sentir": "Que ela está sempre no controle.",
   "quem": "T2 (na OpenAI, a partir do rosto 5; os círculos por código)",
   "custo": "US$ 1,20 (mais US$ 1,20 da primeira rodada, que saiu comum demais)"
+ },
+ {
+  "n": 6,
+  "titulo": "A Marika no jeito dos outros",
+  "midias": [
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/cmp_marika_padrao.png",
+    "alt": "A Marika no jeito dos outros",
+    "quadro": true
+   }
+  ],
+  "e": "O rosto 5 com o contorno mais grosso, a sombra mais marcada e a cor mais forte, como os outros. Sua nota (2/12): 5 de 5. Os rostos e as outras imagens dela saem desta base.",
+  "sentir": "Que ela fica no mesmo jogo que os outros.",
+  "quem": "T2 (na OpenAI)",
+  "custo": "US$ 0,24"
+ },
+ {
+  "n": 7,
+  "titulo": "O vendedor refeito no mapa",
+  "antes": {
+   "tipo": "imagem",
+   "src": "midia/galeria/vendedor_mapa_antes.png",
+   "alt": "O boneco antigo do vendedor",
+   "quadro": true,
+   "pixel": true
+  },
+  "depois": {
+   "tipo": "imagem",
+   "src": "midia/galeria/vendedor_mapa_novo.gif",
+   "alt": "O boneco novo do vendedor andando",
+   "quadro": true,
+   "pixel": true
+  },
+  "e": "O boneco do mapa novo do vendedor, no jeito do herói e da Marika. Sua nota (2/12): 4 de 5, Bom.",
+  "sentir": "Que é o mesmo vendedor, no mesmo jogo que os outros.",
+  "quem": "T2 (Retro Diffusion)",
+  "custo": "US$ 1,38"
  }
 ]
