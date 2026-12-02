@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E4",
+   "titulo": "A defesa do herói com o corpo (versão 3: as poses do Retro Diffusion)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e4_defesa_rd_v3.mp4",
+     "capa": "midia/estudo/e4_defesa_rd_v3_capa.jpg"
+    }
+   ],
+   "e": "Na versão 2 você deu nota 2 e pediu pra usar o Retro Diffusion pra animar ele recebendo o golpe. O Retro Diffusion desenhou 3 poses novas a partir da guarda com a espada: 1) a espada reta no alto, com as duas mãos; 2) o golpe chega e o corpo vai pra baixo, com as pernas bem abertas; 3) o recuo, um passo pra trás. O código fez o resto: o tempo, os quadros do meio (60 por segundo), a cabeça (o Retro Diffusion deixou o cabelo preto em 2 poses) e o tamanho (a pose do golpe veio maior; diminuí pra ficar igual às outras). O peso é o pesado da E5: a pausa, o tremor e o som. No vídeo: em cima a defesa de hoje, embaixo a nova; depois a mesma luta 4 vezes mais devagar; no fim, as 4 poses com o nome de cada uma. Escreva a nota e o que mudar.",
+   "sentir": "Que o golpe chega pesado e ele aguenta com o corpo inteiro.",
+   "quem": "T1 (o tempo e o peso; as poses do Retro Diffusion)",
+   "custo": "US$ 0,90 (5 pedidos no Retro Diffusion; a pose do golpe precisou de 3 tentativas)"
+  },
+  {
    "n": "T5-12",
    "titulo": "O sangue do golpe (versão 1)",
    "midias": [
@@ -18,34 +33,6 @@
    "e": "O que mais se vê na luta, junto do acerto. Hoje: os respingos nascem todos no mesmo quadro, num bolo vermelho em cima do inimigo branco, e o bolo fica parado a pausa inteira do golpe (8 quadros); os respingos são bolas grandes; no chão, cada respingo vira mancha larga num quadro só, e a mancha fica escura e depois cinza de uma vez. No vídeo, a luta de verdade (o mesmo golpe nos três), primeiro na velocidade do jogo e depois 4 vezes mais devagar: a) hoje no jogo; b) o novo: na pausa do golpe o inimigo branco fica limpo, e o jato sai quando o corpo volta a andar, em 3 quadros, aberto pro lado de fora; um borrifo fino que o ar freia e que some antes do chão, e respingos menores, cada um um risco do tamanho da velocidade dele; no chão o respingo se alarga em 5 quadros e às vezes solta um respingo pequeno que pula; a mancha escurece e vira cinza aos poucos, e dela sobe um fio de cinza; c) o mesmo, num vermelho mais escuro. Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: o sangue sai sempre do mesmo ponto do peito, não do lugar exato onde a lâmina bateu.",
    "sentir": "Que o golpe entrou de verdade, sem tirar o olho do inimigo.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "E4",
-   "titulo": "A defesa do herói com o corpo (versão 3: as poses do Retro Diffusion)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e4_defesa_rd.mp4",
-     "capa": "midia/estudo/e4_defesa_rd_capa.jpg",
-     "rotulo": "O vídeo: à esquerda a defesa de hoje, à direita a nova, com o peso"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e4_rd_poses.jpg",
-     "alt": "As 4 poses: a guarda, a espada no alto, o golpe chega, o recuo",
-     "rotulo": "As 4 poses, com o nome de cada uma"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e4_rd_passos.jpg",
-     "alt": "A defesa nova quadro a quadro",
-     "rotulo": "A defesa nova, quadro a quadro"
-    }
-   ],
-   "e": "Na versão 2 você deu nota 2 e pediu pra usar o Retro Diffusion pra animar ele recebendo o golpe. O Retro Diffusion desenhou 3 poses novas a partir da guarda com a espada: 1) a espada reta no alto, com as duas mãos; 2) o golpe chega e o corpo vai pra baixo, com as pernas bem abertas; 3) o recuo, um passo pra trás. O código fez o resto: o tempo, os quadros do meio (60 por segundo), a cabeça (o Retro Diffusion deixou o cabelo preto em 2 poses) e o tamanho (a pose do golpe veio maior; diminuí pra ficar igual às outras). O peso é o pesado da E5: a pausa, o tremor e o som. No vídeo, à esquerda está a defesa de hoje e à direita a nova. Na primeira foto estão as 4 poses com o nome. Escreva a nota e o que mudar.",
-   "sentir": "Que o golpe chega pesado e ele aguenta com o corpo inteiro.",
-   "quem": "T1 (o tempo e o peso; as poses do Retro Diffusion)",
-   "custo": "US$ 0,90 (5 pedidos no Retro Diffusion; a pose do golpe precisou de 3 tentativas)"
   },
   {
    "n": "T5-11",
