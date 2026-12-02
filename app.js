@@ -278,6 +278,25 @@ async function capa() {
       '<br><span class="quando">' + esc(d.quando) + '</span>';
     return '<li>' + (d.no_ar ? '<a href="dia.html?d=' + esc(d.n) + '">' + txt + '</a>' : '<span class="fechado">' + txt + '</span>') + '</li>';
   }).join('');
+  await areaT1();
+}
+// A area do T1 na capa (o Gabriel, 02/12: "crie uma area na mesma pagina so pra voce"): as animacoes do estudo da fluidez
+// feitas pelo T1 (as pecas do dados/dia-estudo.json com "T1" no quem), a mais nova em cima, com a nota embaixo de cada uma.
+// A nota e a mesma da pagina do estudo (o DIA do estudo): dar aqui ou la da no mesmo.
+async function areaT1() {
+  const el = $('#area-t1'); if (!el) return;
+  let d;
+  try { d = await ler('dados/dia-estudo.json'); } catch (e) { el.hidden = true; return; }
+  const minhas = (d.pecas || []).filter(p => String(p.quem || "").startsWith("T1"));
+  if (!minhas.length) { el.hidden = true; return; }
+  DIA = { n: d.n, tema: d.tema || '', rotulo: d.rotulo || '' };
+  el.innerHTML = '<h2>A área do T1: as animações novas</h2>' +
+    '<p class="sub">O estudo da fluidez. A mais nova em cima. Dê a nota embaixo de cada vídeo e aperte Enviar.</p>' +
+    '<p id="chave-ok" class="chave-ok" hidden>Chave guardada neste aparelho. <button type="button" class="esquecer">Esquecer a chave deste aparelho</button></p>' +
+    '<p id="fila-estado" class="fila-estado" role="status" aria-live="polite"></p>' +
+    minhas.map(p => peca(p, '', 'Peça ' + p.n)).join('');
+  el.hidden = false;
+  ligarVotos(el);
 }
 async function dia() {
   const n = new URLSearchParams(location.search).get('d') || '0';
