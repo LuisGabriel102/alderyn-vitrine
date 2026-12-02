@@ -1,1 +1,67 @@
-[]
+[
+ {
+  "n": 1,
+  "titulo": "A magia de teste: a carga, quatro jeitos",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/magia_carga_4jeitos.mp4",
+    "capa": "midia/galeria/magia_carga_4jeitos_capa.jpg"
+   }
+  ],
+  "e": "O cajado acendendo antes de soltar. a: a pedra esquenta do vermelho ao branco e solta faíscas; b: pontos de luz caem pra dentro da pedra; c: uma chama nasce e cresce; d: três batidas, cada uma mais forte, com um anel. Sua nota (2/12): 5 de 5, Amei. A que você mais gostou foi a B; o braço ainda vai ficar mais solto.",
+  "sentir": "A força juntando na ponta do cajado, cada vez mais forte.",
+  "quem": "T5 (os efeitos, por código)"
+ },
+ {
+  "n": 2,
+  "titulo": "A magia de teste: o voo, quatro jeitos",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/magia_voo_4jeitos.mp4",
+    "capa": "midia/galeria/magia_voo_4jeitos_capa.jpg"
+   }
+  ],
+  "e": "A magia no ar, do cajado até o inimigo. a: uma bola de brasa que balança; b: um risco de luz rápido; c: três brasas pequenas que chegam juntas; d: sobe em arco e cai, com um rastro de cinza e brasa. Sua nota (2/12): 5 de 5, Amei.",
+  "sentir": "Que a magia tem peso e vai direto no alvo.",
+  "quem": "T5 (os efeitos, por código)"
+ },
+ {
+  "n": 3,
+  "titulo": "A magia de teste: o impacto, quatro jeitos",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/magia_impacto_4jeitos.mp4",
+    "capa": "midia/galeria/magia_impacto_4jeitos_capa.jpg"
+   }
+  ],
+  "e": "A magia chegando no inimigo. a: um clarão branco, as faíscas quicam no chão; b: uma onda corre deitada no chão; c: o fogo sobe do chão debaixo dele; d: um clarão curto e a cinza sobe devagar. Sua nota (2/12): 5 de 5, Amei.",
+  "sentir": "Que acertou de verdade.",
+  "quem": "T5 (os efeitos, por código)"
+ },
+ {
+  "n": 4,
+  "titulo": "A Marika: o rosto escolhido (o 5)",
+  "midias": [
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_rosto5.png",
+    "alt": "A Marika com o rosto 5",
+    "quadro": true,
+    "rotulo": "O retrato"
+   },
+   {
+    "tipo": "imagem",
+    "src": "midia/galeria/marika_rosto5_perto.jpg",
+    "alt": "O rosto de perto",
+    "rotulo": "O rosto de perto"
+   }
+  ],
+  "e": "O rosto 5 (coração), que você escolheu entre cinco (2/12): o cabelo do A, o vermelho escuro com a trança, e os olhos claros e brilhantes com um pouco dos círculos.",
+  "sentir": "Que é ela, de relance.",
+  "quem": "T2 (na OpenAI; os círculos por código)",
+  "custo": "US$ 0,96 (os quatro rostos novos da escolha)"
+ }
+]

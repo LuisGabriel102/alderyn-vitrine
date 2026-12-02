@@ -2,24 +2,8 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "Hoje o laboratório se montou. A estreia: a Marika como ela está hoje no jogo, parada (ela ganha vida no dia 5), e os primeiros testes da magia, que é o tema de amanhã. Novo em 2/12, à tarde: cinco rostos da Marika, lá embaixo (a 1 é o rosto de hoje, no A que você escolheu). E na peça 6, os cinco rostos de humor no rosto 5.",
+ "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. As três peças da magia (5 de 5) e o rosto escolhido da Marika estão na Galeria (o link no alto da página). Ficam a peça 2, o boneco do mapa com os olhos brilhantes (depois da sua nota), e a peça 6, os cinco rostos de humor refeitos com o jeito dela.",
  "pecas": [
-  {
-   "n": 1,
-   "titulo": "A Marika: o retrato",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_retrato.png",
-     "alt": "O retrato da Marika",
-     "quadro": true
-    }
-   ],
-   "e": "O retrato dela como está hoje no jogo, parado.",
-   "sentir": "Que você reconhece quem é, de relance.",
-   "quem": "T2 (já estava no jogo)",
-   "custo": "nenhum (já estava no jogo)"
-  },
   {
    "n": 2,
    "titulo": "A Marika: o boneco do mapa, antes e depois",
@@ -43,50 +27,8 @@
    }
   },
   {
-   "n": 3,
-   "titulo": "A magia de teste: a carga, quatro jeitos",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/dia-0/magia_carga_4jeitos.mp4",
-     "capa": "midia/dia-0/magia_carga_4jeitos_capa.jpg"
-    }
-   ],
-   "e": "O cajado acendendo antes de soltar. a: a pedra esquenta do vermelho ao branco e solta faíscas; b: pontos de luz caem pra dentro da pedra; c: uma chama nasce e cresce; d: três batidas, cada uma mais forte, com um anel.",
-   "sentir": "A força juntando na ponta do cajado, cada vez mais forte.",
-   "quem": "T5 (os efeitos, por código)"
-  },
-  {
-   "n": 4,
-   "titulo": "A magia de teste: o voo, quatro jeitos",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/dia-0/magia_voo_4jeitos.mp4",
-     "capa": "midia/dia-0/magia_voo_4jeitos_capa.jpg"
-    }
-   ],
-   "e": "A magia no ar, do cajado até o inimigo. a: uma bola de brasa que balança; b: um risco de luz rápido; c: três brasas pequenas que chegam juntas; d: sobe em arco e cai, com um rastro de cinza e brasa.",
-   "sentir": "Que a magia tem peso e vai direto no alvo.",
-   "quem": "T5 (os efeitos, por código)"
-  },
-  {
-   "n": 5,
-   "titulo": "A magia de teste: o impacto, quatro jeitos",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/dia-0/magia_impacto_4jeitos.mp4",
-     "capa": "midia/dia-0/magia_impacto_4jeitos_capa.jpg"
-    }
-   ],
-   "e": "A magia chegando no inimigo. a: um clarão branco, as faíscas quicam no chão; b: uma onda corre deitada no chão; c: o fogo sobe do chão debaixo dele; d: um clarão curto e a cinza sobe devagar.",
-   "sentir": "Que acertou de verdade.",
-   "quem": "T5 (os efeitos, por código)"
-  },
-  {
    "n": 6,
-   "titulo": "A Marika: cinco rostos, no rosto 5",
+   "titulo": "A Marika: cinco rostos, com o jeito dela",
    "midias": [
     {
      "tipo": "imagem",
@@ -119,109 +61,12 @@
      "rotulo": "A raiva"
     }
    ],
-   "e": "O rosto 5 que você escolheu, no mesmo retrato; só a cara muda: a calma, o sorriso, a surpresa, o cansaço e a raiva. Os olhos claros e brilhantes, com um pouco dos círculos.",
-   "sentir": "Que é sempre ela, em cinco jeitos de estar.",
+   "e": "Os cinco rostos refeitos com o jeito dela, depois da sua palavra (2/12): a calma de quem sabe um segredo; o sorriso de lado, olhando por baixo dos cílios; a surpresa de mentira, provocando; o cansaço de quem olha de cima, de pouco caso; a raiva fria, com um sorriso fino. O mesmo rosto 5 e a mesma roupa; os olhos claros e brilhantes, com um pouco dos círculos.",
+   "sentir": "Que ela está sempre no controle.",
    "quem": "T2 (na OpenAI, a partir do rosto 5; os círculos por código)",
-   "custo": "US$ 1,20"
+   "custo": "US$ 1,20 (mais US$ 1,20 da primeira rodada, que saiu comum demais)"
   }
  ],
- "ab": {
-  "titulo": "A Marika: qual rosto?",
-  "pergunta": "Cinco rostos da Marika. Você ficou com a 5 (coração).",
-  "opcoes": [
-   {
-    "n": 1,
-    "rotulo": "1 · o rosto de hoje",
-    "midia": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_cor_a.png",
-     "alt": "A Marika com o rosto de hoje e o cabelo vermelho escuro",
-     "quadro": true
-    },
-    "perto": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto1_perto.jpg",
-     "alt": "O rosto de perto"
-    },
-    "nota": "O rosto de hoje, com o cabelo e os olhos do A, sem círculos."
-   },
-   {
-    "n": 2,
-    "rotulo": "2 · anguloso",
-    "midia": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto2.png",
-     "alt": "A Marika com um rosto mais anguloso",
-     "quadro": true
-    },
-    "perto": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto2_perto.jpg",
-     "alt": "O rosto de perto"
-    },
-    "nota": "Um rosto mais anguloso: o osso do rosto alto, o queixo fino, o nariz reto, a boca fina e os olhos mais finos; um olhar frio e sério."
-   },
-   {
-    "n": 3,
-    "rotulo": "3 · suave",
-    "midia": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto3.png",
-     "alt": "A Marika com um rosto mais suave e redondo",
-     "quadro": true
-    },
-    "perto": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto3_perto.jpg",
-     "alt": "O rosto de perto"
-    },
-    "nota": "Um rosto mais suave e redondo: as bochechas fofas, o queixo pequeno, o nariz pequeno, a boca grossa e os olhos maiores; um olhar gentil."
-   },
-   {
-    "n": 4,
-    "rotulo": "4 · maduro",
-    "midia": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto4.png",
-     "alt": "A Marika com um rosto longo e maduro",
-     "quadro": true
-    },
-    "perto": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto4_perto.jpg",
-     "alt": "O rosto de perto"
-    },
-    "nota": "Um rosto longo e maduro: o maxilar marcado, o nariz mais longo, os olhos meio fechados e uma pinta embaixo de um olho; um olhar seguro."
-   },
-   {
-    "n": 5,
-    "rotulo": "5 · coração",
-    "midia": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto5.png",
-     "alt": "A Marika com um rosto em forma de coração",
-     "quadro": true
-    },
-    "perto": {
-     "tipo": "imagem",
-     "src": "midia/dia-0/marika_rosto5_perto.jpg",
-     "alt": "O rosto de perto"
-    },
-    "nota": "Um rosto em forma de coração: a testa larga, o queixo delicado, os olhos puxados para cima, sardas no nariz e nas bochechas e a boca um pouco mais larga; um olhar curioso."
-   }
-  ],
-  "nota": "O cabelo do A (o vermelho escuro e a trança), os olhos claros e brilhantes, a roupa e a gola ficam iguais: só o rosto muda. Da 2 à 5, um pouco dos círculos nos olhos, como você pediu. Embaixo de cada uma, o rosto de perto.",
-  "quem": "T2 (a 1 por código; da 2 à 5 na IA, com os círculos por código)",
-  "custo": "US$ 0,96"
- },
  "ousada": null,
- "pedidos": [
-  {
-   "n": "Pedido 1",
-   "o_que": "O boneco do mapa da Marika refeito, no tamanho e no capricho do boneco do herói, com a cor que você escolher acima (as quatro vistas e o andar)",
-   "preco": "uns US$ 0,84 (com refazer, até US$ 2,52)",
-   "onde": "Retro Diffusion (o mesmo jeito do boneco do herói; não sai do dinheiro do herói)",
-   "nota": "Feito em 2/12: o boneco novo está na peça 2, lá em cima. Custou US$ 1,56."
-  }
- ]
+ "pedidos": []
 }
