@@ -4,5 +4,20 @@
  "quando": "de 02/12 a 08/12, uma animação por vez",
  "tema": "a fluidez (T1 e T5)",
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na área do T1) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
- "pecas": []
+ "pecas": [
+  {
+   "n": "E2",
+   "titulo": "O golpe de espada com o corpo inteiro (versão 3: o fim firme)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e2_golpe_v3.mp4",
+     "capa": "midia/estudo/e2_golpe_v3_capa.jpg"
+    }
+   ],
+   "e": "A sua nota da versão 2 (3 de 5): a c ficou melhor, mas no fim o braço ficava mole. A causa: com o braço quase todo aberto, a junta do meio trocava de lado a cada desenho. a) o golpe de hoje do jogo. b) a versão 2. c) a versão 3: o braço continua reto no golpe; depois do impacto ele segura parado e volta de uma vez pra guarda, firme. O que ainda está fraco: no meio da descida só cabem 2 desenhos; o pé de trás não empurra; a capa ainda não segue o corpo (é a parte do T5).",
+   "sentir": "Que o golpe chega longe e o braço fica firme até o fim.",
+   "quem": "T1 (o corpo)"
+  }
+ ]
 }
