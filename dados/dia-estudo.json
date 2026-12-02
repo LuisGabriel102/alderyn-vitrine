@@ -15,7 +15,7 @@
      "capa": "midia/estudo/t2_5v2_lanca_capa.jpg"
     }
    ],
-   "e": "Você disse na versão 1: consegue deixar o golpe mais longo? parece que ele para na metade. A causa: ele não saía do lugar, então a ponta só andava uns 22 pixels. Na versão 2 ele dá um passo: o pé de trás fica preso no chão onde estava, o pé da frente vai pra frente, e o corpo de cima e a lança vão junto. Agora a ponta anda uns 41 pixels (quase o dobro), e a lança fica lá na frente um pouco mais no fim do golpe. Na volta, a troca do desenho da estocada pro da guarda não pula mais (os pixels de um e do outro se misturam por um instante). O quadro ficou mais largo pra ponta caber; no jogo, o passo pode vir do próprio motor (o herói já vai pra frente quando ataca). No vídeo: a) a versão 1, b) a versão 2. Sem custo.",
+   "e": "Você disse na versão 1: consegue deixar o golpe mais longo? parece que ele para na metade. A causa: ele não saía do lugar, então a ponta só andava uns 22 pixels. Na versão 2 ele dá um passo: o pé de trás fica preso no chão onde estava, o pé da frente vai pra frente, e o corpo de cima e a lança vão junto. Agora a ponta anda uns 41 pixels (quase o dobro), e a lança fica lá na frente um pouco mais no fim do golpe. Na volta, a troca do desenho da estocada pro da guarda não pula mais (por um instante, cada pixel vem de um dos dois desenhos). O quadro ficou mais largo pra ponta caber; no jogo, o passo pode vir do próprio motor (o herói já vai pra frente quando ataca). No vídeo: a) a versão 1, b) a versão 2. Sem custo.",
    "sentir": "Que a estocada vai até o fim, longe, e não para no meio.",
    "quem": "T2 (o desenho)"
   },
