@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-10",
+   "titulo": "O acerto: o empurrão, a cor e o número do dano (versão 2)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_10v2_acerto.mp4",
+     "capa": "midia/estudo/t5_10v2_acerto_capa.jpg"
+    }
+   ],
+   "e": "A sua nota na versão 1 foi 4: \"os 3 estão quase iguais\". Agora são só duas colunas, 3 vezes mais perto, e o novo muda o que se vê. 1) O empurrão: hoje o inimigo treme 10 pixels pra um lado e pro outro a cada quadro. No novo, o golpe empurra ele 16 pixels pra trás em 2 quadros, e ele volta macio pro lugar (passa um pouco e assenta). 2) A cor: hoje o branco do golpe apaga em linha reta. No novo, o branco fica limpo durante a parada e depois passa pelo vermelho antes de sumir. 3) O número: hoje ele aparece inteiro de uma vez e quica. No novo, ele nasce com o dobro do tamanho, diminui até o tamanho certo e sobe devagar. No vídeo: duas vezes na velocidade do jogo, depois 4 vezes mais devagar. Gravado dentro do jogo, com o mesmo golpe nas duas colunas. Sem desenho novo e sem gasto. O que ainda está fraco: 1) no primeiro quadro o número grande fica um pouco borrado (é a mesma imagem, aumentada); 2) a barra de vida embaixo do inimigo também fica vermelha junto com ele; 3) o empurrão é igual em todo golpe (o golpe forte podia jogar ele mais longe).",
+   "sentir": "Que o golpe jogou o inimigo pra trás e doeu nele, e o número se lê sem esforço.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "T5-12",
    "titulo": "O sangue do golpe (versão 2)",
    "midias": [
