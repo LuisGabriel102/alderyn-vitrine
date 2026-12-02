@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-2",
+   "titulo": "A Centelha chegando no herói (versão 2: a B e a C juntas)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_2_centelha_v2.mp4",
+     "capa": "midia/estudo/t5_2_centelha_v2_capa.jpg"
+    }
+   ],
+   "e": "A sua nota da versão 1 (5 de 5): tentar juntar a C e a B; a fogueira C foi pra Galeria. a) hoje no jogo: o rastro some de uma vez. b) a de 01/12. c) a versão 1. d) a nova, as duas juntas: as Centelhas saem para um anel largo em volta dele, como na b (vão até 179 pixels do peito; na c iam até 98), e antes de pararem viram e entram nele cada vez mais rápido, como na c. Nenhuma para no ar e todas entram em até 62 quadros (na c, uma ficava rodando sem entrar). A luz no herói ficou mais fraca, pra não apagar o rosto. O que ainda está fraco: longe dele, no meio do voo, elas viram riscos soltos (mais faísca que Centelha); dá pra pôr a cabeça de brasa maior.",
+   "sentir": "Que o que era seu volta de todo lado.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E2",
    "titulo": "O golpe de espada: a mão firme no fim, três jeitos (escolha um)",
    "midias": [
