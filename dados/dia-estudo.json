@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-9",
+   "titulo": "A luz em volta do fogo da forja (versão 2: a C, com o fogo novo)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_9_luz_v2.mp4",
+     "capa": "midia/estudo/t5_9_luz_v2_capa.jpg"
+    }
+   ],
+   "e": "A sua nota da versão 1 (4 de 5): a opção C ficou boa. Então a luz é a C, do jeito que você escolheu, e agora com o fogo novo da T5-8 (o por código, que levou 5) dentro do jogo, no lugar do desenho que troca aos saltos. É como os dois vão ficar juntos no jogo. No vídeo, a forja gravada dentro do jogo: a) hoje no jogo; b) a versão 1 (a C, com o fogo de hoje); c) a C, com o fogo novo. Embaixo, a força da luz nos últimos 2 segundos. Testei também a luz seguindo a força do fogo novo: ficou calma demais e perdeu a vida da C, por isso ficou de fora. Sem desenho novo e sem gasto.",
+   "sentir": "Que a luz vem do fogo e está viva, sem piscar.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "T5-10",
    "titulo": "O acerto: o branco e o número do dano (versão 1)",
    "midias": [
