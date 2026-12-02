@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E3",
+   "titulo": "O golpe de espada em 3 ritmos (versão 1, escolha um)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e3_ritmos.mp4",
+     "capa": "midia/estudo/e3_ritmos_capa.jpg"
+    }
+   ],
+   "e": "O tema de amanhã (os golpes). É o mesmo golpe de espada que você aprovou na E2 (o M2, \"ficou bom\"), com os mesmos desenhos e o mesmo rastro: só muda quanto tempo cada desenho fica na tela. a) o de hoje, como está; b) rápido: quase sem subida, o golpe chega em 0,32 segundo; c) segura e solta: sobe, para no alto, corta em 4 quadros e para no golpe (parar, passar rápido, parar); d) pesado: sobe devagar, corta, fica mais tempo parado no golpe e volta devagar (chega em 0,68 segundo). No vídeo: primeiro os 4 juntos (3 vezes), depois cada um sozinho, grande, e no fim uma faixa colorida que mostra onde cada um passa o tempo. O que ainda está fraco: como os desenhos são os mesmos 24, no rápido alguns desenhos da subida pulam, e no pesado o corte repete desenho. O que você escolher vira o ritmo do golpe de espada. Escreva a letra e a nota.",
+   "sentir": "Que o golpe tem força: para antes, passa rápido e para no acerto.",
+   "quem": "T1 (o corpo no tempo)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E6",
    "titulo": "O golpe novo dos inimigos do círculo 1 (versão 2: o I06 e o N02)",
    "midias": [
