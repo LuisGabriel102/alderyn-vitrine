@@ -6,6 +6,28 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E5",
+   "titulo": "O golpe do inimigo 1 pelo Retro Diffusion, inteiro (versão 5, escolha um)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e5_rd2_desenhos.jpg",
+     "alt": "Os desenhos do golpe: em cima a versão 4, que para na metade; embaixo a nova, em que o golpe vai até a ponta da espada ir pro chão",
+     "rotulo": "Os desenhos: a versão 4 e a nova"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e5_rd2.mp4",
+     "capa": "midia/estudo/e5_rd2_capa.jpg",
+     "rotulo": "O vídeo de perto: hoje, o RD inteiro e o RD inteiro com o jeito vivo"
+    }
+   ],
+   "e": "Você disse que o golpe parava na metade. É verdade: na primeira tentativa, a IA parava a espada na frente e já voltava pra guarda. Fiz uma segunda tentativa (mais US$ 0,25; agora US$ 0,50 dos 0,75): a partir do desenho com a espada no alto, a IA fez só a descida, inteira, até a ponta da espada ir pro chão na frente dele. A subida da primeira e a descida da segunda ficaram numa linha só, e ele segura a pose baixa um instante antes de voltar pra guarda. As cores são as do inimigo no jogo. O golpe chega no mesmo instante de hoje. No vídeo, com o nome escrito: hoje; o RD inteiro; e o RD inteiro com o jeito vivo (30 por segundo). Escreva embaixo qual fica.",
+   "sentir": "Que o inimigo vai até o fim do golpe, com força.",
+   "quem": "T1 (o corpo; o desenho do Retro Diffusion)",
+   "custo": "US$ 0,50 (Retro Diffusion, 2 tentativas)"
+  },
+  {
    "n": "T5-3",
    "titulo": "O golpe de cajado (versão 5: desenhado pelo Retro Diffusion)",
    "midias": [
@@ -32,28 +54,6 @@
    "e": "Você disse: a lança está muito ruim. No golpe que você viu (a), a lança passa na altura do rosto e quase não vai pra frente. Agora, a partir da guarda da lança que você aprovou (a T2-3): 1) ele puxa a lança pra trás e segura um instante; 2) a estocada: o joelho da frente pra frente, a perna de trás reta, o corpo pra frente e os dois braços pra frente, a lança reta na altura da cintura, sem subir; 3) para no acerto e volta à guarda. A ponta anda uns 22 pixels. O tempo é o do documento do movimento. No fim do vídeo, a câmera lenta. As duas primeiras tentativas de animação no Retro Diffusion trocaram a roupa dele (uma peça escura no peito no lugar da túnica) e uma virou pro outro lado: ficaram de fora. A pose da estocada veio de uma edição da guarda (a roupa certa); o puxar pra trás e a ida pra frente são do código. Custo da lança: US$ 0,68 (2 tentativas que não serviram e a edição).",
    "sentir": "Que a estocada é reta, forte e vai pra frente, e a roupa dele não muda.",
    "quem": "T2 (o desenho)"
-  },
-  {
-   "n": "E5",
-   "titulo": "O golpe do inimigo 1 desenhado pelo Retro Diffusion (versão 4, escolha um)",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e5_rd_desenhos.jpg",
-     "alt": "Os desenhos do golpe: em cima o de hoje, em que o braço pula do alto pra frente; embaixo o do Retro Diffusion, em que o braço faz o caminho inteiro",
-     "rotulo": "Os desenhos: hoje e o do Retro Diffusion"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e5_rd.mp4",
-     "capa": "midia/estudo/e5_rd_capa.jpg",
-     "rotulo": "O vídeo de perto: hoje, o RD puro e o RD com o jeito vivo"
-    }
-   ],
-   "e": "Você escolheu o Retro Diffusion. Deu certo na primeira tentativa (US$ 0,25 dos 0,75 que você liberou). A IA desenhou o golpe a partir do desenho parado do jogo: a espada vai bem pra trás, passa por cima da cabeça e desce pra frente; o braço faz o caminho inteiro. Eu limpei um rastro verde que a IA põe na espada. No vídeo, com o nome escrito: hoje; o RD puro (8 desenhos, no ritmo do jogo); e o RD com o jeito vivo da T2 (30 por segundo). Em um desenho a lâmina sai curva: é o jeito da IA de mostrar o movimento rápido. Escreva embaixo qual fica: o RD puro ou o RD com o jeito vivo.",
-   "sentir": "Que o inimigo gira o braço de verdade pra dar o golpe.",
-   "quem": "T1 (o corpo; o desenho do Retro Diffusion)",
-   "custo": "US$ 0,25 (Retro Diffusion, 1 tentativa)"
   },
   {
    "n": "T2-4",
