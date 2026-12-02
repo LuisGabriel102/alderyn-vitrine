@@ -45,6 +45,7 @@ p { margin: 0.4em 0; }
 .peca .tit { font-size: 1.15em; font-weight: 700; }
 .lado { display: flex; gap: 12px; flex-wrap: wrap; margin: 12px 0; }
 .lado figure { flex: 1 1 300px; margin: 0; }
+.lado.muitos figure { flex: 0 1 calc(50% - 6px); }
 .lado figcaption { font-size: 0.85em; color: var(--fraco); margin-bottom: 4px; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; }
 .midia { width: 100%; height: auto; display: block; border-radius: 10px; background: #000; }
 img.midia.pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
@@ -106,4 +107,4 @@ img.midia.pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
 .esquecer { font: inherit; font-size: 1em; background: none; border: 0; padding: 0; color: var(--brasa); text-decoration: underline; cursor: pointer; }
 .pedidos .voto { margin-top: 12px; }
 footer { color: var(--fraco); font-size: 0.8em; margin-top: 40px; border-top: 1px solid var(--linha); padding-top: 12px; }
-@media (max-width: 520px) { body { font-size: 19px; } .peca .num { font-size: 1.9em; } .opcoes { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { body { font-size: 19px; } .peca .num { font-size: 1.9em; } .opcoes { grid-template-columns: 1fr; } .lado.muitos figure { flex-basis: 100%; } }

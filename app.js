@@ -15,7 +15,7 @@ function midia(m) {
   return m.quadro ? '<div class="quadro">' + img.replace('class="midia', 'class="') + '</div>' : img;
 }
 function lado(itens) {
-  return '<div class="lado">' + itens.map(([rot, m]) => '<figure>' + (rot ? '<figcaption>' + esc(rot) + '</figcaption>' : '') + midia(m) + '</figure>').join('') + '</div>';
+  return '<div class="lado' + (itens.length > 2 ? ' muitos' : '') + '">' + itens.map(([rot, m]) => '<figure>' + (rot ? '<figcaption>' + esc(rot) + '</figcaption>' : '') + midia(m) + '</figure>').join('') + '</div>';
 }
 // As notas do Gabriel: embaixo de cada peca, a nota de 1 a 5, os botoes e uma caixa. O Enviar grava a nota como um issue no
 // projeto privado alderyn-notas pela API do GitHub, com a chave que ele cola uma vez em cada aparelho (fica so no navegador
