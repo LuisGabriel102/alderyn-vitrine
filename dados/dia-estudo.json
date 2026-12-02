@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-4",
+   "titulo": "As duas espadas, refeitas (versão 3: o boneco de recorte)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_4v3_duas.mp4",
+     "capa": "midia/estudo/t2_4v3_duas_capa.jpg"
+    }
+   ],
+   "e": "Você deu 2 na versão 2 e marcou: as espadas com cara de coladas, o movimento pula e o golpe não se entende. A causa dos três: as espadas iam por cima de desenhos do Retro Diffusion que mudam muito de um pro outro. A versão 3 é um boneco de recorte: 1) o corpo é o desenho do herói do jogo (o rosto, a roupa, as pernas); 2) cada braço tem duas peças, que giram no ombro e na junta do meio, e a mão vai até o ponto certo; 3) a espada do jogo fica presa em cada mão e anda junto com ela; 4) todo quadro é calculado, então nada pula. O golpe: ele arma as duas (a da frente sobe, a de trás vai pra trás), corta com as duas e elas fazem um X bem aberto na frente dele, e ele volta à guarda. No fim, a câmera lenta. No vídeo: a) o golpe do T6, b) a versão 2, c) a versão 3. Sem custo.",
+   "sentir": "Que as espadas estão presas nas mãos, o movimento não pula e as duas atacam.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "E5",
    "titulo": "O golpe do inimigo 1: a espada sempre na mesma mão (versão 7, escolha um)",
    "midias": [
@@ -26,20 +40,6 @@
    "sentir": "Que o inimigo ataca com a mesma mão do começo ao fim.",
    "quem": "T1 (o corpo; o desenho do Retro Diffusion; o jeito vivo da T2)",
    "custo": "US$ 0,75 (Retro Diffusion, 3 tentativas)"
-  },
-  {
-   "n": "T2-4",
-   "titulo": "As duas espadas, refeitas (versão 2: as duas atacam)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_4v2_duas.mp4",
-     "capa": "midia/estudo/t2_4v2_duas_capa.jpg"
-    }
-   ],
-   "e": "Você disse na versão 1: o rosto dele está diferente, as espadas também, e por que ele não ataca com as duas espadas? Na versão 2: 1) a cabeça é a do herói do jogo em todos os quadros (o cabelo ruivo e a faixa nos olhos); 2) as duas espadas são a espada do jogo, inteira, em cada mão; 3) ele ataca com as duas: arma as duas (a da frente vai pra trás, a de trás mais longe), a de trás vem por cima, as duas vêm juntas e fazem um X na frente dele, e ele volta à guarda. Como: a animação do Retro Diffusion que já tinha as duas espadas se mexendo; por código, as espadas dela saíram, a cabeça e as espadas do jogo entraram, e os riscos de efeito saíram. No fim do vídeo, a câmera lenta. No vídeo: a) a versão 1, b) a versão 2. Sem custo novo.",
-   "sentir": "Que é o mesmo herói do jogo e que as duas espadas atacam.",
-   "quem": "T2 (o desenho)"
   },
   {
    "n": "T2-5",
