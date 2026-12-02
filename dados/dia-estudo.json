@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na área do T1) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-1",
+   "titulo": "A morte em cinza (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_1_morte_cinza.mp4",
+     "capa": "midia/estudo/t5_1_morte_cinza_capa.jpg"
+    }
+   ],
+   "e": "a) a morte de hoje no jogo: ele cai e some. b) a morte em cinza de 01/12, do laboratório. c) a nova, pela fluidez: ele cai de joelhos com a espada no chão (o desenho de queda do próprio jogo) e queima de cima pra baixo. Nada some de uma vez: cada pedaço esquenta, vira brasa, vira carvão e só então vira cinza ou se apaga. O fogo desce devagar no começo, mais rápido no meio e assenta nos pés. A cinza sai parada e o ar quente vai levando, em curva. As brasas saltam e voam até o herói cada vez mais rápido; na b, metade delas parava no ar antes de voar. O que ainda está fraco: a cinza guarda a forma do corpo por quase um segundo antes de se abrir no ar; o rastro das brasas é um risco fino; o herói não reage quando elas chegam (só acende).",
+   "sentir": "Que o que morre vira cinza e brasa aos poucos, e a brasa vem pra você.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E2",
    "titulo": "O golpe de espada com o corpo inteiro (versão 5: o braço bem mais longe)",
    "midias": [
