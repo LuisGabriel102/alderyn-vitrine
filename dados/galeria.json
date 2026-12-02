@@ -265,5 +265,33 @@
   "e": "Dois vídeos. No primeiro, a Centelha. a) hoje no jogo: ele pega o rastro e o rastro some de uma vez, sem nada no ar. b) a de 01/12: as Centelhas iam até ele freando, quase paradas no fim. c) a nova: saltam do rastro pra todo lado, o ar freia, e antes de pararem viram e voam em curva pra dentro dele, cada vez mais rápido. O rastro apaga junto, a cada uma que sai. No segundo, a fogueira de perto. a) hoje: o fogo troca entre 3 desenhos a cada 18 quadros e as faíscas pulam de lugar. b) a de 01/12, com a luz que salta a cada 4 quadros. c) a nova: o fogo é feito por código, com as cores e o tamanho do desenho do jogo, e sobe sem parar; as faíscas saem rápido e o ar freia; a luz respira. O que ainda está fraco: a luz no herói quando as Centelhas entram é forte e apaga o rosto dele; a fogueira nova é um pouco mais estreita que a de hoje. Sua nota (2/12): 5 de 5, Amei; a fogueira C ficou muito boa; o T5 vai juntar a C e a B.",
   "sentir": "Que o fogo está vivo e que o que era seu volta pra você.",
   "quem": "T5 (o efeito)"
+ },
+ {
+  "n": 12,
+  "titulo": "A Centelha chegando no herói (a B e a C juntas)",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t5_2_centelha_v2.mp4",
+    "capa": "midia/galeria/t5_2_centelha_v2_capa.jpg"
+   }
+  ],
+  "e": "A sua nota da versão 1 (5 de 5): tentar juntar a C e a B; a fogueira C foi pra Galeria. a) hoje no jogo: o rastro some de uma vez. b) a de 01/12. c) a versão 1. d) a nova, as duas juntas: as Centelhas saem para um anel largo em volta dele, como na b (vão até 179 pixels do peito; na c iam até 98), e antes de pararem viram e entram nele cada vez mais rápido, como na c. Nenhuma para no ar e todas entram em até 62 quadros (na c, uma ficava rodando sem entrar). A luz no herói ficou mais fraca, pra não apagar o rosto. O que ainda está fraco: longe dele, no meio do voo, elas viram riscos soltos (mais faísca que Centelha); dá pra pôr a cabeça de brasa maior. Sua nota (2/12): 5 de 5, Amei; a d ficou sem defeito.",
+  "sentir": "Que o que era seu volta de todo lado.",
+  "quem": "T5 (o efeito)"
+ },
+ {
+  "n": 13,
+  "titulo": "O parado vivo do herói (o jeito vivo)",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/galeria/t2_1v3_parado.mp4",
+    "capa": "midia/galeria/t2_1v3_parado_capa.jpg"
+   }
+  ],
+  "e": "Você disse na versão 2: o parado de hoje no jogo está melhor, mas pode ser melhorado. Então a versão 3 parte dele. O Retro Diffusion fez 8 desenhos do parado, mas o jogo só usa 3 (a). E ele redesenha tudo a cada desenho: a roupa muda de um pro outro. b: os 8 desenhos, no ritmo certo, sem mexer em nada (só mais desenhos). c: o movimento dos 8 desenhos, mas a roupa vem toda do primeiro desenho, só levada pelo movimento, com quadros no meio (24 por segundo): nada muda à toa. O que ainda está fraco na c: ela só leva o que existe no primeiro desenho (as pontas da capa que aparecem em alguns desenhos não aparecem). Sua nota (2/12): 5 de 5, Amei; \"parece que ele está vivo\". O jeito foi passado aos outros terminais.",
+  "sentir": "Que ele está vivo e pronto pra luta, sem a roupa mudar à toa.",
+  "quem": "T2 (o desenho)"
  }
 ]
