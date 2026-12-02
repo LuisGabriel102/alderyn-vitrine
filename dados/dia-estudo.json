@@ -6,6 +6,27 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E2",
+   "titulo": "O golpe de espada: a mão firme no fim, três jeitos (escolha um)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e2_maos.jpg",
+     "alt": "O fim do golpe ampliado, em quatro linhas: a C de antes, em que a espada cai, e os três jeitos de mão firme",
+     "rotulo": "O fim do golpe, ampliado: a C de antes e os três jeitos"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e2_maos_firmes.mp4",
+     "capa": "midia/estudo/e2_maos_firmes_capa.jpg",
+     "rotulo": "O vídeo de perto: os quatro, com o nome escrito"
+    }
+   ],
+   "e": "Você disse que a mão no final do ataque ficava mole demais. A causa: depois do golpe a mão ia mais pra baixo do que no impacto, e a espada caía, pendendo. Agora a mão fica firme, em três jeitos (todos na volta normal, sem a tremida): M1, o punho travado (a espada desce só junto com o braço); M2, a espada apontada (a mão fica igual ao momento do golpe, reta pro inimigo); M3, a espada sobe um pouco (o pulso levanta a espada, firme). Na foto, cada linha é um jeito; a primeira é a C de antes. Escreva embaixo qual fica: M1, M2 ou M3.",
+   "sentir": "Que a mão segura a espada com força até o fim.",
+   "quem": "T1 (o corpo)"
+  },
+  {
    "n": "T2-1",
    "titulo": "O parado de hoje, melhorado (versão 3: escolha a b ou a c)",
    "midias": [
@@ -37,27 +58,6 @@
    "e": "Dois vídeos. Cada golpe vem duas vezes: na velocidade do jogo e depois devagar (quatro vezes mais lento). No primeiro, a espada. a) o rastro de hoje, desenhado no próprio golpe. b) o de 01/12. c) o novo. O novo segue uma curva lisa entre as poses, sem o bico que a b fazia na troca (18,6° na espada; agora menos de 1°). Ele é uma imagem só, em faixas limpas: com a câmera perto, a b mostra um xadrez de quadradinhos e o novo não. Aparece inteiro no quadro da troca de pose (cobre o salto) e o rabo vem afinando até a lâmina. No segundo, as quatro armas com o novo: a) a espada, b) as duas lâminas, c) a lança (riscos em linha na estocada), d) o cajado. O que ainda está fraco: na velocidade do jogo pouco muda; aparece mais no devagar; a lança quase não muda.",
    "sentir": "Que a lâmina corta num risco limpo.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "E2",
-   "titulo": "O golpe de espada: a C sem a tremida do fim, em três velocidades (escolha uma)",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e2_c_fim.jpg",
-     "alt": "O fim do golpe, desenho por desenho: a C de antes, em que o braço vai e volta, e a C nova, em que ele volta direto pra guarda",
-     "rotulo": "O fim do golpe, ampliado: a C de antes e a C nova"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e2_c_tres_voltas.mp4",
-     "capa": "midia/estudo/e2_c_tres_voltas_capa.jpg",
-     "rotulo": "O vídeo de perto: a C de antes e a C nova em três velocidades"
-    }
-   ],
-   "e": "Você escolheu a C, mas no finalzinho o braço dava uma tremida. A causa: na volta pra guarda, o braço ia e voltava (o ombro e a mão de trás pulavam de um lado pro outro). Agora o braço volta junta por junta, cada uma girando sempre no mesmo sentido, e o corpo volta junto. Na foto, a de cima é a C de antes; a de baixo, a C nova. No vídeo, a C de antes e a C nova em três velocidades da volta: normal, lenta e rápida. Escreva embaixo qual fica: normal, lenta ou rápida.",
-   "sentir": "Que o braço volta pra guarda firme, sem tremer.",
-   "quem": "T1 (o corpo)"
   }
  ]
 }
