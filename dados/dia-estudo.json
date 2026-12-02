@@ -20,20 +20,6 @@
    "quem": "T5 (o efeito)"
   },
   {
-   "n": "T5-9",
-   "titulo": "A luz em volta do fogo da forja (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_9_luz.mp4",
-     "capa": "midia/estudo/t5_9_luz_capa.jpg"
-    }
-   ],
-   "e": "O segundo ponto duro do raio-x. O brilho em volta da fogueira da forja treme: hoje ele soma duas ondas rápidas e um sorteio novo a cada quadro, e a luz pula 24% de um quadro pro outro e troca de sentido 38 vezes por segundo. No vídeo, a forja de verdade (gravada dentro do jogo, quadro a quadro, com o mesmo fogo e as mesmas brasas nos três): a) hoje no jogo; b) a luz que respira (três ondas lentas que se repetem num laço de 2 segundos, o jeito da fogueira C que você aprovou: o pulo cai pra 5% e a troca pra 7 por segundo); c) a mesma, mais forte. Embaixo de cada um, a linha mostra a força da luz nos últimos 2 segundos. O fogo ainda é o desenho de hoje (o fogo novo é a T5-8, esperando a sua nota). Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: as faíscas da bigorna (o freio do ar) não aparecem aqui, porque no começo do jogo o ferreiro não bate.",
-   "sentir": "Que a luz vem do fogo e está viva, sem piscar.",
-   "quem": "T5 (o efeito)"
-  },
-  {
    "n": "T2-6",
    "titulo": "A lança: quatro ataques novos (versão 2: sem os pontos)",
    "midias": [
