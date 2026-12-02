@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-11",
+   "titulo": "O aparo com o corpo pelo Retro Diffusion (versão 2)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_11v2_aparo_rd.mp4",
+     "capa": "midia/estudo/t5_11v2_aparo_rd_capa.jpg"
+    }
+   ],
+   "e": "A sua nota na versão 1 foi 3: \"tente fazer uma animação no Retro Diffusion de você aparando o golpe\". Agora o corpo do herói vem do Retro Diffusion: 3 poses (a guarda; a espada no alto; a espada embaixo, na frente). O código faz o meio entre elas, 60 quadros por segundo. O que acontece: 1) o inimigo ergue a espada e o herói ergue a dele junto; 2) o golpe vem e o herói desce a espada por cima da lâmina do inimigo; 3) as duas lâminas fazem um X embaixo e o tempo para um instante, com o clarão frio e as faíscas da T5-4; 4) o inimigo leva o tranco pra trás e o herói volta pra guarda. No vídeo: duas vezes na velocidade do jogo, depois 4 vezes mais devagar. A espada gira na mão pelo código, porque o Retro Diffusion não faz o meio do giro (a lâmina pulava de cima pra baixo). O que ainda está fraco: 1) no quadro antes do X, a ponta do inimigo passa perto da barriga do herói (só 1 quadro); 2) o corpo entre a guarda e a espada no alto é feito pelo código e fica um pouco mole; 3) o inimigo não tem um desenho com a lâmina jogada pro chão, então ele usa o fim do golpe dele.",
+   "sentir": "Ele leu o golpe e bateu primeiro: um estalo seco, e a lâmina do inimigo vai pro chão.",
+   "quem": "T5 (as poses do Retro Diffusion, o tempo e o efeito)",
+   "custo": "US$ 0,72 (4 pedidos no Retro Diffusion; 2 poses ficaram de fora: uma saiu igual à guarda e a outra é a defesa alta, que é do T1)"
+  },
+  {
    "n": "E4",
    "titulo": "A defesa do herói com o corpo (versão 4: mais 2 poses e o golpe barrado)",
    "midias": [
@@ -32,62 +47,6 @@
    ],
    "e": "Mais um fogo do mapa, no jeito do fogo pequeno que você aprovou (a T5-8). Hoje a tocha troca de desenho a cada 18 quadros: a chama cresce e diminui em 3 pulos e fica parada em 2 de cada 3 quadros. E a luz em volta dela pisca: num quadro sorteado ela fica menor, e no seguinte volta. No vídeo, o mapa 5 de verdade (o mesmo começo nos três), bem de perto: a) hoje no jogo; b) a chama nova: a peça de metal é a do desenho, e a chama, por código e com as cores dela, muda um pouco a cada quadro (um laço de 2 segundos, sem emenda); c) a chama nova e a luz que respira: a luz diminui e volta numa onda lisa (o jeito da luz C da forja), sem piscar. No fim, a tocha sozinha, 10 vezes maior: a de hoje e a nova. A luz nova vale pra todo fogo dos mapas que tem luz. Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: no mapa a tocha é pequena, então o que mais se nota é a luz em volta; e a ponta da chama às vezes solta um pixel sozinho.",
    "sentir": "Que o fogo da parede está vivo, queimando sem piscar.",
-   "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "T5-12",
-   "titulo": "O sangue do golpe (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_12_sangue.mp4",
-     "capa": "midia/estudo/t5_12_sangue_capa.jpg"
-    }
-   ],
-   "e": "O que mais se vê na luta, junto do acerto. Hoje: os respingos nascem todos no mesmo quadro, num bolo vermelho em cima do inimigo branco, e o bolo fica parado a pausa inteira do golpe (8 quadros); os respingos são bolas grandes; no chão, cada respingo vira mancha larga num quadro só, e a mancha fica escura e depois cinza de uma vez. No vídeo, a luta de verdade (o mesmo golpe nos três), primeiro na velocidade do jogo e depois 4 vezes mais devagar: a) hoje no jogo; b) o novo: na pausa do golpe o inimigo branco fica limpo, e o jato sai quando o corpo volta a andar, em 3 quadros, aberto pro lado de fora; um borrifo fino que o ar freia e que some antes do chão, e respingos menores, cada um um risco do tamanho da velocidade dele; no chão o respingo se alarga em 5 quadros e às vezes solta um respingo pequeno que pula; a mancha escurece e vira cinza aos poucos, e dela sobe um fio de cinza; c) o mesmo, num vermelho mais escuro. Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: o sangue sai sempre do mesmo ponto do peito, não do lugar exato onde a lâmina bateu.",
-   "sentir": "Que o golpe entrou de verdade, sem tirar o olho do inimigo.",
-   "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "T5-11",
-   "titulo": "O aparo: a faísca e o clarão (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_11_aparo.mp4",
-     "capa": "midia/estudo/t5_11_aparo_capa.jpg"
-    }
-   ],
-   "e": "O tema do T5 de sexta (a defesa), feito antes. Hoje, quando você apara: a animação do jogo demora 5 quadros pra começar, o herói fica todo branco de uma vez, vem uma estrela branca enorme e depois bolas amarelas; fica aceso 27 quadros e a luz cai até 19% de um quadro pro outro. No vídeo, a luta de verdade (gravada dentro do jogo, o mesmo golpe nos três), primeiro na velocidade do jogo e depois 4 vezes mais devagar: a) hoje no jogo; b) o novo: as faíscas saem do choque, cada uma um risco do tamanho da velocidade dela; o ar freia todas igual, então elas perdem a força, param de vez e caem, esfriando do branco pro laranja; o clarão (no choque e no herói) acende no quadro do golpe e apaga numa curva em 10 quadros, sem cair de uma vez; c) o mesmo, na cor do aparo do jogo (o azul). Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: a faísca sai do peito do herói, não da ponta da espada (o jogo não sabe onde a espada está naquele quadro). A T5-4, que você já aprovou (feita no laboratório), continua indo pro pacote de 09/12; esta é o aparo gravado dentro da luta, ao lado do que o jogo mostra hoje (a estrela grande). Se você preferir esta, ela entra no lugar da T5-4.",
-   "sentir": "Que o aço bateu no aço e o golpe dele não passou.",
-   "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "T5-9",
-   "titulo": "A luz em volta do fogo da forja (versão 2: a C, com o fogo novo)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_9_luz_v2.mp4",
-     "capa": "midia/estudo/t5_9_luz_v2_capa.jpg"
-    }
-   ],
-   "e": "A sua nota da versão 1 (4 de 5): a opção C ficou boa. Então a luz é a C, do jeito que você escolheu, e agora com o fogo novo da T5-8 (o por código, que levou 5) dentro do jogo, no lugar do desenho que troca aos saltos. É como os dois vão ficar juntos no jogo. No vídeo, a forja gravada dentro do jogo: a) hoje no jogo; b) a versão 1 (a C, com o fogo de hoje); c) a C, com o fogo novo. Embaixo, a força da luz nos últimos 2 segundos. Testei também a luz seguindo a força do fogo novo: ficou calma demais e perdeu a vida da C, por isso ficou de fora. Sem desenho novo e sem gasto.",
-   "sentir": "Que a luz vem do fogo e está viva, sem piscar.",
-   "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "T5-10",
-   "titulo": "O acerto: o branco e o número do dano (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_10_acerto.mp4",
-     "capa": "midia/estudo/t5_10_acerto_capa.jpg"
-    }
-   ],
-   "e": "O terceiro ponto duro do raio-x, o que mais se vê no jogo. Hoje, quando o golpe acerta: o inimigo fica branco e tudo para um instante (o impacto, isso fica igual); depois o branco apaga em linha reta e o último pedaço some de uma vez; o inimigo treme pulando 10 pixels pra um lado e pro outro a cada quadro; o número aparece inteiro de uma vez e some em 5 quadros. No vídeo, a luta de verdade (gravada dentro do jogo, o mesmo golpe nos três), primeiro na velocidade do jogo e depois 4 vezes mais devagar: a) hoje no jogo; b) o novo: o branco apaga numa curva até o fim, o tremor vira uma onda que diminui, e o número nasce crescendo (no instante do impacto) e some devagar, quicando como hoje; c) o mesmo, com o número subindo devagar em vez de quicar. Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: o inimigo vai um pouco pra trás com o golpe (isso é do movimento da habilidade, não mexi).",
-   "sentir": "Que o golpe pegou, com peso, e o número se lê sem esforço.",
    "quem": "T5 (o efeito)"
   },
   {
