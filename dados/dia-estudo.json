@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-13",
+   "titulo": "A tocha da parede e a luz do fogo (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_13_tocha.mp4",
+     "capa": "midia/estudo/t5_13_tocha_capa.jpg"
+    }
+   ],
+   "e": "Mais um fogo do mapa, no jeito do fogo pequeno que você aprovou (a T5-8). Hoje a tocha troca de desenho a cada 18 quadros: a chama cresce e diminui em 3 pulos e fica parada em 2 de cada 3 quadros. E a luz em volta dela pisca: num quadro sorteado ela fica menor, e no seguinte volta. No vídeo, o mapa 5 de verdade (o mesmo começo nos três), bem de perto: a) hoje no jogo; b) a chama nova: a peça de metal é a do desenho, e a chama, por código e com as cores dela, muda um pouco a cada quadro (um laço de 2 segundos, sem emenda); c) a chama nova e a luz que respira: a luz diminui e volta numa onda lisa (o jeito da luz C da forja), sem piscar. No fim, a tocha sozinha, 10 vezes maior: a de hoje e a nova. A luz nova vale pra todo fogo dos mapas que tem luz. Sem desenho novo e sem gasto. Escolha b ou c. O que ainda está fraco: no mapa a tocha é pequena, então o que mais se nota é a luz em volta; e a ponta da chama às vezes solta um pixel sozinho.",
+   "sentir": "Que o fogo da parede está vivo, queimando sem piscar.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E4",
    "titulo": "A defesa do herói com o corpo (versão 3: as poses do Retro Diffusion)",
    "midias": [
