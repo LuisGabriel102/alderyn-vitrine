@@ -25,25 +25,6 @@
    "e": "Você disse que a mão no final do ataque ficava mole demais. A causa: depois do golpe a mão ia mais pra baixo do que no impacto, e a espada caía, pendendo. Agora a mão fica firme, em três jeitos (todos na volta normal, sem a tremida): M1, o punho travado (a espada desce só junto com o braço); M2, a espada apontada (a mão fica igual ao momento do golpe, reta pro inimigo); M3, a espada sobe um pouco (o pulso levanta a espada, firme). Na foto, cada linha é um jeito; a primeira é a C de antes. Escreva embaixo qual fica: M1, M2 ou M3.",
    "sentir": "Que a mão segura a espada com força até o fim.",
    "quem": "T1 (o corpo)"
-  },
-  {
-   "n": "T5-3",
-   "titulo": "O rastro da lâmina, liso (versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_3_espada.mp4",
-     "capa": "midia/estudo/t5_3_espada_capa.jpg"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_3_quatro.mp4",
-     "capa": "midia/estudo/t5_3_quatro_capa.jpg"
-    }
-   ],
-   "e": "Dois vídeos. Cada golpe vem duas vezes: na velocidade do jogo e depois devagar (quatro vezes mais lento). No primeiro, a espada. a) o rastro de hoje, desenhado no próprio golpe. b) o de 01/12. c) o novo. O novo segue uma curva lisa entre as poses, sem o bico que a b fazia na troca (18,6° na espada; agora menos de 1°). Ele é uma imagem só, em faixas limpas: com a câmera perto, a b mostra um xadrez de quadradinhos e o novo não. Aparece inteiro no quadro da troca de pose (cobre o salto) e o rabo vem afinando até a lâmina. No segundo, as quatro armas com o novo: a) a espada, b) as duas lâminas, c) a lança (riscos em linha na estocada), d) o cajado. O que ainda está fraco: na velocidade do jogo pouco muda; aparece mais no devagar; a lança quase não muda.",
-   "sentir": "Que a lâmina corta num risco limpo.",
-   "quem": "T5 (o efeito)"
   }
  ]
 }
