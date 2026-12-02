@@ -2,7 +2,7 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. Ficam as peças 19 a 23 (os personagens do caminho do círculo 1), a 24 (a Marika no jeito dos outros, o teste), a 25 (a folha com todos os personagens do jogo) e da 26 à 61 (cada um deles, pra nota). O vendedor refeito no mapa entra logo.",
+ "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. Ficam as peças 19 a 23 (os personagens do caminho do círculo 1), a 24 (a Marika no jeito dos outros, o teste), a 25 (a folha com todos os personagens do jogo) e da 26 à 61 (cada um deles, pra nota). E a 62: o vendedor refeito no mapa.",
  "pecas": [
   {
    "n": 19,
@@ -746,6 +746,28 @@
    "sentir": "Que você reconhece quem é, de relance.",
    "quem": "T2 (o que já existe)",
    "custo": "nenhum"
+  },
+  {
+   "n": 62,
+   "titulo": "O vendedor refeito no mapa, antes e depois",
+   "antes": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/vendedor_mapa_antes.png",
+    "alt": "O boneco do mapa antigo do vendedor",
+    "quadro": true,
+    "pixel": true
+   },
+   "depois": {
+    "tipo": "imagem",
+    "src": "midia/dia-0/vendedor_mapa_novo.gif",
+    "alt": "O boneco do mapa novo do vendedor andando",
+    "quadro": true,
+    "pixel": true
+   },
+   "e": "O boneco do mapa novo do vendedor, no jeito do herói e da Marika (em cima, o herói à esquerda e a Marika à direita, pra comparar), andando nas quatro direções: em cima, de frente; embaixo, pra esquerda, pra direita e de costas.",
+   "sentir": "Que é o mesmo vendedor, no mesmo jogo que os outros.",
+   "quem": "T2 (Retro Diffusion)",
+   "custo": "US$ 1,38 (com uma primeira tentativa que saiu sem forma)"
   }
  ],
  "ousada": null,
