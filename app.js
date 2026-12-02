@@ -205,6 +205,16 @@ function peca(p, extraClasse, comVoto) {
 }
 function duelo(d) {
   if (!d) return '';
+  if (d.opcoes) {
+    // a escolha entre varias (ex.: as quatro aparencias): cada opcao com o numero, a imagem, os olhos de perto e a frase
+    const titulo = d.titulo || 'Qual fica?';
+    const ops = d.opcoes.map(o => '<figure class="opcao"><figcaption>' + esc(o.rotulo) + '</figcaption>' + midia(o.midia) +
+      (o.perto ? '<div class="perto">' + midia(o.perto) + '</div>' : '') + (o.nota ? '<p class="sub">' + esc(o.nota) + '</p>' : '') + '</figure>').join('');
+    return '<h2>' + esc(titulo) + '</h2><section class="peca duelo escolha"><p>' + esc(d.pergunta) + '</p><div class="opcoes">' + ops + '</div>' +
+      (d.nota ? '<p class="sub">' + esc(d.nota) + '</p>' : '') + '<p class="quem">Quem fez: ' + esc(d.quem || '—') +
+      (d.custo ? ' · <span class="custo">custo: ' + esc(d.custo) + '</span>' : '') + '</p>' +
+      voto(titulo + ' — ' + d.pergunta, { nota: false, botoes: d.opcoes.map(o => 'Fico com a ' + o.n) }) + '</section>';
+  }
   // um video so (as letras ja estao no canto do video) ou dois, lado a lado
   const lados = d.b ? lado([['A', d.a], ['B', d.b]]) : lado([['', d.a]]);
   return '<h2>A contra B</h2><section class="peca duelo"><p>' + esc(d.pergunta) + '</p>' + lados +

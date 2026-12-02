@@ -2,7 +2,7 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "Hoje o laboratório se montou. A estreia: a Marika como ela está hoje no jogo, parada (ela ganha vida no dia 5), e os primeiros testes da magia, que é o tema de amanhã. Novo em 2/12: a Marika com as cores novas, no A contra B lá embaixo.",
+ "abertura": "Hoje o laboratório se montou. A estreia: a Marika como ela está hoje no jogo, parada (ela ganha vida no dia 5), e os primeiros testes da magia, que é o tema de amanhã. Novo em 2/12, à tarde: as quatro aparências da Marika, lá embaixo (a 1 é o A que você escolheu).",
  "pecas": [
   {
    "n": 1,
@@ -81,21 +81,72 @@
   }
  ],
  "ab": {
-  "pergunta": "A Marika nova: o cabelo no vermelho escuro (A) ou no vermelho vivo (B)?",
-  "a": {
-   "tipo": "imagem",
-   "src": "midia/dia-0/marika_cor_a.png",
-   "alt": "A Marika com o cabelo vermelho escuro e os olhos novos",
-   "quadro": true
-  },
-  "b": {
-   "tipo": "imagem",
-   "src": "midia/dia-0/marika_cor_b.png",
-   "alt": "A Marika com o cabelo vermelho vivo e os olhos novos",
-   "quadro": true
-  },
-  "nota": "O mesmo retrato de hoje, só com as cores trocadas: o cabelo e a trança, e os olhos claros e brilhantes, sem anel em volta. O rosto, a roupa e a gola ficam iguais. A: o vermelho escuro, puxado pro roxo, perto de #722F37. B: o vermelho vivo e fundo, perto de #8A0303. A cor que você escolher vai pro retrato, pros rostos do dia 5 e pro boneco do mapa.",
-  "quem": "T2 (por código, sem custo)"
+  "titulo": "A Marika: qual aparência?",
+  "pergunta": "Quatro jeitos da Marika. Qual fica?",
+  "opcoes": [
+   {
+    "n": 1,
+    "rotulo": "1 · o A de antes",
+    "midia": {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_cor_a.png",
+     "alt": "A Marika com o cabelo vermelho escuro e a trança de sempre",
+     "quadro": true
+    },
+    "nota": "O vermelho escuro que você escolheu, a trança de sempre, olhos claros e sem círculos."
+   },
+   {
+    "n": 2,
+    "rotulo": "2 · solto",
+    "midia": {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_ap2.png",
+     "alt": "A Marika com o cabelo vermelho escuro, solto e longo",
+     "quadro": true
+    },
+    "perto": {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_ap2_olhos.jpg",
+     "alt": "Os olhos de perto, com dois círculos leves"
+    },
+    "nota": "O vermelho escuro, o cabelo longo e solto, com uma trança fina de lado; dois círculos leves nos olhos."
+   },
+   {
+    "n": 3,
+    "rotulo": "3 · coque",
+    "midia": {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_ap3.png",
+     "alt": "A Marika com o cabelo vermelho-sangue preso num coque",
+     "quadro": true
+    },
+    "perto": {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_ap3_olhos.jpg",
+     "alt": "Os olhos de perto, com um círculo bem leve"
+    },
+    "nota": "Um vermelho-sangue fundo, o cabelo preso num coque baixo trançado, e um pouco dele caindo de lado no rosto; um círculo bem leve nos olhos."
+   },
+   {
+    "n": 4,
+    "rotulo": "4 · cabelo na testa",
+    "midia": {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_ap4.png",
+     "alt": "A Marika com o cabelo vermelho escuro, a trança e o cabelo reto na testa",
+     "quadro": true
+    },
+    "perto": {
+     "tipo": "imagem",
+     "src": "midia/dia-0/marika_ap4_olhos.jpg",
+     "alt": "Os olhos de perto, com três círculos"
+    },
+    "nota": "O vermelho escuro com sombras bem escuras, a trança de sempre e o cabelo cortado reto na testa; três círculos nos olhos, que dá para ver."
+   }
+  ],
+  "nota": "Você ficou com o A no A contra B (o vermelho escuro): ele é a 1. As outras três mudam o penteado, o tom do vermelho e os círculos nos olhos; o rosto, a roupa e a gola ficam iguais. Embaixo de cada uma, os olhos de perto.",
+  "quem": "T2 (a 1 por código; a 2, a 3 e a 4 na IA, com os círculos por código)",
+  "custo": "US$ 0,72"
  },
  "ousada": null,
  "pedidos": [
@@ -104,7 +155,7 @@
    "o_que": "O boneco do mapa da Marika refeito, no tamanho e no capricho do boneco do herói, com a cor que você escolher acima (as quatro vistas e o andar)",
    "preco": "uns US$ 0,84 (com refazer, até US$ 2,52)",
    "onde": "Retro Diffusion (o mesmo jeito do boneco do herói; não sai do dinheiro do herói)",
-   "nota": "Espera o seu sim e a escolha da cor. O pedido de ontem (US$ 0,24, OpenAI) saiu."
+   "nota": "Espera você escolher a aparência (a sua nota de 2/12: agora não). O pedido de ontem (US$ 0,24, OpenAI) saiu."
   }
  ]
 }
