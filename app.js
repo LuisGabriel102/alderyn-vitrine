@@ -280,23 +280,27 @@ async function capa() {
   }).join('');
   await areaT1();
 }
-// A area do T1 na capa (o Gabriel, 02/12: "crie uma area na mesma pagina so pra voce"): as animacoes do estudo da fluidez
-// feitas pelo T1 (as pecas do dados/dia-estudo.json com "T1" no quem), a mais nova em cima, com a nota embaixo de cada uma.
-// A nota e a mesma da pagina do estudo (o DIA do estudo): dar aqui ou la da no mesmo.
+// As areas dos terminais na capa (o Gabriel, 02/12: "crie uma area na mesma pagina so pra voce"; e o T5 trabalhando junto):
+// as animacoes do estudo da fluidez (dados/dia-estudo.json), cada terminal na sua area (pelo comeco do "quem": T1 ou T5),
+// a mais nova em cima, com a nota embaixo de cada uma. A nota e a mesma da pagina do estudo (o DIA do estudo).
+const AREAS = [['area-t1', 'T1', 'A área do T1: as animações novas (o corpo)'], ['area-t5', 'T5', 'A área do T5: as animações novas (os efeitos)']];
 async function areaT1() {
-  const el = $('#area-t1'); if (!el) return;
+  const box = $('#areas'); if (!box) return;
   let d;
-  try { d = await ler('dados/dia-estudo.json'); } catch (e) { el.hidden = true; return; }
-  const minhas = (d.pecas || []).filter(p => String(p.quem || "").startsWith("T1"));
-  if (!minhas.length) { el.hidden = true; return; }
+  try { d = await ler('dados/dia-estudo.json'); } catch (e) { return; }
   DIA = { n: d.n, tema: d.tema || '', rotulo: d.rotulo || '' };
-  el.innerHTML = '<h2>A área do T1: as animações novas</h2>' +
-    '<p class="sub">O estudo da fluidez. A mais nova em cima. Dê a nota embaixo de cada vídeo e aperte Enviar.</p>' +
-    '<p id="chave-ok" class="chave-ok" hidden>Chave guardada neste aparelho. <button type="button" class="esquecer">Esquecer a chave deste aparelho</button></p>' +
-    '<p id="fila-estado" class="fila-estado" role="status" aria-live="polite"></p>' +
-    minhas.map(p => peca(p, '', 'Peça ' + p.n)).join('');
-  el.hidden = false;
-  ligarVotos(el);
+  let alguma = false;
+  for (const [id, quem, titulo] of AREAS) {
+    const el = document.getElementById(id); if (!el) continue;
+    const minhas = (d.pecas || []).filter(p => String(p.quem || '').startsWith(quem));
+    if (!minhas.length) { el.hidden = true; el.innerHTML = ''; continue; }
+    el.innerHTML = '<h2>' + esc(titulo) + '</h2>' +
+      '<p class="sub">O estudo da fluidez. A mais nova em cima. Dê a nota embaixo de cada vídeo e aperte Enviar.</p>' +
+      minhas.map(p => peca(p, '', 'Peça ' + p.n)).join('');
+    el.hidden = false;
+    alguma = true;
+  }
+  if (alguma) ligarVotos(box);
 }
 async function dia() {
   const n = new URLSearchParams(location.search).get('d') || '0';
