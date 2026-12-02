@@ -35,18 +35,18 @@
   },
   {
    "n": "T2-6",
-   "titulo": "A lança: quatro ataques novos (versão 1)",
+   "titulo": "A lança: quatro ataques novos (versão 2: sem os pontos)",
    "midias": [
     {
      "tipo": "video",
-     "src": "midia/estudo/t2_6_lanca.mp4",
-     "capa": "midia/estudo/t2_6_lanca_capa.jpg"
+     "src": "midia/estudo/t2_6v2_lanca.mp4",
+     "capa": "midia/estudo/t2_6v2_lanca_capa.jpg"
     }
    ],
-   "e": "Você deu 4 na lança (versão 4) e pediu mais ataques pelo Retro Diffusion. O Retro Diffusion desenhou as poses: ele com a lança no alto, embaixo, atrás e acima da cabeça, com a roupa igual em todas. O código faz o resto: tira a lança do desenho e põe de volta como peça solta, presa na mão. Assim a lança gira lisa entre uma pose e outra, sem saltos, e trocar de lança fica de graça (outra lança entra no lugar sem desenho novo). No vídeo, os quatro, na velocidade do jogo e depois devagar: a) golpe de lado: ele leva a lança pra trás, de costas, e ela passa por cima num arco largo até embaixo, na frente; b) batida de cima: ergue a lança deitada acima da cabeça e bate no chão; c) três estocadas: uma curta, uma média e a longa; d) giro e estocada: gira a lança acima da cabeça, de frente pra você (ela fica curta e passa pro outro lado), e termina na estocada longa. O que ainda está fraco: entre duas poses muito diferentes, o corpo se mistura em pontos por 2 ou 3 quadros; na pose de costas, o cabelo foi pintado por código.",
-   "sentir": "Que cada golpe de lança tem um jeito próprio e pesa.",
+   "e": "Você deu 4 na versão 1. O que mudou: entre duas poses muito diferentes, o corpo não se mistura mais em pontos. Agora, até a metade do caminho, a pose de antes anda na direção da nova; da metade em diante, a nova vem do mesmo lugar, e a troca é num quadro só. A lança continua solta, presa na mão, girando lisa o tempo todo. Os quatro ataques são os mesmos: a) golpe de lado; b) batida de cima; c) três estocadas; d) giro e estocada. Na velocidade do jogo e depois devagar. O que ainda está fraco: no meio da troca, o corpo estica um pouco por um quadro; na pose de costas, o cabelo continua pintado por código.",
+   "sentir": "Que cada golpe de lança tem um jeito próprio e pesa, sem o corpo piscar.",
    "quem": "T2 (o desenho; as poses do Retro Diffusion)",
-   "custo": "US$ 1,26 (Retro Diffusion: 7 poses, uma refeita)"
+   "custo": "nenhum a mais"
   },
   {
    "n": "T2-4",
