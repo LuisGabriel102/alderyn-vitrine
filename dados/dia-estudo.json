@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-5",
+   "titulo": "A capa que vem depois do corpo (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_5_capa.mp4",
+     "capa": "midia/estudo/t5_5_capa_capa.jpg"
+    }
+   ],
+   "e": "No parado vivo do T2, o que você deu 5. a) o parado do T2 como você aprovou. b) o mesmo, com a capa vindo depois: no ombro ela anda junto com o corpo; descendo, cada parte chega um pouco depois, até 5 quadros na barra, e a barra vai um pouco mais longe. É o pano que vem depois do corpo. O resto do corpo é igual e não entra nenhuma cor nova. O cabelo desse desenho é curto e preso à cabeça; pôr o cabelo pra vir depois só o soltaria da cabeça, então ficou como está. O que ainda está fraco: a mudança é pequena (a barra anda uns 4 pixels e meio em vez de 3); com mais demora, abrem furinhos entre as tiras.",
+   "sentir": "O pano tem peso: o corpo mexe e a capa vem depois.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "T2-3",
    "titulo": "A lança com mais movimento (escolha a b ou a c)",
    "midias": [
