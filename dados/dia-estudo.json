@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-5",
+   "titulo": "A lança, refeita (versão 3: o empurrão)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_5v3_lanca.mp4",
+     "capa": "midia/estudo/t2_5v3_lanca_capa.jpg"
+    }
+   ],
+   "e": "Você deu 3 na versão 2: ficou muito melhor, mas ainda tem cara de que ele faz metade do ataque. A causa: os dois braços seguravam a lança na cintura, o corpo ia pra frente, mas a lança não era empurrada. Numa estocada de verdade, a lança desliza pela mão da frente, empurrada pela mão de trás. Na versão 3: 1) ele puxa a lança mais pra trás no preparo; 2) o corpo chega com o passo; 3) logo depois, a mão de trás empurra: o braço de trás estica e a lança dispara mais 24 pixels pela mão da frente; 4) segura um instante e volta. No fim, a câmera lenta. No vídeo: a) o golpe do T6, b) a versão 2, c) a versão 3. Sem custo.",
+   "sentir": "Que a estocada vai até o fim: o corpo chega e a lança dispara.",
+   "quem": "T2 (o desenho)"
+  },
+  {
    "n": "E5",
    "titulo": "O golpe do inimigo 1 com peso (versão 8, escolha um)",
    "midias": [
@@ -33,20 +47,6 @@
    ],
    "e": "Você deu 2 na versão 2 e marcou: as espadas com cara de coladas, o movimento pula e o golpe não se entende. A causa dos três: as espadas iam por cima de desenhos do Retro Diffusion que mudam muito de um pro outro. A versão 3 é um boneco de recorte: 1) o corpo é o desenho do herói do jogo (o rosto, a roupa, as pernas); 2) cada braço tem duas peças, que giram no ombro e na junta do meio, e a mão vai até o ponto certo; 3) a espada do jogo fica presa em cada mão e anda junto com ela; 4) todo quadro é calculado, então nada pula. O golpe: ele arma as duas (a da frente sobe, a de trás vai pra trás), corta com as duas e elas fazem um X bem aberto na frente dele, e ele volta à guarda. No fim, a câmera lenta. No vídeo: a) o golpe do T6, b) a versão 2, c) a versão 3. Sem custo.",
    "sentir": "Que as espadas estão presas nas mãos, o movimento não pula e as duas atacam.",
-   "quem": "T2 (o desenho)"
-  },
-  {
-   "n": "T2-5",
-   "titulo": "A lança, refeita (versão 2: o passo à frente)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t2_5v2_lanca.mp4",
-     "capa": "midia/estudo/t2_5v2_lanca_capa.jpg"
-    }
-   ],
-   "e": "Você disse na versão 1: consegue deixar o golpe mais longo? parece que ele para na metade. A causa: ele não saía do lugar, então a ponta só andava uns 22 pixels. Na versão 2 ele dá um passo: o pé de trás fica preso no chão onde estava, o pé da frente vai pra frente, e o corpo de cima e a lança vão junto. Agora a ponta anda uns 41 pixels (quase o dobro), e a lança fica lá na frente um pouco mais no fim do golpe. Na volta, a troca do desenho da estocada pro da guarda não pula mais (por um instante, cada pixel vem de um dos dois desenhos). O quadro ficou mais largo pra ponta caber; no jogo, o passo pode vir do próprio motor (o herói já vai pra frente quando ataca). No vídeo: a) a versão 1, b) a versão 2. Sem custo.",
-   "sentir": "Que a estocada vai até o fim, longe, e não para no meio.",
    "quem": "T2 (o desenho)"
   }
  ]
