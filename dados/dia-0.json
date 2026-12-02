@@ -2,7 +2,7 @@
  "n": 0,
  "quando": "terça, 01/12",
  "tema": "A montagem e a estreia",
- "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. As três peças da magia (5 de 5) e o rosto escolhido da Marika estão na Galeria (o link no alto da página). Ficam a peça 2, o boneco do mapa com os olhos brilhantes (depois da sua nota), e a peça 6, os cinco rostos de humor refeitos com o jeito dela. E nas peças 7 a 13, as sete poses que você pediu, uma por peça, pra você dar a nota de cada uma.",
+ "abertura": "O dia 0, enxuto: o que você já avaliou saiu daqui. As três peças da magia (5 de 5) e o rosto escolhido da Marika estão na Galeria (o link no alto da página). Ficam a peça 2, o boneco do mapa com os olhos brilhantes (depois da sua nota), e a peça 6, os cinco rostos de humor refeitos com o jeito dela. E nas peças 7 a 13, as sete poses que você pediu, uma por peça, pra você dar a nota de cada uma. E nas peças 14 a 18, os personagens do jogo que você já conheceu, pra comparar com a Marika (os outros entram depois que você me disser até onde jogou).",
  "pecas": [
   {
    "n": 2,
@@ -177,6 +177,134 @@
    "sentir": "Que ela está sempre no controle.",
    "quem": "T2 (na OpenAI, a partir do rosto 5)",
    "custo": "US$ 0,24"
+  },
+  {
+   "n": 14,
+   "titulo": "Os personagens do jogo: os retratos, lado a lado",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_teoritta.png",
+     "alt": "A Teoritta, no começo",
+     "quadro": true,
+     "rotulo": "A Teoritta, no começo"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_ferreiro.png",
+     "alt": "O ferreiro",
+     "quadro": true,
+     "rotulo": "O ferreiro"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_vendedor.png",
+     "alt": "O vendedor",
+     "quadro": true,
+     "rotulo": "O vendedor"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_marika_antes.png",
+     "alt": "A Marika, antes",
+     "quadro": true,
+     "rotulo": "A Marika, antes"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_marika_agora.png",
+     "alt": "A Marika, agora",
+     "quadro": true,
+     "rotulo": "A Marika, agora"
+    }
+   ],
+   "e": "Os retratos que estão no jogo, no mesmo tamanho, e a Marika de antes e a de agora (o rosto 5).",
+   "sentir": "Que dá pra ver se a Marika segue o mesmo jeito de desenho dos outros.",
+   "quem": "T2 (o que já estava no jogo; a Marika de agora é a nova)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 15,
+   "titulo": "Os bonecos do mapa, lado a lado",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_bonecos.png",
+     "alt": "Os bonecos do mapa: o herói, o ferreiro, o vendedor, a Marika antes e a Marika agora",
+     "quadro": true,
+     "pixel": true
+    }
+   ],
+   "e": "De frente e parados, no mesmo tamanho do jogo (ampliados sem borrar): o herói, o ferreiro, o vendedor, a Marika de antes e a de agora.",
+   "sentir": "Que dá pra ver se a Marika segue o mesmo jeito de desenho dos outros.",
+   "quem": "T2 (o que já estava no jogo; a Marika de agora é a nova)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 16,
+   "titulo": "A Teoritta, no começo",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_teoritta.png",
+     "alt": "A Teoritta, no começo",
+     "quadro": true
+    }
+   ],
+   "e": "O retrato que está no jogo.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (já estava no jogo)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 17,
+   "titulo": "O ferreiro",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_ferreiro.png",
+     "alt": "O ferreiro",
+     "quadro": true,
+     "rotulo": "O retrato"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_boneco_ferreiro.png",
+     "alt": "O boneco do mapa do ferreiro",
+     "quadro": true,
+     "rotulo": "O boneco do mapa",
+     "pixel": true
+    }
+   ],
+   "e": "O retrato e o boneco do mapa que estão no jogo.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (já estava no jogo)",
+   "custo": "nenhum"
+  },
+  {
+   "n": 18,
+   "titulo": "O vendedor",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_vendedor.png",
+     "alt": "O vendedor",
+     "quadro": true,
+     "rotulo": "O retrato"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-0/cmp_boneco_vendedor.png",
+     "alt": "O boneco do mapa do vendedor",
+     "quadro": true,
+     "rotulo": "O boneco do mapa",
+     "pixel": true
+    }
+   ],
+   "e": "O retrato e o boneco do mapa que estão no jogo.",
+   "sentir": "Que você reconhece quem é, de relance.",
+   "quem": "T2 (já estava no jogo)",
+   "custo": "nenhum"
   }
  ],
  "ousada": null,
