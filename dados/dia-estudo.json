@@ -20,50 +20,6 @@
    "quem": "T5 (o efeito)"
   },
   {
-   "n": "E4",
-   "titulo": "A defesa do herói com o corpo (versão 1, escolha um)",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e4_empurra.jpg",
-     "alt": "O momento em que o golpe empurra: hoje, A firme, B recua e C aparo",
-     "rotulo": "A foto de perto: o momento em que o golpe empurra"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e4_defesa.mp4",
-     "capa": "midia/estudo/e4_defesa_capa.jpg",
-     "rotulo": "O vídeo de perto: hoje e os 3 jeitos novos, com o nome em cada um"
-    }
-   ],
-   "e": "Hoje, quando o herói defende, só o braço e a espada mexem: o corpo fica parado quando o golpe chega. Fiz 3 jeitos em que o corpo sente o golpe, no mesmo boneco do golpe de espada (a E2). A, firme: a espada fica deitada por cima da cabeça; no golpe os braços vão pra baixo, os joelhos dobram e o tronco vai pra trás; depois ele volta. B, recua: o mesmo, mais forte; o pé da frente escorrega pra trás e o peso fica no pé de trás. C, aparo: a espada vai ao golpe, na frente, e joga a lâmina do inimigo pra baixo; ele avança meio passo, pronto pra atacar. O inimigo 1 (o golpe que você aprovou) ataca só pra dar o tempo; no encontro das espadas o vídeo fica lento. Escreva embaixo qual fica: A, B ou C.",
-   "sentir": "Que o golpe do inimigo empurra e o herói aguenta.",
-   "quem": "T1 (o corpo)",
-   "custo": "nenhum"
-  },
-  {
-   "n": "E6",
-   "titulo": "O golpe novo dos inimigos do círculo 1 (11 inimigos, versão 1)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e6_inimigos.mp4",
-     "capa": "midia/estudo/e6_inimigos_capa.jpg",
-     "rotulo": "O vídeo de perto: o novo com peso e o de hoje, os 11 inimigos em fila"
-    },
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e6_passos.jpg",
-     "alt": "Os 6 momentos do golpe novo de cada inimigo: parado, sobe, no alto, desce, impacto, depois",
-     "rotulo": "Os 6 momentos do golpe novo de cada inimigo"
-    }
-   ],
-   "e": "Você aprovou o golpe do inimigo 1 e pediu pra revisar todos. Pela regra do kit, mandei à IA só os inimigos cujo desenho veio dela: 18, por US$ 4,25. Aqui estão os 11 que você já encontra no jogo. Cada um tem o golpe novo desenhado pela IA, com a roupa e os olhos do jogo, a 60 por segundo e com o peso que você aprovou na E5 b: a pausa, o tremor, o clarão e o som. No vídeo, cada inimigo aparece com o código escrito em cima: à esquerda o novo, à direita o de hoje, e o golpe passa 2 vezes. Na foto, 6 momentos do golpe novo de cada um. O que eu já vejo de fraco: o I06 quase não levanta a espada, e no N02 a ferramenta não bate na frente dele. Escreva embaixo o código dos que ficam e o dos que não ficam, e o que mudar.",
-   "sentir": "Que cada inimigo ataca com o corpo inteiro, e que o golpe dói.",
-   "quem": "T1 (o peso do motor; o desenho do Retro Diffusion)",
-   "custo": "US$ 4,25 (os 18 inimigos)"
-  },
-  {
    "n": "T2-6",
    "titulo": "A lança: quatro ataques novos (versão 1)",
    "midias": [
