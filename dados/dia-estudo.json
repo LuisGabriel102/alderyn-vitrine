@@ -6,6 +6,27 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E2",
+   "titulo": "O golpe de espada: quatro jeitos do fim, sem o braço voltar (escolha um)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e2_quatro_fins_foto.jpg",
+     "alt": "Os quatro jeitos, ampliados: em cada um, o momento do golpe e logo depois",
+     "rotulo": "Os quatro, ampliados: no golpe e logo depois"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e2_quatro_fins.mp4",
+     "capa": "midia/estudo/e2_quatro_fins_capa.jpg",
+     "rotulo": "O vídeo de perto: os quatro, com o nome escrito"
+    }
+   ],
+   "e": "Você viu que, na versão 5, o braço ainda voltava no fim: depois do golpe, a mão voltava uns 9 pixels. Aqui estão quatro jeitos do fim do golpe, todos com o braço aberto até o fim (o começo do golpe é o mesmo nos quatro). A: o braço travado, parado lá na frente; só a espada desce um pouco. B: a alavanca, o braço aberto desce inteiro a partir do ombro, levando a espada. C: mais à frente, o corpo continua indo pra frente depois do golpe e a mão vai mais longe ainda. D: segura e volta, como o A, segura mais tempo e volta de uma vez, rápido. O vídeo mostra um golpe só (a página repete sozinha). Escreva embaixo qual fica: A, B, C ou D.",
+   "sentir": "Que o braço chega longe e não volta antes da hora.",
+   "quem": "T1 (o corpo)"
+  },
+  {
    "n": "T2-2",
    "titulo": "O braço que faz curva (versão 1)",
    "midias": [
@@ -53,27 +74,6 @@
    "e": "a) a morte de hoje no jogo: ele cai e some. b) a morte em cinza de 01/12, do laboratório. c) a nova, pela fluidez: ele cai de joelhos com a espada no chão (o desenho de queda do próprio jogo) e queima de cima pra baixo. Nada some de uma vez: cada pedaço esquenta, vira brasa, vira carvão e só então vira cinza ou se apaga. O fogo desce devagar no começo, mais rápido no meio e assenta nos pés. A cinza sai parada e o ar quente vai levando, em curva. As brasas saltam e voam até o herói cada vez mais rápido; na b, metade delas parava no ar antes de voar. O que ainda está fraco: a cinza guarda a forma do corpo por quase um segundo antes de se abrir no ar; o rastro das brasas é um risco fino; o herói não reage quando elas chegam (só acende).",
    "sentir": "Que o que morre vira cinza e brasa aos poucos, e a brasa vem pra você.",
    "quem": "T5 (o efeito)"
-  },
-  {
-   "n": "E2",
-   "titulo": "O golpe de espada com o corpo inteiro (versão 5: o braço bem mais longe)",
-   "midias": [
-    {
-     "tipo": "imagem",
-     "src": "midia/estudo/e2_v3_v5_impacto.jpg",
-     "alt": "O momento do golpe, ampliado: a versão 3 e a versão 5 lado a lado, com uma linha onde a espada chegava na versão 3",
-     "rotulo": "O momento do golpe, ampliado (a linha: onde a espada chegava antes)"
-    },
-    {
-     "tipo": "video",
-     "src": "midia/estudo/e2_v3_v5_perto.mp4",
-     "capa": "midia/estudo/e2_v3_v5_perto_capa.jpg",
-     "rotulo": "O vídeo de perto: a versão 3 e a versão 5"
-    }
-   ],
-   "e": "Você disse que a versão 4 parecia igual à anterior: a mudança era de 3 a 4 pixels e não dava pra ver. Na versão 5 o corpo inteiro vai mais pra frente no golpe: o passo, a cintura, o tronco e o ombro. A mão chega uns 12 pixels mais longe que na versão 3 (a que você deu 4). Na foto, a linha vermelha marca onde a espada chegava antes. O vídeo (refeito depois da sua palavra): só a versão 3 e a versão 5, com o nome escrito em cada uma, de perto, em câmera lenta no golpe e sem o clarão branco, que cobria o braço; o golpe passa duas vezes. O fim continua firme. O que ainda está fraco: no meio da descida só cabem 2 desenhos; o pé de trás não empurra; a capa ainda não segue o corpo (é a parte do T5).",
-   "sentir": "Que o golpe chega bem mais longe, com o corpo indo junto.",
-   "quem": "T1 (o corpo)"
   }
  ]
 }
