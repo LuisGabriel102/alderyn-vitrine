@@ -6,5 +6,6 @@
  {"n": 4, "quando": "sábado, 05/12", "tema": "Os inimigos que você já conhece", "no_ar": false},
  {"n": 5, "quando": "domingo, 06/12", "tema": "Os retratos vivos", "no_ar": false},
  {"n": 6, "quando": "segunda, 07/12", "tema": "O mapa que guia e a tela", "no_ar": false},
- {"n": 7, "quando": "terça, 08/12", "tema": "O Fulgor e a final", "no_ar": false}
+ {"n": 7, "quando": "terça, 08/12", "tema": "O Fulgor e a final", "no_ar": false},
+ {"n": "estudo", "rotulo": "O estudo", "quando": "de 02/12 a 08/12, uma animação por vez", "tema": "a fluidez (T1 e T5)", "no_ar": true}
 ]

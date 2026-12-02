@@ -25,12 +25,14 @@ const CHAVE_URL = 'https://github.com/settings/personal-access-tokens/new?name=V
   '&description=So+grava+as+notas+da+vitrine+no+alderyn-notas&target_name=LuisGabriel102&expires_in=90&issues=write';
 const REACOES = ['❤️ Amei', '👍 Bom', '😐 Mais ou menos', '👎 Não curti'];
 const K_CHAVE = 'vitrine_notas_chave', K_FILA = 'vitrine_notas_fila';
-let DIA = { n: '', tema: '' };
+let DIA = { n: '', tema: '', rotulo: '' };
 const MEM = {};
 const local = {
   ler(k, pad) { try { const v = localStorage.getItem(k); return v == null ? pad : JSON.parse(v); } catch (e) { return k in MEM ? MEM[k] : pad; } },
   por(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { if (v == null) delete MEM[k]; else MEM[k] = v; } }
 };
+// o nome do dia: 'Dia N', ou o rotulo dele (a pagina do estudo da fluidez, do T1 e do T5, nao tem numero)
+const nomeDia = d => d.rotulo || 'Dia ' + d.n;
 const hora = () => new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
 
 function voto(alvo, o) {
@@ -50,8 +52,8 @@ function montarNota(v) {
   const n = +(v.dataset.nota || 0), r = v.dataset.r || '', txt = v.querySelector('textarea').value.trim();
   if (!n && !r && !txt) return null;
   const alvo = v.dataset.alvo;
-  const titulo = ['Vitrine', 'Dia ' + DIA.n, alvo.split(' — ')[0], n ? 'nota ' + n : '', r].filter(Boolean).join(' · ');
-  const corpo = ['Dia ' + DIA.n + ' — ' + DIA.tema, alvo];
+  const titulo = ['Vitrine', nomeDia(DIA), alvo.split(' — ')[0], n ? 'nota ' + n : '', r].filter(Boolean).join(' · ');
+  const corpo = [nomeDia(DIA) + ' — ' + DIA.tema, alvo];
   if (n) corpo.push('Nota: ' + n + ' de 5');
   if (r) corpo.push('Botão: ' + r);
   if (txt) corpo.push('', 'Comentário:', txt);
@@ -232,7 +234,7 @@ function pedidos(lista) {
 async function capa() {
   const dias = await ler('dados/dias.json');
   $('#dias').innerHTML = dias.map(d => {
-    const txt = '<span class="n">Dia ' + esc(d.n) + '</span> · ' + esc(d.tema) + (d.no_ar ? '<span class="selo">no ar</span>' : '') +
+    const txt = '<span class="n">' + esc(nomeDia(d)) + '</span> · ' + esc(d.tema) + (d.no_ar ? '<span class="selo">no ar</span>' : '') +
       '<br><span class="quando">' + esc(d.quando) + '</span>';
     return '<li>' + (d.no_ar ? '<a href="dia.html?d=' + esc(d.n) + '">' + txt + '</a>' : '<span class="fechado">' + txt + '</span>') + '</li>';
   }).join('');
@@ -241,9 +243,9 @@ async function dia() {
   const n = new URLSearchParams(location.search).get('d') || '0';
   let d;
   try { d = await ler('dados/dia-' + encodeURIComponent(n) + '.json'); } catch (e) { $('#corpo').innerHTML = '<p class="vazio">Este dia ainda não está no ar.</p>'; return; }
-  document.title = 'Dia ' + d.n + ' · ' + d.tema + ' · Vitrine do laboratório';
-  DIA = { n: d.n, tema: d.tema || '' };
-  let h = '<h1>Dia ' + esc(d.n) + ': ' + esc(d.tema) + '</h1><p class="sub">' + esc(d.quando) + '</p>';
+  document.title = nomeDia(d) + ' · ' + d.tema + ' · Vitrine do laboratório';
+  DIA = { n: d.n, tema: d.tema || '', rotulo: d.rotulo || '' };
+  let h = '<h1>' + esc(nomeDia(d)) + ': ' + esc(d.tema) + '</h1><p class="sub">' + esc(d.quando) + '</p>';
   if (d.abertura) h += '<p>' + esc(d.abertura) + '</p>';
   h += '<div class="como"><strong>Para responder, embaixo de cada peça:</strong> dê a nota de 1 a 5, aperte um botão ou escreva, e aperte <strong>Enviar</strong>. ' +
     'A nota fica salva num projeto privado: só você e a equipe leem. Na primeira vez em cada aparelho, a página pede uma chave, e os passos aparecem ali. ' +
