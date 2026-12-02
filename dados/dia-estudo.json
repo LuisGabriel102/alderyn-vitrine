@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui assim que fica pronta, a mais nova em cima, com o antes e o depois. Dê a nota embaixo dela: a próxima versão vem com o que você disser.",
  "pecas": [
   {
+   "n": "E2",
+   "titulo": "O golpe de espada com o corpo inteiro (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e2_golpe_corpo_inteiro.mp4",
+     "capa": "midia/estudo/e2_golpe_corpo_inteiro_capa.jpg"
+    }
+   ],
+   "e": "O golpe de cima, no mesmo tempo do jogo (1 segundo, o golpe chega no mesmo instante), com o mesmo rastro branco que você aprovou. a) o de hoje, como está no jogo. b) com o corpo inteiro: o corpo vai primeiro, a mão depois e a espada por último; na descida a mão vem antes e a espada estala no fim; embaixo a espada passa um pouco do ponto e volta; o pé da frente dá o passo e fica firme. O que ainda está fraco: no meio da descida só cabem 2 desenhos, e a espada pula ali; o pé de trás não empurra; a capa ainda não segue o corpo (é a parte do T5).",
+   "sentir": "Que o peso do corpo inteiro vai no golpe, uma parte puxando a outra.",
+   "quem": "T1 (o corpo)"
+  },
+  {
    "n": "E1",
    "titulo": "O braço solto na carga da magia (versão 1)",
    "midias": [
