@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-14",
+   "titulo": "A forja viva: as faíscas da bigorna, o clarão da batida e as brasas do fogo",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_14_forja.mp4",
+     "capa": "midia/estudo/t5_14_forja_capa.jpg"
+    }
+   ],
+   "e": "Peça nova. O raio-x dos efeitos achou a forja viva tremendo. A luz do fogo já foi consertada na T5-9 (a C, a que você escolheu); aqui está o resto. Nas duas colunas do vídeo já entram o fogo novo da T5-8 e a luz C: só muda o que está abaixo. 1) As faíscas da bigorna: hoje cada uma é um ponto deitado de 2 por 1 pixels, pra qualquer lado que voe. No novo cada faísca é um risco virado pro lado em que voa: comprido quando sai rápida, curto quando freia, e vai do branco ao laranja. 2) O clarão da batida: hoje some em 5 quadros, numa reta. No novo ele acende mais forte e apaga em curva, em 17 quadros (um quarto de segundo). 3) As brasas do fogo dela: hoje nascem inteiras de uma vez, com uma cor escolhida ao acaso que não muda, e algumas são retângulos. No novo elas nascem em 4 quadros, saem num pulo que freia, mexem mais de lado quanto mais sobem, perdem o calor na cor (do branco quente ao laranja e ao vermelho escuro), ficam menores e somem em curva. 4) Também mudou, mas quase não se vê, por isso está fora do vídeo: a luz do forno da direita trocava de tamanho por sorteio a cada quadro (mudava de sentido 38 vezes por segundo; agora 5); as brasinhas do carvão só mudam de lugar quando não estão acesas; o fole aperta e abre em curva (mas ele fica atrás do alto do forno pintado e não aparece). O que ainda está fraco: os riscos em diagonal ficam serrilhados (é o pixel girado); no tamanho do jogo a troca de cor das brasas é pequena; o clarão é a mesma bola de luz de antes, só o tempo mudou. Sem desenho novo e sem gasto.",
+   "sentir": "Que o martelo bate de verdade: o ferro solta faíscas que voam e perdem a cor, e o fogo solta brasas que sobem e somem devagar.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E7",
    "titulo": "O andar do herói no mapa (versão 1, escolha um)",
    "midias": [
