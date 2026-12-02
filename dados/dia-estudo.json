@@ -6,20 +6,6 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
-   "n": "T5-3",
-   "titulo": "O golpe de cajado (versão 6: a B com o rastro)",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_3_cajado_v6.mp4",
-     "capa": "midia/estudo/t5_3_cajado_v6_capa.jpg"
-    }
-   ],
-   "e": "A sua nota da versão 5 (3 de 5): a B ficou muito mais perto. a) a B como estava (o desenho do Retro Diffusion). b) a nova: a mesma B, segurando um pouco mais no alto antes do golpe, e com o meu rastro liso no arco da descida: a cabeça do cajado sai de trás, passa por cima da cabeça dele e bate na frente; o rastro cobre esse salto entre os desenhos. O peso e o acerto surdo continuam. Duas vezes: na velocidade do jogo e depois devagar. Sem gasto novo. O que ainda está fraco: o golpe ainda termina reto, na altura da cintura; o rastro faz uma curva em S, porque as mãos vão pra baixo enquanto o cajado gira.",
-   "sentir": "O cajado cai pesado, com os dois braços.",
-   "quem": "T5 (o efeito)"
-  },
-  {
    "n": "T2-5",
    "titulo": "A lança, refeita (versão 2: o passo à frente)",
    "midias": [
