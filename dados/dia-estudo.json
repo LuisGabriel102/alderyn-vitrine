@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E19",
+   "titulo": "A dissecação do herói, passo 6: os 4 golpes da lança, feitos por nós",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e19_golpes_lanca.mp4",
+     "capa": "midia/estudo/e19_golpes_lanca_capa.jpg"
+    }
+   ],
+   "e": "Os 4 golpes que você escolheu pra lança em 02/12, agora feitos por nós, só por código, no boneco do jogo: a mesma lança e a mesma roupa do jogo, com os 6 consertos e a 60 por segundo. 1. O golpe baixo: leva a lança pra trás, deitada; segura; e a ponta varre o chão até a frente. 2. A batida de cima: sobe a lança por cima da cabeça; segura; e desce num arco até o chão, agachando, com um tranco. 3. As três estocadas: puxa a lança, segura e estica três vezes, rápido; a última vai mais longe, com o passo. 4. O giro e a estocada: solta a mão de trás, gira a lança uma volta inteira na mão da frente, pega com as duas de novo e estica. Cada golpe sozinho, grande: primeiro 3 vezes mais devagar, depois na velocidade do jogo, com o nome do passo embaixo. Escolha os que ficam pelo número: os aprovados entram no jogo como golpes da lança. Só código, nada pago.",
+   "sentir": "Que cada golpe tem peso: a lança vai, segura um instante e solta com força, e o corpo acompanha sem se desmontar.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E18",
    "titulo": "A dissecação do herói, passo 4 (parte 3): a cintura",
    "midias": [
