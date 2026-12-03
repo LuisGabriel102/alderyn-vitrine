@@ -85,6 +85,70 @@
    "custo": "nenhum"
   },
   {
+   "n": "T2-20",
+   "titulo": "Os mapas do círculo 1: o mapa 12 (o fundo) e o mapa 15 (a torre)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa12_inteiro.jpg",
+     "rotulo": "O mapa 12 de cima, antes e depois",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa12_4_17.jpg",
+     "rotulo": "Logo depois da porta: as lajes que levam pra dentro",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa12_30_17.jpg",
+     "rotulo": "Na última sala: a luz quente na beirada da tela mostra a porta de volta",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa12_medida.png",
+     "rotulo": "A medida das 10 regras no mapa 12",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa15_inteiro.jpg",
+     "rotulo": "O mapa 15 de cima, antes e depois: os quatro andares",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa15_12_14.jpg",
+     "rotulo": "O primeiro andar: as lajes até a escada de subir",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa15_40_19.jpg",
+     "rotulo": "O segundo andar: a escada de subir acesa no fim das lajes",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa15_8_33.jpg",
+     "rotulo": "O terceiro andar",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa15_medida.png",
+     "rotulo": "A medida das 10 regras no mapa 15",
+     "largo": true
+    }
+   ],
+   "e": "Os dois mapas do círculo 1 que faltavam, com as mesmas regras dos outros (a 1, a 2 e a 3). O mapa 12 é um fundo: uma porta só. As lajes do caminho levam da porta até a última sala, e a luz grande fica na porta, que é a única saída: de qualquer canto, ela aparece na tela ou na beirada dela, do lado certo. O mapa 15 é a torre: quatro andares no mesmo mapa, ligados por escada. Em cada andar, a luz grande fica na escada de subir daquele andar, e as lajes vão de onde ele chega até ela. Quando ele sobe, a luz passa pra escada do andar novo. O último andar fica sem essa luz (não tem pra onde subir). Toda escada ganhou a saída que se lê (a luz quente parada, o chão que entra e a moldura). Nas fotos: o jogo no mesmo lugar, antes e depois. Só código e as peças do jogo: nenhuma pintura nova. Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Ele sobe a torre sem procurar a escada, e sai do fundo sem procurar a porta.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T2-19",
    "titulo": "Os mapas do círculo 1: cada sala, uma cara (a regra 7, nos mapas 3, 4 e 5)",
    "midias": [
