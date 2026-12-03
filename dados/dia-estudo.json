@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E18",
+   "titulo": "A dissecação do herói, passo 4 (parte 3): a cintura",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e18_cintura.mp4",
+     "capa": "midia/estudo/e18_cintura_capa.jpg"
+    }
+   ],
+   "e": "No golpe, quando o corpo vai pra frente, o tronco do boneco gira inteiro, como uma tábua. As pernas saem dele: uma sobe, a outra desce, e o pé escorrega no chão (até 3,8 pixels). Deixar o pé parado no chão (refazer a perna a partir do tronco) resolve o pé, mas abre o joelho (buraco de até 9 pixels). O conserto: o corpo dobra na cintura. O peito gira tudo; a barra da roupa, de onde saem as pernas, gira só 10% disso; e o pedaço do cinto vai de um ao outro, em 8 faixas finas. Assim o pé fica no lugar (1,4 pixel) e o joelho não abre (o pior buraco volta a 5, como antes). No vídeo, o mesmo golpe da espada em 4 jeitos: 1. os 6 consertos de antes; 2. o pé preso no chão; 3. com a cintura; 4. tudo junto, com o traço. Primeiro os 4 juntos, na velocidade do jogo; depois cada um, grande, na velocidade do jogo e 3 vezes mais devagar. Só código, nada pago.",
+   "sentir": "Que o corpo dobra no cinto como um corpo de verdade, e que os pés ficam parados no chão durante o golpe.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "T5-16",
    "titulo": "A morte em cinza no jogo inteiro",
    "midias": [
