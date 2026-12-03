@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E13",
+   "titulo": "A dissecação do herói, passo 4: os 3 primeiros consertos (antes e depois)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e13_consertos.mp4",
+     "capa": "midia/estudo/e13_consertos_capa.jpg"
+    }
+   ],
+   "e": "O mesmo golpe com a espada, o mesmo boneco do jogo e os mesmos desenhos; só o código mudou, um conserto por vez, cada um medido. 1) A peça presa: cada peça só gira em passos fixos e anda de pixel inteiro, presa na junta da peça mãe (o pixel que pisca cai de 5242 pra 353). 2) A sobra na junta: um disco do próprio desenho fica escondido por baixo de cada junta e só aparece onde ia abrir buraco (o pior buraco cai de 24 pra 6 pixels). 3) O golpe a 60 quadros por segundo, no mesmo tempo de 1 segundo (o maior salto da espada cai de 101 pra 52 pixels). No vídeo: o antes em cima e o depois embaixo, na velocidade do jogo e 4 vezes mais devagar, a tabela e as juntas de perto.",
+   "sentir": "Que ele não se desmonta mais no meio do golpe e não treme parado.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "T2-7",
    "titulo": "Os mapas do círculo 1: o mapa 2 (a luz que puxa, a saída que se lê e o chão do caminho)",
    "midias": [
