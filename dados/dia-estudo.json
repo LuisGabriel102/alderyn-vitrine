@@ -21,6 +21,86 @@
    "custo": "nenhum"
   },
   {
+   "n": "T2-11",
+   "titulo": "Os mapas do círculo 1: o mapa 13 (o caminho passa pela fogueira)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa13_22_36.jpg",
+     "rotulo": "Na entrada, vindo do mapa 3",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa13_22_20.jpg",
+     "rotulo": "No salão, perto da fogueira",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa13_30_6.jpg",
+     "rotulo": "Perto da escada pro mapa 14",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa13_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa13_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2 e 3. 1) A saída pra onde se vai (a escada pro mapa 14) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra. 3) O caminho principal tem chão próprio, pelo meio da passagem. As lajes do caminho passam do lado da fogueira do salão. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Ele entra, descansa na fogueira e já vê por onde seguir.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T2-12",
+   "titulo": "Os mapas do círculo 1: o mapa 9 (a trilha no acampamento)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa9_55_36.jpg",
+     "rotulo": "Na entrada, vindo do mapa 3",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa9_40_45.jpg",
+     "rotulo": "No meio do acampamento",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa9_46_60.jpg",
+     "rotulo": "Perto da descida pro mapa 10",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa9_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa9_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2 e 3. 1) A saída pra onde se vai (a descida pro mapa 10) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra. 3) O caminho principal tem chão próprio, pelo meio da passagem. O chão é de terra, então o caminho é uma trilha batida com duas marcas de roda, da entrada até a fogueira e da fogueira até a descida. As portas que levam pra dentro do mesmo mapa não mudam. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "No meio do acampamento cheio, a trilha mostra o caminho de quem passou antes.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T2-7",
    "titulo": "Os mapas do círculo 1: o mapa 2 (a luz que puxa, a saída que se lê e o chão do caminho)",
    "midias": [
