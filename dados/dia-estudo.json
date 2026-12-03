@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-4",
+   "titulo": "As duas espadas (versão 9: sem a terceira espada)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_4v9_duas.mp4",
+     "capa": "midia/estudo/t2_4v9_duas_capa.jpg"
+    }
+   ],
+   "e": "Você deu 4 na versão 8: \"tem um momento que aparece 3 espadas\". Era na defesa (c), no passo 2, quando o golpe bate e ele é empurrado: o Retro Diffusion desenhou ali uma espada a mais, solta, sem mão, em X com a da mão de baixo. Agora essa espada sai por código e fica só uma espada em cada mão; o resto do desenho é o mesmo, pixel a pixel. Sem desenho novo. As outras poses já tinham só duas espadas. O vídeo é igual ao da versão 8: em cada animação, primeiro as poses paradas com o nome embaixo, depois devagar (6 vezes), depois na velocidade do jogo, 3 vezes. A defesa é a última (c).",
+   "sentir": "Que ele luta de verdade com as duas espadas: ataca de dois jeitos e se defende, sempre com uma espada em cada mão.",
+   "quem": "T2 (as poses do Retro Diffusion; o código só monta e tirou a espada a mais)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E9",
    "titulo": "A dor e a queda dos inimigos, sem tremer (versão 1)",
    "midias": [
