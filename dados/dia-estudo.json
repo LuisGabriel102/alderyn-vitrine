@@ -6,6 +6,25 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E16",
+   "titulo": "O andar a 60 por segundo (o seu pedido na E7)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e16_andar_60.mp4",
+     "capa": "midia/estudo/e16_andar_60_capa.jpg"
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e16_desenhos_60.png"
+    }
+   ],
+   "e": "Pela sua nota da E7: o nosso original ficou de base. Os desenhos do andar são os de hoje, sem mexer, e o ritmo é o mesmo do jogo (um desenho a cada 10 quadros). O que muda: entre cada dois desenhos de hoje entram 9 desenhos do meio, e o boneco troca de desenho a cada quadro, 60 por segundo. Em cima, como está no jogo; embaixo, a 60. No fim do vídeo, o mesmo 3 vezes mais devagar. Na imagem, um passo pro lado desenho por desenho (com moldura, os de hoje).",
+   "sentir": "Se o andar fica mais macio sem perder o desenho de hoje.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E15",
    "titulo": "A dissecação do herói, passo 5: o golpe do RD como guia (o golpe de cima)",
    "midias": [
