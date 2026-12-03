@@ -46,6 +46,7 @@ p { margin: 0.4em 0; }
 .lado { display: flex; gap: 12px; flex-wrap: wrap; margin: 12px 0; }
 .lado figure { flex: 1 1 300px; margin: 0; }
 .lado.muitos figure { flex: 0 1 calc(50% - 6px); }
+.lado figure.largo, .lado.muitos figure.largo { flex: 1 1 100%; }   /* (T2, 03/12) a imagem larga (o antes e o depois juntos) ocupa a linha */
 .lado figcaption { font-size: 0.85em; color: var(--fraco); margin-bottom: 4px; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; }
 .midia { width: 100%; height: auto; display: block; border-radius: 10px; background: #000; }
 img.midia.pixel { image-rendering: pixelated; image-rendering: crisp-edges; }

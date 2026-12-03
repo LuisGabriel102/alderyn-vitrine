@@ -6,6 +6,172 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-7",
+   "titulo": "Os mapas do círculo 1: o mapa 2 (a luz que puxa, a saída que se lê e o chão do caminho)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_25_36.jpg",
+     "rotulo": "Na entrada, longe da saída do norte",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_23_28.jpg",
+     "rotulo": "No meio do caminho",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_24_5.jpg",
+     "rotulo": "Perto da saída do norte",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_44_30.jpg",
+     "rotulo": "Na saída pro mapa 12",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "O mapa que mais se anda no círculo 1. As regras 1, 2 e 3 da lista dos mapas. 1) A saída pra onde se vai (a do norte, pro mapa 3) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra (a saída que já tem o arco pintado e a porta pintada ficam sem moldura). A saída que ainda não abriu fica no escuro até abrir. 3) O caminho principal tem chão próprio: lajes de pedra, uma por casa, pelo meio da passagem. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Mesmo sem saber o mapa, ele sabe pra onde ir: segue o chão e a luz.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T2-8",
+   "titulo": "Os mapas do círculo 1: o mapa 3 (a trilha de terra)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_29_41.jpg",
+     "rotulo": "Na entrada, vindo do mapa 2",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_30_25.jpg",
+     "rotulo": "No meio do campo",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_50_5.jpg",
+     "rotulo": "Perto da saída pro mapa 4",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As mesmas regras 1, 2 e 3, num chão de terra. 1) A saída pra onde se vai (a do alto, pro mapa 4) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra (a saída que já tem o arco pintado e a porta pintada ficam sem moldura). A saída que ainda não abriu fica no escuro até abrir. 3) O caminho principal tem chão próprio: lajes de pedra, uma por casa, pelo meio da passagem. Aqui o chão é de terra, então no lugar das lajes o caminho é uma trilha batida, mais clara e lisa, com duas marcas de roda. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Uma trilha batida por muita gente antes dele: é por ali.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T2-9",
+   "titulo": "Os mapas do círculo 1: o mapa 4 (a névoa do chefe que se vê de longe)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa4_4_4.jpg",
+     "rotulo": "Na entrada, vindo do mapa 3",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa4_8_14.jpg",
+     "rotulo": "Descendo pelo caminho",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa4_14_31.jpg",
+     "rotulo": "Perto da névoa do chefe",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa4_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa4_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2, 3 e 9. 9) Enquanto o chefe do mapa vive, a luz que puxa é a da névoa dele: vermelha, grande e parada (o vermelho da névoa nova da Galeria 19). De longe, a beirada da tela fica vermelha do lado dela. Vencido o chefe, a luz vai pra saída. 1) A saída pra onde se vai (a escada pro mapa 5, depois do chefe) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra (a saída que já tem o arco pintado e a porta pintada ficam sem moldura). A saída que ainda não abriu fica no escuro até abrir. 3) O caminho principal tem chão próprio: lajes de pedra, uma por casa, pelo meio da passagem. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Ele vê de longe onde está o perigo, e vai até ele por escolha.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T2-10",
+   "titulo": "Os mapas do círculo 1: o mapa 5 (a névoa do chefe e as portas)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa5_4_35.jpg",
+     "rotulo": "Na entrada, vindo do mapa 4",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa5_26_25.jpg",
+     "rotulo": "No meio do caminho",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa5_49_23.jpg",
+     "rotulo": "Na névoa do chefe",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa5_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa5_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2, 3 e 9. 9) Enquanto o chefe do mapa vive, a luz que puxa é a da névoa dele: vermelha, grande e parada (o vermelho da névoa nova da Galeria 19). De longe, a beirada da tela fica vermelha do lado dela. Vencido o chefe, a luz vai pra saída. 1) A saída pra onde se vai (a do norte, pro mapa 6, depois do chefe) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra (a saída que já tem o arco pintado e a porta pintada ficam sem moldura). A saída que ainda não abriu fica no escuro até abrir. 3) O caminho principal tem chão próprio: lajes de pedra, uma por casa, pelo meio da passagem. As duas portas pintadas do mapa também contam como saída: ganham a luz quente e as lajes na entrada. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "O caminho comprido não cansa: a luz vermelha lá no fim diz que é por ali.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T5-11",
    "titulo": "O aparo: mais duas variações (versão 3)",
    "midias": [

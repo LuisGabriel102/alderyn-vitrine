@@ -15,7 +15,7 @@ function midia(m) {
   return m.quadro ? '<div class="quadro">' + img.replace('class="midia', 'class="') + '</div>' : img;
 }
 function lado(itens) {
-  return '<div class="lado' + (itens.length > 2 ? ' muitos' : '') + '">' + itens.map(([rot, m]) => '<figure>' + (rot ? '<figcaption>' + esc(rot) + '</figcaption>' : '') + midia(m) + '</figure>').join('') + '</div>';
+  return '<div class="lado' + (itens.length > 2 ? ' muitos' : '') + '">' + itens.map(([rot, m]) => '<figure' + (m && m.largo ? ' class="largo"' : '') + '>' + (rot ? '<figcaption>' + esc(rot) + '</figcaption>' : '') + midia(m) + '</figure>').join('') + '</div>';
 }
 // As notas do Gabriel: embaixo de cada peca, a nota de 1 a 5, os botoes e uma caixa. Tudo se grava SOZINHO (2/12, o pedido dele):
 // cada clique ou texto vira o estado da peca, e a peca tem UM issue no projeto privado alderyn-notas (feito na primeira vez e
@@ -286,7 +286,7 @@ async function capa() {
 // (T2, 02/12: o Gabriel pediu uma vitrine por terminal de animacao, "assim nao me perco": tres areas fixas, sempre a mostra)
 const AREAS = [['area-t1', 'T1', 'A vitrine do T1: o corpo', 'Os golpes, a defesa, os inimigos e o andar: o corpo no tempo.'],
   ['area-t5', 'T5', 'A vitrine do T5: os efeitos', 'A capa, o cabelo, o rastro da arma, a cinza e o fogo: o que segue o corpo.'],
-  ['area-t2', 'T2', 'A vitrine do T2: o desenho', 'O desenho na hora do giro e da curva: o giro que não treme e o braço que faz curva.']];
+  ['area-t2', 'T2', 'A vitrine do T2: o desenho e os mapas', 'O desenho na hora do giro e da curva, e os mapas do círculo 1: a luz que puxa, a saída que se lê e o chão do caminho.']];
 // (T1, 02/12: o Gabriel, "tem muitos videos la; separe cada secao pra cada terminal apresentar") a capa mostra so um
 // botao por terminal (quantas animacoes esperam a nota dele); cada botao abre index.html?t=T1 (ou T5, T2), a pagina so
 // daquele terminal, com as animacoes e a nota, e o caminho de volta.
