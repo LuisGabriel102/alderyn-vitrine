@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E20",
+   "titulo": "A dissecação do herói, passo 4 (o item i) nos golpes novos: a cintura",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e20_cintura_golpes.mp4",
+     "capa": "midia/estudo/e20_cintura_golpes_capa.jpg"
+    }
+   ],
+   "e": "A cintura da E18 agora em todos os golpes novos: os 5 da espada (a E17) e os 4 da lança (a E19). O peito gira tudo, a barra da roupa só 10% disso, e o corpo dobra no cinto; as pernas saem da barra. O que melhorou: o pé fica no chão. Ele escorregava até 3,8 pixels; agora no máximo 1,4, nos 9 golpes. O que ficou um pouco pior: os buracos no cinto (12% mais, somando o golpe todo) e o pixel que pisca (10% mais). O pior buraco ficou igual: ele está no braço, não no cinto. No vídeo, cada golpe com os dois lado a lado (à esquerda, antes; à direita, com a cintura), primeiro 3 vezes mais devagar, depois na velocidade do jogo. O próximo é o pixel que pisca, que mora no tronco e no braço da frente. Só código, nada pago.",
+   "sentir": "Que o herói fica de pé firme no chão em todos os golpes, sem o pé deslizar.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "T2-22",
    "titulo": "Os mapas do círculo 3: as mesmas regras, sem estragar a surpresa",
    "midias": [
