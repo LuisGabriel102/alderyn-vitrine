@@ -1,0 +1,163 @@
+{
+ "n": 2,
+ "quando": "quinta, 03/12",
+ "tema": "Os golpes do herói",
+ "abertura": "Hoje são os golpes do herói: por que ele se desmontava no meio do golpe e os consertos, o golpe do RD como guia, seis golpes novos de espada, os 4 golpes da lança que você escolheu e a cintura, que deixa o pé no chão. E duas folhas que esperam a sua palavra desde 23/11.",
+ "pecas": [
+  {
+   "n": 1,
+   "titulo": "O herói desmontado, e os sete consertos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e12_dissecacao.mp4",
+     "capa": "midia/estudo/e12_dissecacao_capa.jpg"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e13_consertos.mp4",
+     "capa": "midia/estudo/e13_consertos_capa.jpg"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e14_consertos.mp4",
+     "capa": "midia/estudo/e14_consertos_capa.jpg"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e18_cintura.mp4",
+     "capa": "midia/estudo/e18_cintura_capa.jpg"
+    }
+   ],
+   "e": "Pela sua nota na E3 (\"parece que durante o ataque ele está se desmontando\"): o herói dissecado, peça por peça, sem gastar. Primeiro o raio-x: onde cada peça gira e por que ela pula. O porquê maior: o golpe acontecia em 2 quadros, sem nada no meio, e cada peça pulava uma distância diferente. Depois, 7 consertos, só código, cada um medido antes e depois: a peça presa na junta, a sobra escondida na junta, o golpe a 60 quadros por segundo, a faixa do braço que cai sempre reta, o traço da ponta da espada, o corpo que puxa o golpe e, no último vídeo, a cintura: o corpo dobra no cinto e o pé fica parado no chão durante o golpe.",
+   "sentir": "Que ele não se desmonta mais no meio do golpe, não treme parado e não escorrega o pé.",
+   "quem": "T1 (a dissecação do herói)"
+  },
+  {
+   "n": 2,
+   "titulo": "O golpe do RD como guia",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e15_guia.mp4",
+     "capa": "midia/estudo/e15_guia_capa.jpg"
+    }
+   ],
+   "e": "O desenho do RD ensina, o boneco do jogo atua. Do golpe de cima que o RD desenhou foram medidos, quadro a quadro, a mão, o ângulo da lâmina, a cintura e o tempo de cada pose, e o boneco do jogo faz o mesmo golpe nesses números, já com os 6 consertos. No vídeo, o desenho em cima e o boneco embaixo, no mesmo tempo. Nenhuma imagem do RD vai pro jogo.",
+   "sentir": "Que o boneco do jogo aprendeu o golpe do desenho, sem virar o desenho.",
+   "quem": "T1 (a dissecação do herói)"
+  },
+  {
+   "n": 3,
+   "titulo": "Seis golpes de espada, feitos por nós",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e17_golpes_novos.mp4",
+     "capa": "midia/estudo/e17_golpes_novos_capa.jpg"
+    }
+   ],
+   "e": "O seu outro pedido da E3: mais golpes. Seis, cada um só uma lista de poses do boneco do jogo, já com os 6 consertos: 1. o de cima; 2. o corte do lado; 3. a estocada; 4. o corte de baixo pra cima; 5. o contra-ataque; 6. o golpe pesado com as duas mãos. No vídeo, um golpe por vez: primeiro 3 vezes mais devagar, depois na velocidade do jogo, com o nome do golpe embaixo. Escolha pelo número os que ficam.",
+   "sentir": "Que o herói tem um jeito de lutar com mais de um golpe, e que nenhum deles desmonta o boneco.",
+   "quem": "T1 (a dissecação do herói)"
+  },
+  {
+   "n": 4,
+   "titulo": "Os 4 golpes da lança que você escolheu, feitos por nós",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e19_golpes_lanca.mp4",
+     "capa": "midia/estudo/e19_golpes_lanca_capa.jpg"
+    }
+   ],
+   "e": "Os 4 golpes que você escolheu pra lança em 02/12, agora feitos por nós, só por código, no boneco do jogo: a mesma lança e a mesma roupa do jogo, com os 6 consertos e a 60 por segundo. 1. O golpe baixo: leva a lança pra trás, deitada; segura; e a ponta varre o chão até a frente. 2. A batida de cima: sobe a lança por cima da cabeça; segura; e desce num arco até o chão, agachando, com um tranco. 3. As três estocadas: puxa a lança, segura e estica três vezes, rápido; a última vai mais longe, com o passo. 4. O giro e a estocada: solta a mão de trás, gira a lança uma volta inteira na mão da frente, pega com as duas de novo e estica. Cada golpe sozinho, grande: primeiro 3 vezes mais devagar, depois na velocidade do jogo, com o nome do passo embaixo. Escolha os que ficam pelo número: os aprovados entram no jogo como golpes da lança. Só código, nada pago.",
+   "sentir": "Que cada golpe tem peso: a lança vai, segura um instante e solta com força, e o corpo acompanha sem se desmontar.",
+   "quem": "T1 (a dissecação do herói)"
+  },
+  {
+   "n": 5,
+   "titulo": "A cintura nos 9 golpes novos: o pé fica no chão",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e20_cintura_golpes.mp4",
+     "capa": "midia/estudo/e20_cintura_golpes_capa.jpg"
+    }
+   ],
+   "e": "A cintura da E18 agora em todos os golpes novos: os 5 da espada (a E17) e os 4 da lança (a E19). O peito gira tudo, a barra da roupa só 10% disso, e o corpo dobra no cinto; as pernas saem da barra. O que melhorou: o pé fica no chão. Ele escorregava até 3,8 pixels; agora no máximo 1,4, nos 9 golpes. O que ficou um pouco pior: os buracos no cinto (12% mais, somando o golpe todo) e o pixel que pisca (10% mais). O pior buraco ficou igual: ele está no braço, não no cinto. No vídeo, cada golpe com os dois lado a lado (à esquerda, antes; à direita, com a cintura), primeiro 3 vezes mais devagar, depois na velocidade do jogo. O próximo é o pixel que pisca, que mora no tronco e no braço da frente. Só código, nada pago.",
+   "sentir": "Que o herói fica de pé firme no chão em todos os golpes, sem o pé deslizar.",
+   "quem": "T1 (a dissecação do herói)"
+  },
+  {
+   "n": 6,
+   "titulo": "A lâmina passa por trás do corpo sem dar pulo",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e21_ordem_golpes.mp4",
+     "capa": "midia/estudo/e21_ordem_golpes_capa.jpg"
+    }
+   ],
+   "e": "Em 5 golpes, a lâmina (ou o braço de trás) passa por trás do corpo e volta pra frente. A troca de frente pra trás acontecia de uma vez, no meio do caminho entre duas poses; quando caía num quadro com a lâmina em cima do corpo, o pedaço escondido pulava de um quadro pro outro (até 520 pixels de uma vez). Agora a troca vai pro quadro vizinho em que as peças menos se cobrem: nos 5 golpes, os pixels que pulam na troca caíram de 2386 pra 579 (76% menos), e o resto do golpe ficou igual. No vídeo, cada golpe com os dois lado a lado (à esquerda, antes; à direita, com a troca no vazio), primeiro 3 vezes mais devagar, depois na velocidade do jogo. Também testei o desenho 4 vezes maior (o item h) e o giro por cisalhamento: não mudaram o pixel que pisca, então ficam de fora. O próximo é o braço que dobra como pano (o item i), onde mora o pior buraco que sobrou. Só código, nada pago.",
+   "sentir": "Que a espada passa por trás da cabeça e volta sem o desenho dar um pulo.",
+   "quem": "T1 (a dissecação do herói)"
+  },
+  {
+   "n": 7,
+   "titulo": "As armaduras: a de hoje e três cores, em duas formas",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-2/armaduras_cores.png",
+     "alt": "O herói em oito armaduras, parado e no golpe",
+     "pixel": true,
+     "quadro": true
+    }
+   ],
+   "e": "A folha de 23/11: em cima, a armadura de placas; embaixo, a de casaco. Em cada uma, a cor de hoje e três cores novas, parado e no golpe.",
+   "sentir": "Responda pelo número: o que fica e o que muda.",
+   "quem": "T2 (23/11)"
+  },
+  {
+   "n": 8,
+   "titulo": "As armas: sete famílias, o preparo e o impacto",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/dia-2/armas_sete_familias.png",
+     "alt": "O herói com sete armas, no preparo e no impacto",
+     "pixel": true,
+     "quadro": true
+    }
+   ],
+   "e": "A folha de 23/11: sete armas, cada uma no preparo e no impacto do golpe comum e de um golpe forte de exemplo.",
+   "sentir": "Responda pelo número: o que fica e o que muda.",
+   "quem": "T2 (23/11)"
+  }
+ ],
+ "ab": {
+  "pergunta": "O golpe de espada de cima: desenhado quadro a quadro (a) ou o boneco do jogo por código (b)?",
+  "a": {
+   "tipo": "video",
+   "src": "midia/dia-2/duelo_espada_desenho_contra_codigo.mp4",
+   "capa": "midia/dia-2/duelo_espada_desenho_contra_codigo_capa.jpg"
+  },
+  "nota": "O mesmo golpe, no mesmo tamanho e no mesmo ritmo, lado a lado. a: desenhado no Retro Diffusion (US$ 0,25); b: por código, sem custo. Diga qual pesa mais.",
+  "quem": "T2 (a) e T6 (b)"
+ },
+ "ousada": {
+  "titulo": "As quatro armas num corpo só",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/dia-2/ousada_quatro_armas_num_corpo.mp4",
+    "capa": "midia/dia-2/ousada_quatro_armas_num_corpo_capa.jpg"
+   }
+  ],
+  "e": "Quatro golpes, um de cada arma, um por cima do outro, no mesmo herói: a espada, as duas lâminas, a lança e o cajado ao mesmo tempo, cada um no seu ritmo.",
+  "sentir": "Só pela graça: um herói de quatro braços, e dá pra ver qual arma chega primeiro.",
+  "quem": "T2 (a montagem, por código), em cima dos golpes do T6"
+ },
+ "pedidos": []
+}
