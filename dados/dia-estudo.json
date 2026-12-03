@@ -21,6 +21,126 @@
    "custo": "nenhum"
   },
   {
+   "n": "T2-13",
+   "titulo": "Os mapas do círculo 1: o mapa 7 (o caminho pelo meio das salas)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa7_21_4.jpg",
+     "rotulo": "Na entrada, vindo do mapa 1",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa7_9_20.jpg",
+     "rotulo": "No meio do caminho",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa7_22_40.jpg",
+     "rotulo": "Perto da rampa pro mapa 8",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa7_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa7_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2 e 3. 1) A saída pra onde se vai (a rampa pro mapa 8) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra. 3) O caminho principal tem lajes de pedra no chão, uma por casa, pelo meio da passagem. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "São várias salas, e o chão diz qual delas leva pra frente.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T2-14",
+   "titulo": "Os mapas do círculo 1: o mapa 8 (o caminho na pintura escura)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa8_51_11.jpg",
+     "rotulo": "Na entrada, vindo do mapa 7",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa8_30_10.jpg",
+     "rotulo": "No meio da galeria",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa8_8_5.jpg",
+     "rotulo": "Perto da saída pro mapa 4",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa8_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa8_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2 e 3. 1) A saída pra onde se vai (a do alto, pro mapa 4) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra. 3) O caminho principal tem lajes de pedra no chão, uma por casa, pelo meio da passagem. A pintura deste mapa é muito escura: aqui as lajes ganham um claro mínimo, pra aparecer igual aos outros mapas. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Mesmo no mais escuro, o caminho aparece.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T2-15",
+   "titulo": "Os mapas do círculo 1: o mapa 11 (do quarto de baixo até a escada)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa11_27_19.jpg",
+     "rotulo": "Na entrada, vindo do mapa 2",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa11_16_10.jpg",
+     "rotulo": "No meio do caminho",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa11_5_4.jpg",
+     "rotulo": "Perto da escada pro mapa 5",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa11_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa11_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2 e 3. 1) A saída pra onde se vai (a escada pro mapa 5) tem uma luz quente, grande e parada. De longe, quando ela sai da tela, a luz dela aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra. 3) O caminho principal tem lajes de pedra no chão, uma por casa, pelo meio da passagem. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Ele entra por um canto e sabe, sem procurar, onde fica a escada.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T2-11",
    "titulo": "Os mapas do círculo 1: o mapa 13 (o caminho passa pela fogueira)",
    "midias": [
