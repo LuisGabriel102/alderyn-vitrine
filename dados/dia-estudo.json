@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E12",
+   "titulo": "A dissecação do herói: o raio-x, o mapa da desmontagem e o porquê (passos 1 a 3)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e12_dissecacao.mp4",
+     "capa": "midia/estudo/e12_dissecacao_capa.jpg"
+    }
+   ],
+   "e": "Peça nova, pela sua palavra de hoje (10h22): dissecar o herói inteiro, sem gastar. O boneco é o do jogo, pixel a pixel (conferido nas 3 armas: os 24 quadros de cada golpe saem iguais). No vídeo: 1) o raio-x: cada peça, o ponto onde ela gira e a peça mãe dela, e o que cada junta tem por baixo; 2) o golpe de hoje devagar, cada peça na sua cor, com o quanto cada uma pula de um quadro pro outro; 3) o mapa da desmontagem, os 6 porquês medidos e as juntas de perto. O porquê maior: o golpe acontece em 2 quadros, sem nada no meio, e cada peça pula uma distância diferente. Os consertos vêm a seguir, um por vez, cada um com a medida antes e depois.",
+   "sentir": "Que dá pra ver onde e por que ele se desmonta.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "T5-14",
    "titulo": "A forja viva: a bigorna do ferreiro (versão 2)",
    "midias": [
