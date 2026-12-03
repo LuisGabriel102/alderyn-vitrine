@@ -85,6 +85,70 @@
    "custo": "nenhum"
   },
   {
+   "n": "T2-21",
+   "titulo": "Os mapas do círculo 2: a luz que puxa, a saída que se lê e o caminho de ouro",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_c2_caminho.jpg",
+     "rotulo": "O caminho principal do círculo 2 de cima, antes e depois: os mapas 22, 17, 18, 19 e 20",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa22_9_30.jpg",
+     "rotulo": "A escada da chegada (o mapa 22)",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa17_25_28.jpg",
+     "rotulo": "O primeiro salão (o mapa 17)",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa18_30_30.jpg",
+     "rotulo": "As naves (o mapa 18)",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa19_15_13.jpg",
+     "rotulo": "Com o chefe de pé, a luz vermelha é a da névoa (o mapa 19)",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa20_10_17.jpg",
+     "rotulo": "O mapa 20",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_c2_fora.jpg",
+     "rotulo": "As áreas de fora do caminho principal, de cima, antes e depois: só as saídas e a luz",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa23_8_19.jpg",
+     "rotulo": "O pátio de cinco saídas (o mapa 23): cada saída se lê sozinha",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_c2_medida.png",
+     "rotulo": "A medida, mapa por mapa, antes e depois",
+     "largo": true
+    }
+   ],
+   "e": "O risco do dia 12: terminar o círculo 1 com os mapas novos e cair no círculo 2 do jeito de antes. Então o círculo 2 ganhou as mesmas regras, só por código, sem pintura nova. No caminho principal (da chegada até o fim do círculo): a luz grande na saída pra frente, que aparece na tela ou na beirada dela, do lado certo; toda saída com a luz quente parada, o chão que entra e a moldura; e o caminho com lajes. O chão do templo é branco, e a laje clara do círculo 1 ali ficava uma faixa branca forte demais; aqui a laje é cor de ouro e se lê pela cor. Nas áreas de fora do caminho principal não tem laje (a regra 3: o caminho opcional não ganha). Nelas: a luz grande na saída pra frente, ou na única saída quando é um fundo; e no pátio de cinco saídas e no corredor das três portas, nenhuma luz grande, de propósito, porque nenhuma saída vale mais que as outras. A arena do fim do círculo, as dos chefes de fora e as salas pequenas ficaram como estavam. Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Ele sai do círculo 1 e não se perde no círculo 2.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T2-20",
    "titulo": "Os mapas do círculo 1: o mapa 12 (o fundo) e o mapa 15 (a torre)",
    "midias": [
