@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E14",
+   "titulo": "A dissecação do herói, passo 4 (parte 2): mais 3 consertos, no quadro inteiro do jogo",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e14_consertos.mp4",
+     "capa": "midia/estudo/e14_consertos_capa.jpg"
+    }
+   ],
+   "e": "Por cima dos 3 primeiros (a peça presa, a sobra na junta e o golpe a 60), mais 3, também só código: 4) a faixa que cai do braço virou uma peça dela e cai sempre reta; 5) o traço de velocidade: só nos quadros do golpe, a área que a ponta da espada varreu aparece por trás do corpo, clara perto da ponta e sumindo pra trás; 6) o corpo puxa o golpe: a cintura, o tronco e a cabeça vão um pouco à frente da mão, e o braço vem arrastado atrás. No vídeo, o quadro inteiro do jogo com os efeitos: em cima o de hoje, embaixo com os 6 consertos, na velocidade do jogo e devagar, e de perto a faixa e o traço.",
+   "sentir": "Que o golpe sai do corpo inteiro, rápido e inteiro.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E13",
    "titulo": "A dissecação do herói, passo 4: os 3 primeiros consertos (antes e depois)",
    "midias": [
