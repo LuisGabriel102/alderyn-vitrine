@@ -842,6 +842,21 @@
    "sentir": "Que o golpe dói sem o corpo tremer, e que a queda tem peso.",
    "quem": "T1 (o corpo)",
    "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T5-16",
+   "titulo": "A morte em cinza no jogo inteiro",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_16_morte_jogo.mp4",
+     "capa": "midia/estudo/t5_16_morte_jogo_capa.jpg"
+    }
+   ],
+   "e": "A morte em cinza agora está em 92 inimigos comuns, dos círculos 1 a 4: cada um queima com o desenho do próprio corpo (os dois maiores em 3 folhas, pra caber no tablet). Os chefes continuam com a morte deles, e 3 inimigos ficaram de fora por terem uma luta com regra própria. Este vídeo foi gravado dentro do jogo de verdade, não no laboratório, em três inimigos do círculo 1 de formas bem diferentes: o de lança e escudo, o da bandeira e o grande do caixão. a) antes: o jogo de hoje (ele cai e some). b) agora: ele queima de cima pra baixo, a cinza sobe com o ar quente e as brasas voam até o herói. No vídeo, só o campo da luta. Pronto pro pacote de 09/12: cada inimigo passou no teste no jogo, e os 25 testes de luta passam junto.",
+   "sentir": "Que cada inimigo que cai vira cinza do jeito dele, e a força dele vem pra você.",
+   "quem": "T5 (os efeitos)",
+   "custo": "sem gasto (só código)"
   }
  ]
 }
