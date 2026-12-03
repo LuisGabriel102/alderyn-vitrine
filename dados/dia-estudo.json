@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E8",
+   "titulo": "O rastro que esconde a troca de pose, nas 4 armas (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e8_rastro.mp4",
+     "capa": "midia/estudo/e8_rastro_capa.jpg"
+    }
+   ],
+   "e": "O tema de amanhã (os golpes), a camada do efeito. O rastro é o rastro liso do T5, o mesmo do golpe de cajado que você aprovou na Galeria: uma meia-lua de borda limpa, sem dente, que aparece inteira no quadro em que a pose troca (assim o salto de uma pose pra outra some) e depois vai sumindo de trás pra frente, até a lâmina. Aqui ele foi posto nos corpos de agora: a espada (o M2 que você aprovou), as duas espadas (o ataque 1 da versão 8: os dois cortes), a lança (o golpe de lado e as três estocadas da versão 4) e o cajado. Em cada arma: em cima sem o rastro novo (na espada, o rastro de hoje, o fino), embaixo com ele; o segundo golpe vai devagar. O que ainda está fraco: no primeiro corte das duas espadas a meia-lua passa na frente do rosto; nas estocadas as riscas são finas e quase não aparecem; as duas espadas e a lança ainda esperam a sua nota do corpo (se o corpo mudar, o rastro muda junto). Escreva a nota e, se quiser, a arma que ficou pior.",
+   "sentir": "Que o golpe inteiro se vê num risco só, liso, e a troca de pose some.",
+   "quem": "T1 (o rastro liso é do T5)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T5-15",
    "titulo": "A entrada na luta: o clarão, o zoom e o escuro (3 jeitos)",
    "midias": [
