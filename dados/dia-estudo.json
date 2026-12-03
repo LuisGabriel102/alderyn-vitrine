@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-11",
+   "titulo": "O aparo: mais duas variações (versão 3)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_11v3_aparo.mp4",
+     "capa": "midia/estudo/t5_11v3_aparo_capa.jpg"
+    }
+   ],
+   "e": "A sua nota 5 e Amei na versão 2 veio com: faça mais uma variação de aparar e fica perfeito. Fiz duas, só por código, com as mesmas 3 poses do Retro Diffusion da versão 2 (a guarda, a espada no alto e o desvio). Nenhum desenho novo. a) a de ontem, a que você aprovou: ele ergue a espada junto com o inimigo e desce por cima do golpe. b) o aparo curto: ele não ergue a espada. Espera na guarda e, na última hora, joga a lâmina pra frente e pra baixo por cima da do inimigo; o X cai no mesmo quadro. c) o aparo com o empurrão: igual à de ontem até o X; depois, com as lâminas presas, ele dá um passo pra frente e o inimigo vai bem mais longe pra trás, com o som do empurrão. No vídeo: as três na velocidade do jogo, uma depois da outra; depois o X de cada uma 4 vezes mais devagar. Pode escolher uma, ou mais de uma pra o jogo sortear.",
+   "sentir": "b: ele nem precisou se preparar, só tirou o golpe do caminho. c: ele não só defendeu, tomou o espaço do inimigo.",
+   "quem": "T5 (os efeitos)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E12",
    "titulo": "A dissecação do herói: o raio-x, o mapa da desmontagem e o porquê (passos 1 a 3)",
    "midias": [
