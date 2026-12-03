@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E15",
+   "titulo": "A dissecação do herói, passo 5: o golpe do RD como guia (o golpe de cima)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e15_guia.mp4",
+     "capa": "midia/estudo/e15_guia_capa.jpg"
+    }
+   ],
+   "e": "Pela sua palavra de hoje: o desenho do RD ensina, o boneco do jogo atua. Do golpe de cima que o RD desenhou (10 quadros) foram medidos, quadro a quadro, a mão, o ângulo da lâmina, a cintura e o tempo de cada pose. O boneco do jogo faz o mesmo golpe nesses números: sobe a espada, segura lá no alto com a lâmina deitada sobre a cabeça, corta por cima em 4 quadros e assenta embaixo, com a cintura indo pra frente. Já com os 6 consertos, a 60 por segundo. No vídeo: o desenho do RD em cima e o boneco embaixo, no mesmo tempo, na velocidade do jogo e 3 vezes mais devagar. Nenhuma imagem do RD vai pro jogo.",
+   "sentir": "Que o boneco do jogo aprendeu o golpe do desenho, sem virar o desenho.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum (o desenho do RD já existia)"
+  },
+  {
    "n": "E14",
    "titulo": "A dissecação do herói, passo 4 (parte 2): mais 3 consertos, no quadro inteiro do jogo",
    "midias": [
