@@ -91,7 +91,7 @@
     {
      "tipo": "imagem",
      "src": "midia/estudo/t2_mapas_c2_caminho.jpg",
-     "rotulo": "O caminho principal do círculo 2 de cima, antes e depois: os mapas 22, 17, 18, 19 e 20",
+     "rotulo": "O caminho principal do círculo 2 de cima, antes e depois: os mapas 22, 17, 18, 19, 20 e 21",
      "largo": true
     },
     {
@@ -143,7 +143,7 @@
      "largo": true
     }
    ],
-   "e": "O risco do dia 12: terminar o círculo 1 com os mapas novos e cair no círculo 2 do jeito de antes. Então o círculo 2 ganhou as mesmas regras, só por código, sem pintura nova. No caminho principal (da chegada até o fim do círculo): a luz grande na saída pra frente, que aparece na tela ou na beirada dela, do lado certo; toda saída com a luz quente parada, o chão que entra e a moldura; e o caminho com lajes. O chão do templo é branco, e a laje clara do círculo 1 ali ficava uma faixa branca forte demais; aqui a laje é cor de ouro e se lê pela cor. Nas áreas de fora do caminho principal não tem laje (a regra 3: o caminho opcional não ganha). Nelas: a luz grande na saída pra frente, ou na única saída quando é um fundo; e no pátio de cinco saídas e no corredor das três portas, nenhuma luz grande, de propósito, porque nenhuma saída vale mais que as outras. A arena do fim do círculo, as dos chefes de fora e as salas pequenas ficaram como estavam. Nada disso entra no jogo antes de 09/12.",
+   "e": "O risco do dia 12: terminar o círculo 1 com os mapas novos e cair no círculo 2 do jeito de antes. Então o círculo 2 ganhou as mesmas regras, só por código, sem pintura nova. No caminho principal (da chegada até o fim do círculo): a luz grande na saída pra frente, que aparece na tela ou na beirada dela, do lado certo; toda saída com a luz quente parada, o chão que entra e a moldura; e o caminho com lajes. O chão do templo é branco, e a laje clara do círculo 1 ali ficava uma faixa branca forte demais; aqui a laje é cor de ouro e se lê pela cor. Nas áreas de fora do caminho principal não tem laje (a regra 3: o caminho opcional não ganha). Nelas: a luz grande na saída pra frente, ou na única saída quando é um fundo; e no pátio de cinco saídas e no corredor das três portas, nenhuma luz grande, de propósito, porque nenhuma saída vale mais que as outras. Na arena do fim do círculo as lajes vão da chegada até a escada do fim, em dois pedaços: a coluna caída fica por cima delas, no meio. Lá, com o chefe de pé, a luz que puxa é a da névoa, e a escada do fim fica sem a luz grande (ela só abre depois da luta). As arenas dos chefes de fora e as salas pequenas ficaram como estavam. Nada disso entra no jogo antes de 09/12.",
    "sentir": "Ele sai do círculo 1 e não se perde no círculo 2.",
    "quem": "T2 (os mapas)",
    "custo": "sem gasto (só código)"
