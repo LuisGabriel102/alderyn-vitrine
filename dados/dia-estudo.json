@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-16",
+   "titulo": "A morte em cinza no jogo inteiro",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_16_morte_jogo.mp4",
+     "capa": "midia/estudo/t5_16_morte_jogo_capa.jpg"
+    }
+   ],
+   "e": "A morte em cinza agora está em 92 inimigos comuns, dos círculos 1 a 4: cada um queima com o desenho do próprio corpo (os dois maiores em 3 folhas, pra caber no tablet). Os chefes continuam com a morte deles, e 3 inimigos ficaram de fora por terem uma luta com regra própria. Este vídeo foi gravado dentro do jogo de verdade, não no laboratório, em três inimigos do círculo 1 de formas bem diferentes: o de lança e escudo, o da bandeira e o grande do caixão. a) antes: o jogo de hoje (ele cai e some). b) agora: ele queima de cima pra baixo, a cinza sobe com o ar quente e as brasas voam até o herói. No vídeo, só o campo da luta. Pronto pro pacote de 09/12: cada inimigo passou no teste no jogo, e os 25 testes de luta passam junto.",
+   "sentir": "Que cada inimigo que cai vira cinza do jeito dele, e a força dele vem pra você.",
+   "quem": "T5 (os efeitos)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E17",
    "titulo": "A dissecação do herói, passo 6: golpes novos da espada, feitos por nós",
    "midias": [
@@ -841,21 +856,6 @@
    "e": "O tema de sábado (os inimigos), feito antes, a camada do corpo. O raio-x mostrou que a dor dos inimigos treme: o corpo gira um pouco de um desenho pro outro e o peito muda de lugar por dentro (56% dos pixels de dentro mudam de cor). Com os mesmos desenhos da folha, sem desenho novo: a) hoje: a dor troca 4 desenhos a cada 6 quadros e o corpo treme pra um lado e pro outro todo quadro; a queda troca 6 desenhos no mesmo passo e some. b) o novo: a dor fica num desenho só (o mais forte) e o corpo inteiro anda pixel a pixel, sem girar: o golpe joga ele 8 pixels pra trás e ele volta em curva (o recuo que o T5 mostrou na T5-10, no lugar do tremor); a queda segura o primeiro desenho (ele cambaleia), cai cada vez mais rápido, bate no chão com um tranco e fica um pouco deitado antes de sumir. No vídeo: o I01, o I06 e o N02, em cima hoje, embaixo o novo; dois golpes (o segundo devagar) e a queda. O que ainda está fraco: o branco do golpe é o mesmo de hoje (o branco novo é o da T5-10); os outros 9 inimigos do círculo 1 saem do mesmo código quando você aprovar.",
    "sentir": "Que o golpe dói sem o corpo tremer, e que a queda tem peso.",
    "quem": "T1 (o corpo)",
-   "custo": "sem gasto (só código)"
-  },
-  {
-   "n": "T5-16",
-   "titulo": "A morte em cinza no jogo inteiro",
-   "midias": [
-    {
-     "tipo": "video",
-     "src": "midia/estudo/t5_16_morte_jogo.mp4",
-     "capa": "midia/estudo/t5_16_morte_jogo_capa.jpg"
-    }
-   ],
-   "e": "A morte em cinza agora está em 92 inimigos comuns, dos círculos 1 a 4: cada um queima com o desenho do próprio corpo (os dois maiores em 3 folhas, pra caber no tablet). Os chefes continuam com a morte deles, e 3 inimigos ficaram de fora por terem uma luta com regra própria. Este vídeo foi gravado dentro do jogo de verdade, não no laboratório, em três inimigos do círculo 1 de formas bem diferentes: o de lança e escudo, o da bandeira e o grande do caixão. a) antes: o jogo de hoje (ele cai e some). b) agora: ele queima de cima pra baixo, a cinza sobe com o ar quente e as brasas voam até o herói. No vídeo, só o campo da luta. Pronto pro pacote de 09/12: cada inimigo passou no teste no jogo, e os 25 testes de luta passam junto.",
-   "sentir": "Que cada inimigo que cai vira cinza do jeito dele, e a força dele vem pra você.",
-   "quem": "T5 (os efeitos)",
    "custo": "sem gasto (só código)"
   }
  ]
