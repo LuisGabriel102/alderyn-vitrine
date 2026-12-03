@@ -134,3 +134,16 @@ footer { color: var(--fraco); font-size: 0.8em; margin-top: 40px; border-top: 1p
 .ir-para a.cartao-t.area-t5 { border-left: 8px solid #e8603a; }
 .ir-para a.cartao-t.area-t2 { border-left: 8px solid #7fb8d8; }
 .ir-para a.voltar { border-radius: 12px; }
+/* o quadro "Chegou agora" da capa (T2, 03/12) */
+.chegou { border: 1px solid var(--linha); border-radius: 16px; padding: 6px 18px 12px; margin: 16px 0; background: #17161b; }
+.chegou h2 { margin: 0.6em 0 0.2em; }
+.chegou ul { list-style: none; padding: 0; margin: 8px 0 0; }
+.chegou li { margin: 8px 0; border-left: 6px solid #888; border-radius: 10px; background: var(--cartao); }
+.chegou li.area-t1 { border-left-color: #f0a050; }
+.chegou li.area-t5 { border-left-color: #e8603a; }
+.chegou li.area-t2 { border-left-color: #7fb8d8; }
+.chegou li.dia { border-left-color: #c8c070; }
+.chegou a { display: block; padding: 10px 14px; color: var(--texto); text-decoration: none; }
+.chegou .num { font-weight: 700; margin-right: 6px; }
+.chegou .onde { display: block; color: #b8b8c4; font-size: 0.9em; margin-top: 2px; }
+.peca.chegou-aqui { outline: 3px solid #f0d070; outline-offset: 4px; }

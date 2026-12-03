@@ -279,6 +279,37 @@ async function capa() {
     return '<li>' + (d.no_ar ? '<a href="dia.html?d=' + esc(d.n) + '">' + txt + '</a>' : '<span class="fechado">' + txt + '</span>') + '</li>';
   }).join('');
   await areaT1();
+  await chegou(dias);
+}
+// O quadro "Chegou agora" (o design, 03/12, seção 13: o Gabriel não achou a E12 e a E13, que estavam só na página do
+// estudo): na capa, as peças mais novas de todas as vitrines, com o link direto de cada uma (a página do terminal, já
+// na peça). As do estudo vêm na ordem do dado (a mais nova em cima); o dia mais novo no ar entra também.
+const CHEGOU_N = 8;
+async function chegou(dias) {
+  const box = $('#chegou'); if (!box) return;
+  if (new URLSearchParams(location.search).get('t')) { box.hidden = true; return; }
+  const itens = [];
+  try {
+    const d = await ler('dados/dia-estudo.json');
+    for (const p of (d.pecas || []).slice(0, CHEGOU_N)) {
+      const a = AREAS.find(x => String(p.quem || '').startsWith(x[1]));
+      if (!a) continue;
+      itens.push({ href: 'index.html?t=' + a[1] + '#p' + p.n, n: p.n, titulo: p.titulo, onde: a[2].replace(/^A vitrine do /, 'vitrine do '), cls: a[0] });
+    }
+  } catch (e) { /* sem o estudo: só o dia */ }
+  const ultimo = (dias || []).filter(x => x.no_ar && x.n !== 'estudo').pop();
+  if (ultimo) itens.push({ href: 'dia.html?d=' + ultimo.n, n: nomeDia(ultimo), titulo: ultimo.tema, onde: 'a página do dia, ' + ultimo.quando, cls: 'dia' });
+  if (!itens.length) { box.hidden = true; return; }
+  box.innerHTML = '<h2>Chegou agora</h2><p class="sub">As peças mais novas de todas as vitrines. Toque numa pra ir direto nela.</p><ul>' +
+    itens.map(i => '<li class="' + esc(i.cls) + '"><a href="' + esc(i.href) + '"><span class="num">' + esc(i.n) + '</span> <span class="tit">' + esc(i.titulo) + '</span>' +
+      '<span class="onde">' + esc(i.onde) + '</span></a></li>').join('') + '</ul>';
+  box.hidden = false;
+}
+// o link direto (#pE16): a página monta as peças depois de abrir, então o navegador não acha a peça sozinho; vai até ela
+function irParaPeca() {
+  if (!location.hash) return;
+  const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (el) { el.scrollIntoView({ block: 'start' }); el.classList.add('chegou-aqui'); }
 }
 // As areas dos terminais na capa (o Gabriel, 02/12: "crie uma area na mesma pagina so pra voce"; e o T5 trabalhando junto):
 // as animacoes do estudo da fluidez (dados/dia-estudo.json), cada terminal na sua area (pelo comeco do "quem": T1 ou T5),
@@ -324,6 +355,7 @@ async function areaT1() {
                    : '<p class="vazio">Nada esperando a sua nota agora.</p>');
   el.hidden = false;
   if (minhas.length) ligarVotos(box);
+  irParaPeca();
 }
 async function dia() {
   const n = new URLSearchParams(location.search).get('d') || '0';
@@ -347,6 +379,7 @@ async function dia() {
   if ((d.pecas || []).length) h += '<h2>Algo mais sobre o dia?</h2>' + voto('O dia todo', { nota: false, botoes: [], classe: 'voto-geral' });
   $('#corpo').innerHTML = h;
   ligarVotos($('#corpo'));
+  irParaPeca();
 }
 async function galeria() {
   const g = await ler('dados/galeria.json');
