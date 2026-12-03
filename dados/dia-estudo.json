@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E21",
+   "titulo": "A dissecação do herói, passo 4 (o item e): a ordem de desenho nos golpes",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e21_ordem_golpes.mp4",
+     "capa": "midia/estudo/e21_ordem_golpes_capa.jpg"
+    }
+   ],
+   "e": "Em 5 golpes, a lâmina (ou o braço de trás) passa por trás do corpo e volta pra frente. A troca de frente pra trás acontecia de uma vez, no meio do caminho entre duas poses; quando caía num quadro com a lâmina em cima do corpo, o pedaço escondido pulava de um quadro pro outro (até 520 pixels de uma vez). Agora a troca vai pro quadro vizinho em que as peças menos se cobrem: nos 5 golpes, os pixels que pulam na troca caíram de 2386 pra 579 (76% menos), e o resto do golpe ficou igual. No vídeo, cada golpe com os dois lado a lado (à esquerda, antes; à direita, com a troca no vazio), primeiro 3 vezes mais devagar, depois na velocidade do jogo. Também testei o desenho 4 vezes maior (o item h) e o giro por cisalhamento: não mudaram o pixel que pisca, então ficam de fora. O próximo é o braço que dobra como pano (o item i), onde mora o pior buraco que sobrou. Só código, nada pago.",
+   "sentir": "Que a espada passa por trás da cabeça e volta sem o desenho dar um pulo.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E20",
    "titulo": "A dissecação do herói, passo 4 (o item i) nos golpes novos: a cintura",
    "midias": [
