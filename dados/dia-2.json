@@ -2,7 +2,7 @@
  "n": 2,
  "quando": "quinta, 03/12",
  "tema": "Os golpes do herói",
- "abertura": "Hoje são os golpes do herói: por que ele se desmontava no meio do golpe e os consertos, o golpe do RD como guia, seis golpes novos de espada, os 4 golpes da lança que você escolheu e a cintura, que deixa o pé no chão. E duas folhas que esperam a sua palavra desde 23/11.",
+ "abertura": "Hoje são os golpes do herói: por que ele se desmontava no meio do golpe e os consertos, o golpe do RD como guia, seis golpes novos de espada, os 4 golpes da lança que você escolheu, 4 do machado e a cintura, que deixa o pé no chão. E duas folhas que esperam a sua palavra desde 23/11.",
  "pecas": [
   {
    "n": 1,
@@ -77,6 +77,20 @@
   },
   {
    "n": 5,
+   "titulo": "Os 4 golpes do machado, feitos por nós",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e22_golpes_machado.mp4",
+     "capa": "midia/estudo/e22_golpes_machado_capa.jpg"
+    }
+   ],
+   "e": "Depois da espada (E17) e da lança (E19), o machado: 4 golpes de duas mãos no boneco do jogo, só por código, com o mesmo machado e a mesma roupa do jogo, já com todos os consertos até a E21, a 60 por segundo. 1. O golpe de cima: sobe por cima da cabeça, segura e desce com o peso todo na frente, agachando. 2. O golpe de baixo pra cima: abaixa atrás do corpo e sobe pela frente até o alto. 3. O golpe duplo: um corte rápido, sobe de novo e o segundo, pesado, de cima. 4. O giro com o machado: solta a mão de trás, gira uma volta inteira, pega com as duas e desce o golpe. Estes 4 são uma proposta minha: troque o que quiser. No vídeo, cada golpe sozinho, primeiro 3 vezes mais devagar, depois na velocidade do jogo. Também testei o braço que dobra como pano (o item i no braço da frente): só ajuda nas três estocadas e no giro da lança (o pior buraco de 16 pra 9 e de 12 pra 9); nos outros golpes o pixel que pisca sobe um pouco, então fica só nesses dois. Só código, nada pago.",
+   "sentir": "Que o machado pesa: sobe devagar, desce de uma vez.",
+   "quem": "T1 (a dissecação do herói)"
+  },
+  {
+   "n": 6,
    "titulo": "A cintura nos 9 golpes novos: o pé fica no chão",
    "midias": [
     {
@@ -90,7 +104,7 @@
    "quem": "T1 (a dissecação do herói)"
   },
   {
-   "n": 6,
+   "n": 7,
    "titulo": "A lâmina passa por trás do corpo sem dar pulo",
    "midias": [
     {
@@ -99,12 +113,12 @@
      "capa": "midia/estudo/e21_ordem_golpes_capa.jpg"
     }
    ],
-   "e": "Em 5 golpes, a lâmina (ou o braço de trás) passa por trás do corpo e volta pra frente. A troca de frente pra trás acontecia de uma vez, no meio do caminho entre duas poses; quando caía num quadro com a lâmina em cima do corpo, o pedaço escondido pulava de um quadro pro outro (até 520 pixels de uma vez). Agora a troca vai pro quadro vizinho em que as peças menos se cobrem: nos 5 golpes, os pixels que pulam na troca caíram de 2386 pra 579 (76% menos), e o resto do golpe ficou igual. No vídeo, cada golpe com os dois lado a lado (à esquerda, antes; à direita, com a troca no vazio), primeiro 3 vezes mais devagar, depois na velocidade do jogo. Também testei o desenho 4 vezes maior (o item h) e o giro por cisalhamento: não mudaram o pixel que pisca, então ficam de fora. O próximo é o braço que dobra como pano (o item i), onde mora o pior buraco que sobrou. Só código, nada pago.",
+   "e": "Em 5 golpes, a lâmina (ou o braço de trás) passa por trás do corpo e volta pra frente. A troca de frente pra trás acontecia de uma vez, no meio do caminho entre duas poses; quando caía num quadro com a lâmina em cima do corpo, o pedaço escondido pulava de um quadro pro outro (até 520 pixels de uma vez). Agora a troca vai pro quadro vizinho (1 ou 2 quadros) em que as peças menos se cobrem: nos 5 golpes, os pixels que pulam na troca caíram de 2386 pra 1080 (55% menos), e o resto do golpe ficou igual. (Corrigido às 19h: na primeira conta a troca ia até 8 quadros e, no machado, deixava o cabo na frente do rosto na espera no alto; o vídeo e o número são os novos.) No vídeo, cada golpe com os dois lado a lado (à esquerda, antes; à direita, com a troca no vazio), primeiro 3 vezes mais devagar, depois na velocidade do jogo. Também testei o desenho 4 vezes maior (o item h) e o giro por cisalhamento: não mudaram o pixel que pisca, então ficam de fora. O próximo é o braço que dobra como pano (o item i), onde mora o pior buraco que sobrou. Só código, nada pago.",
    "sentir": "Que a espada passa por trás da cabeça e volta sem o desenho dar um pulo.",
    "quem": "T1 (a dissecação do herói)"
   },
   {
-   "n": 7,
+   "n": 8,
    "titulo": "As armaduras: a de hoje e três cores, em duas formas",
    "midias": [
     {
@@ -120,7 +134,7 @@
    "quem": "T2 (23/11)"
   },
   {
-   "n": 8,
+   "n": 9,
    "titulo": "As armas: sete famílias, o preparo e o impacto",
    "midias": [
     {
