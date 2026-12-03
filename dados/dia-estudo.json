@@ -85,6 +85,76 @@
    "custo": "nenhum"
   },
   {
+   "n": "T2-19",
+   "titulo": "Os mapas do círculo 1: cada sala, uma cara (a regra 7, nos mapas 3, 4 e 5)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_nomes.jpg",
+     "rotulo": "O mapa 3 de cima, com o nome de cada sala (em verde, os 2 objetos novos)",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_marco_31_28.jpg",
+     "rotulo": "A placa quebrada, no meio do campo",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_marco_53_30.jpg",
+     "rotulo": "O monte de pedras",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa3_medida.png",
+     "rotulo": "A medida das 10 regras no mapa 3",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa4_nomes.jpg",
+     "rotulo": "O mapa 4 de cima, com o nome de cada sala (em verde, o novo)",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa4_marco_10_4.jpg",
+     "rotulo": "O anjo de joelhos",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa4_medida.png",
+     "rotulo": "A medida das 10 regras no mapa 4",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa5_nomes.jpg",
+     "rotulo": "O mapa 5 de cima, com o nome de cada sala (em verde, o novo)",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa5_marco_33_24.jpg",
+     "rotulo": "O monte de carvão",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa5_medida.png",
+     "rotulo": "A medida das 10 regras no mapa 5",
+     "largo": true
+    }
+   ],
+   "e": "A regra 7 em mais três mapas, do mesmo jeito do mapa 2 (a T2-18): cada sala com um objeto que dá nome a ela. Antes de pôr qualquer coisa, medi o que cada sala já tem, pela pintura ou pelo que já está nela. No mapa 3, 7 das 8 salas já tinham a sua cara; a do canto da direita ganhou o monte de pedras. E o meio do campo, que tem 5 saídas, ganhou a placa quebrada, bem no centro dele: é o centro claro que a regra 8 pede pra sala com mais de 3 saídas. No mapa 4, 4 das 5 salas já tinham; a quinta ganhou o anjo de joelhos. No mapa 5, 8 das 9 já tinham (a escada, o andaime, as duas portas, a mesa coberta e outras); a que faltava ganhou o monte de carvão. Tudo com as peças do próprio jogo, junto da parede ou fora do caminho, sem nada pra apertar, e nenhuma passagem fecha. Nas fotos: o jogo no mesmo lugar, antes e depois. Os nomes no mapa de cima são só pra esta página: no jogo, o objeto fala sozinho. Nada disso entra no jogo antes de 09/12. Sem gasto: nenhuma pintura nova.",
+   "sentir": "Ele se acha pelo que viu: \"voltei pra sala do anjo\", \"a placa fica no meio do campo\".",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T2-18",
    "titulo": "Os mapas do círculo 1: cada sala, uma cara (a regra 7, no mapa 2)",
    "midias": [
