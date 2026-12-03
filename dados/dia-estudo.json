@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E10",
+   "titulo": "O retrato da Teoritta respirando, sem tremer (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e10_teoritta.mp4",
+     "capa": "midia/estudo/e10_teoritta_capa.jpg"
+    }
+   ],
+   "e": "O tema de domingo (os retratos), feito antes. O retrato dela no começo do jogo (o nível 1), no humor neutro. a) hoje: 4 desenhos em laço, 8 por segundo; só as pontas de fogo do cabelo mudam, aos saltos, e o corpo fica parado (ela não respira); o piscar por cima. b) o novo, por código, do mesmo jeito do respiro da Marika que você aprovou: o peito e os ombros sobem e voltam devagar (uma volta a cada 4 segundos), a cabeça vai junto e vira um pouco de lado, as pontas do cabelo vêm um pouco depois e mexem de um lado pro outro, o fogo passa de um desenho pro outro sem salto, e o piscar anda junto com a cabeça. No vídeo: primeiro o busto inteiro, depois de perto. O que ainda está fraco: só o humor neutro (os outros 17 saem do mesmo código); no fogo, a mistura de dois desenhos às vezes deixa a ponta meio apagada. Escreva a nota.",
+   "sentir": "Que ela está viva e calma, respirando, sem nada tremer.",
+   "quem": "T1 (o respiro é o jeito do T5 na Marika)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E9",
    "titulo": "A dor e a queda dos inimigos, sem tremer (versão 1)",
    "midias": [
