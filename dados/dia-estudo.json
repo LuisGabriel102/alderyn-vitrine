@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E9",
+   "titulo": "A dor e a queda dos inimigos, sem tremer (versão 1)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e9_dor_queda.mp4",
+     "capa": "midia/estudo/e9_dor_queda_capa.jpg"
+    }
+   ],
+   "e": "O tema de sábado (os inimigos), feito antes, a camada do corpo. O raio-x mostrou que a dor dos inimigos treme: o corpo gira um pouco de um desenho pro outro e o peito muda de lugar por dentro (56% dos pixels de dentro mudam de cor). Com os mesmos desenhos da folha, sem desenho novo: a) hoje: a dor troca 4 desenhos a cada 6 quadros e o corpo treme pra um lado e pro outro todo quadro; a queda troca 6 desenhos no mesmo passo e some. b) o novo: a dor fica num desenho só (o mais forte) e o corpo inteiro anda pixel a pixel, sem girar: o golpe joga ele 8 pixels pra trás e ele volta em curva (o recuo que o T5 mostrou na T5-10, no lugar do tremor); a queda segura o primeiro desenho (ele cambaleia), cai cada vez mais rápido, bate no chão com um tranco e fica um pouco deitado antes de sumir. No vídeo: o I01, o I06 e o N02, em cima hoje, embaixo o novo; dois golpes (o segundo devagar) e a queda. O que ainda está fraco: o branco do golpe é o mesmo de hoje (o branco novo é o da T5-10); os outros 9 inimigos do círculo 1 saem do mesmo código quando você aprovar.",
+   "sentir": "Que o golpe dói sem o corpo tremer, e que a queda tem peso.",
+   "quem": "T1 (o corpo)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E8",
    "titulo": "O rastro que esconde a troca de pose, nas 4 armas (versão 1)",
    "midias": [
