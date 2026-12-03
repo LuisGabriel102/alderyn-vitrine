@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E17",
+   "titulo": "A dissecação do herói, passo 6: golpes novos da espada, feitos por nós",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e17_golpes_novos.mp4",
+     "capa": "midia/estudo/e17_golpes_novos_capa.jpg"
+    }
+   ],
+   "e": "O seu pedido da E3: mais golpes, feitos por nós. Cada golpe é só uma lista de poses do boneco do jogo (onde fica a mão, pra onde aponta a lâmina, quanto o corpo vai pra frente ou pra trás, quanto a cintura anda e quanto tempo cada pose dura), já com os 6 consertos, a 60 por segundo. Seis golpes: 1. o de cima (do guia do RD); 2. o corte do lado; 3. a estocada; 4. o corte de baixo pra cima; 5. o contra-ataque (da guarda alta do aparo do RD); 6. o golpe pesado com as duas mãos. No vídeo, os 6 juntos e depois um por um, na velocidade do jogo e 3 vezes mais devagar. Escolha pelo número os que ficam.",
+   "sentir": "Que o herói tem um jeito de lutar com mais de um golpe, e que nenhum deles desmonta o boneco.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E16",
    "titulo": "O andar a 60 por segundo (o seu pedido na E7)",
    "midias": [
