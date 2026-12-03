@@ -36,6 +36,86 @@
    "custo": "nenhum"
   },
   {
+   "n": "T2-16",
+   "titulo": "Os mapas do círculo 1: o mapa 10 (pedras na água e a luz no que abre o caminho)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa10_9_5.jpg",
+     "rotulo": "Na entrada, vindo do mapa 9",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa10_21_14.jpg",
+     "rotulo": "No caminho pela água",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa10_44_6.jpg",
+     "rotulo": "Perto do atalho que abre a comporta",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa10_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa10_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2 e 3. 1) Aqui a saída pra frente (a comporta pro mapa 2) começa fechada: quem abre é o atalho do lado dela. Então, enquanto ela está fechada, a luz quente grande fica no atalho; aberto, a luz passa pra comporta. De longe, a luz aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra. 3) O caminho principal: lajes nas ilhas e, onde ele passa pela água, pedras de passar, uma por casa, com a água aparecendo em volta. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Na água escura, as pedras dizem por onde dá pra passar.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T2-17",
+   "titulo": "Os mapas do círculo 1: o mapa 14 (a descida pelos andares)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa14_14_4.jpg",
+     "rotulo": "Na entrada, vindo do mapa 13",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa14_15_27.jpg",
+     "rotulo": "No meio da descida",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa14_20_50.jpg",
+     "rotulo": "Perto da fogueira e do atalho pro mapa 8",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa14_inteiro.jpg",
+     "rotulo": "O mapa inteiro, de cima",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa14_medida.png",
+     "rotulo": "A medida das 10 regras",
+     "largo": true
+    }
+   ],
+   "e": "As regras 1, 2 e 3. 1) A saída pra frente (o atalho pro mapa 8, lá embaixo) se abre deste lado: a luz quente grande fica nela desde o começo. De longe, a luz aparece na beirada da tela, do lado dela. 2) Toda saída aberta tem a luz quente parada, lajes no chão da entrada e uma moldura de pedra. 3) O caminho principal desce andar por andar, pelos saltos, passa pela fogueira e chega no atalho: lajes de pedra, uma por casa. Só código e as peças do próprio jogo: nenhuma pintura nova. Nas fotos: o jogo no mesmo lugar, antes e depois. Embaixo: o mapa inteiro visto de cima (sem o escuro) e a medida das 10 regras, antes e depois (em verde, o que mudou). Nada disso entra no jogo antes de 09/12.",
+   "sentir": "A descida é comprida, mas ele nunca fica sem saber pra que lado ir.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T2-13",
    "titulo": "Os mapas do círculo 1: o mapa 7 (o caminho pelo meio das salas)",
    "midias": [
