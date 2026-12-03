@@ -6,6 +6,26 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E11",
+   "titulo": "As Centelhas e as brasas chegando no peito, sem sumir de uma vez (o refino de duas peças de nota 5)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e11_cauda_centelha.mp4",
+     "capa": "midia/estudo/e11_cauda_centelha_capa.jpg"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e11_cauda_morte.mp4",
+     "capa": "midia/estudo/e11_cauda_morte_capa.jpg"
+    }
+   ],
+   "e": "O item 9 (refinar o que você aprovou, com o que aprendi lendo jogos do GitHub). Duas peças que você aprovou com 5 e que já estão no pacote: as Centelhas do rastro voltando pro herói (a T5-2 d) e a morte em cinza, com as brasas que voam pro peito dele (a T5-1 c). Nas duas, quando uma Centelha ou uma brasa chega no peito, ela some inteira de um quadro pro outro: a cabeça, a luz e o rastro (uns 18 pixels de rastro somem de uma vez). Num jogo de ondas com código aberto, o que é puxado pro herói não apaga: fica menor até sumir. a) hoje (o que está no pacote); b) a cauda entra no peito: a cabeça fica no peito e o rastro continua entrando por 4 quadros, cada vez mais curto (na Centelha: 18, 14, 9 e 5 pixels), e a cabeça e a luz dela ficam menores no mesmo tempo. O resto é igual (o voo, as cores, o som, a luz do peito). Primeiro vídeo: as Centelhas do rastro. Segundo: a morte em cinza.",
+   "sentir": "Que cada Centelha e cada brasa entra no peito dele, em vez de piscar e sumir.",
+   "quem": "T1 (o efeito)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E10",
    "titulo": "O retrato da Teoritta respirando, sem tremer (versão 1)",
    "midias": [
