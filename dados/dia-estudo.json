@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-14",
+   "titulo": "A forja viva: a bigorna do ferreiro (versão 2)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_14v2_forja.mp4",
+     "capa": "midia/estudo/t5_14v2_forja_capa.jpg"
+    }
+   ],
+   "e": "A sua nota 5 na versão 1 veio com: o ferreiro bate no vazio. Agora ele bate numa bigorna. Tudo por código. a) antes: o jogo de hoje (um fio de ferro solto no ar, onde o martelo desce). b) o novo: uma bigorna pequena num toco, desenhada pixel a pixel nas cores da bigorna grande da forja, bem onde o martelo desce; em cima dela, uma barra de ferro em brasa. Cada batida deixa a barra um degrau mais quente (do vermelho escuro ao branco em 5 batidas), com um clarão no ponto do martelo. As faíscas saem das beiradas da cabeça do martelo (assim o martelo aparece na batida), e são mais quanto mais quente a barra. Quando ele para com o martelo no alto, a barra esfria de volta pro vermelho escuro. O resto da versão 1 continua (as brasas do fogo, os riscos das faíscas, o carvão, o fole, o pó). No vídeo: a forja em volta; de perto, as 5 batidas; uma batida 4 vezes mais devagar; a parada. Já está pronta pro pacote de 09/12: o teste no jogo passou 15 de 15.",
+   "sentir": "Que o ferreiro está trabalhando o ferro: cada batida acerta alguma coisa e deixa ela mais quente.",
+   "quem": "T5 (os efeitos)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T2-4",
    "titulo": "As duas espadas (versão 9: sem a terceira espada)",
    "midias": [
