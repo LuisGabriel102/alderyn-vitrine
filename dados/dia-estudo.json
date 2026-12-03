@@ -6,6 +6,38 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-22",
+   "titulo": "Os mapas do círculo 3: as mesmas regras, sem estragar a surpresa",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_c3_totais.png",
+     "rotulo": "A medida do círculo 3 em totais, antes e depois",
+     "largo": true
+    }
+   ],
+   "e": "O círculo 3 ganhou as mesmas regras do 1 e do 2, só por código, sem pintura nova: a luz grande no rumo, a saída que se lê (a luz quente parada, o chão que entra e a moldura) e as lajes no caminho principal; nas áreas de fora do caminho, sem laje. Aqui vão só os números: o círculo 3 você ainda não jogou, e o mapa de cima e as fotos mostram o que tem lá. Eles estão guardados, com o antes e o depois de cada mapa; se quiser ver mesmo assim, é só dizer na nota. Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Quando chegar lá, ele sabe pra que lado fica o resto do caminho.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T2-23",
+   "titulo": "Os mapas do círculo 4: as mesmas regras, ainda sem pintura",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_c4_totais.png",
+     "rotulo": "A medida do círculo 4 em totais, antes e depois",
+     "largo": true
+    }
+   ],
+   "e": "O círculo 4 ganhou as mesmas regras do 1, do 2 e do 3, só por código: a luz grande no rumo, a saída que se lê (a luz quente parada, o chão que entra e a moldura) e as lajes no caminho principal. Os mapas dele ainda não têm a pintura dos outros círculos, então as lajes e as molduras ficam por cima do chão do mapa de hoje; quando a pintura chegar, elas são refeitas por cima dela, pela mesma ferramenta. Na névoa: nas casas em que a luz dela fica fora da tela, ela aparece na beirada da tela, do lado certo. Aqui vão só os números, pelo mesmo motivo do 2 e do 3: o círculo 4 você ainda não jogou. Nada disso entra no jogo antes de 09/12.",
+   "sentir": "Quando chegar lá, ele sabe pra que lado fica o resto do caminho, mesmo nos mapas ainda sem pintura.",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E19",
    "titulo": "A dissecação do herói, passo 6: os 4 golpes da lança, feitos por nós",
    "midias": [
