@@ -70,6 +70,46 @@
    "custo": "nenhum"
   },
   {
+   "n": "T2-18",
+   "titulo": "Os mapas do círculo 1: cada sala, uma cara (a regra 7, no mapa 2)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_nomes.jpg",
+     "rotulo": "O mapa 2 de cima, com o nome de cada sala (em verde, as 3 novas)",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_marco_20_7.jpg",
+     "rotulo": "O salão do peso",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_marco_39_23.jpg",
+     "rotulo": "A sala das pedras",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_marco_42_30.jpg",
+     "rotulo": "A sala da mesa",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_mapas_mapa2_medida.png",
+     "rotulo": "A medida das 10 regras (agora com a 7)",
+     "largo": true
+    }
+   ],
+   "e": "A regra 7: cada sala tem um objeto que dá nome a ela (\"a sala da mesa\"), e duas salas do mesmo mapa nunca são iguais. O mapa 2 tem 7 salas. 4 já tinham a sua cara, pela pintura ou pelo que já está nelas (o pátio dos pilares, o corredor das armaduras, a sala da alavanca e mais uma). As outras 3 eram só pedra, e ganharam um objeto cada, com as peças do próprio jogo: o peso pendurado, o monte de pedras e a mesa com o mapa. Cada um fica junto da parede, fora do caminho principal, sem nada pra apertar, num tom mais apagado pra combinar com a pedra escura. Nenhuma passagem fecha. Nas fotos: o jogo no mesmo lugar, antes e depois. Só código e as peças do jogo: nenhuma pintura nova. Nada disso entra no jogo antes de 09/12. Se aprovar o jeito, faço o mesmo nos outros mapas do círculo 1.",
+   "sentir": "Ele lembra onde está pelo que viu ali: \"voltei pra sala da mesa\".",
+   "quem": "T2 (os mapas)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "T2-16",
    "titulo": "Os mapas do círculo 1: o mapa 10 (pedras na água e a luz no que abre o caminho)",
    "midias": [
