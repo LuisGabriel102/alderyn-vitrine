@@ -6,6 +6,20 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-15",
+   "titulo": "A entrada na luta: o clarão, o zoom e o escuro (3 jeitos)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_15_entrada.mp4",
+     "capa": "midia/estudo/t5_15_entrada_capa.jpg"
+    }
+   ],
+   "e": "Peça nova. Quando a luta começa, o jogo usa a entrada que vem pronta no RPG Maker, e ninguém tinha mexido nela. Ela dura 1 segundo (60 quadros) e tem quatro defeitos: 1) a tela fica toda branca duas vezes, de um quadro pro outro; 2) o zoom vai pra frente, volta e só depois corre; 3) o escuro chega em reta; 4) no primeiro quadro o herói e todos os bonecos do mapa somem de uma vez. Os três jeitos, no mesmo mapa, no mesmo lugar e na mesma luta: a) hoje. b) Em curva: o mesmo tempo e as mesmas partes, mas um clarão só, morno e mais fraco, que acende em 4 quadros e apaga devagar; o zoom só vai pra frente; o escuro chega em curva; o herói fica na tela até o escuro cobrir; na luta, a tela clareia rápido no começo e macio no fim. c) A brasa: o mesmo clarão; o escuro fecha das beiradas até o herói, com a beira em brasa, como papel queimando, e faíscas que saem dela e viram cinza; na luta, a brasa abre do meio pra fora. No vídeo as janelas e os avisos estão escondidos, pros três ficarem iguais. A opção das Opções que deixa o clarão mais fraco continua valendo nos novos. O que ainda está fraco: na c, a brasa abre no meio da tela da luta, e não no lugar do herói; na b, o clarão mais fraco pode avisar menos que vem luta; o som da entrada é o mesmo de hoje nos três. Sem desenho novo e sem gasto. Qual dos três você quer no jogo?",
+   "sentir": "Que a luta chega: o mundo em volta escurece (ou queima) e só sobra o herói, sem a tela piscar branca.",
+   "quem": "T5 (o efeito)"
+  },
+  {
    "n": "E3",
    "titulo": "O golpe de espada em 3 ritmos (versão 1, escolha um)",
    "midias": [
