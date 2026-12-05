@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E27",
+   "titulo": "As duas espadas: os dois cortes, feitos pelo boneco do jogo (passo 5)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e27_duas_cortes.mp4",
+     "capa": "midia/estudo/e27_duas_cortes_capa.jpg"
+    }
+   ],
+   "e": "As duas espadas da T2-4 (versão 8) têm o corpo desenhado pelo RD, que não entra no jogo. Agora o boneco do jogo faz o primeiro golpe delas, os dois cortes, com uma espada em cada mão (a da frente e a curta atrás, as do jogo): da guarda, a espada de trás corta de cima pra baixo; depois a da frente sobe por cima da cabeça, com a ponta pra trás, e corta até o chão, agachando com o passo. A mão e o ângulo de cada espada seguem as poses do RD. Só uma coisa muda, de propósito: depois da guarda, a mão de trás fica mais perto do corpo que no RD, porque o braço de trás do boneco, longe do corpo, abria um buraco no ombro; perto da cintura ele fica escondido e a espada passa na frente da túnica, como no RD. No vídeo, as poses do RD e o boneco lado a lado: primeiro 3 vezes mais devagar, depois na velocidade do jogo. Diga se os dois cortes servem, ou o que mudar. Se estiverem bons, faço a estocada dupla e a defesa do mesmo jeito. Só código, nada pago.",
+   "sentir": "Os dois cortes com uma espada em cada mão, no herói do jogo.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E26",
    "titulo": "O giro da lança, feito pelo boneco do jogo (passo 5)",
    "midias": [
