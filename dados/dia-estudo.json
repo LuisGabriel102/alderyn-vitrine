@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E23",
+   "titulo": "Os golpes finais: cada um com os consertos dele (passo 4, o fim)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e23_golpes_finais.mp4",
+     "capa": "midia/estudo/e23_golpes_finais_capa.jpg"
+    }
+   ],
+   "e": "O passo 4, \"os que somam, juntos no fim\": os 13 golpes feitos por nós (5 da espada, 4 da lança e 4 do machado), cada um com todos os consertos que deram certo nele, e só esses. Em todos: os 6 consertos, a cintura e o traço. A ordem de desenho no vazio: nos 7 golpes em que a lâmina passa por trás do corpo. O braço que dobra: só nas três estocadas e no giro da lança. No vídeo, uma tela por arma, com todos os golpes dela juntos e em laço, na velocidade do jogo; cada golpe sozinho e devagar está na E17, na E19 e na E22. A medida, contra o golpe só com o traço: onde entrou o braço que dobra, o pior buraco cai de 16 pra 9 (as três estocadas) e de 12 pra 9 (o giro da lança); nos outros os números ficam iguais ou quase, porque a troca de ordem só tira o pulo na hora da troca (a E21). Ficaram de fora, testados e sem ganho: o desenho 4 vezes maior e o desenho puxado de lado. Diga pelo número os golpes que ficam pro herói do Farol 2 e o que mudar nos outros. Só código, nada pago.",
+   "sentir": "Que é o mesmo herói nas três armas, cada uma com o seu peso.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E22",
    "titulo": "Os golpes do machado, feitos por nós (passo 6)",
    "midias": [
