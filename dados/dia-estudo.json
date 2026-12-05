@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E24",
+   "titulo": "A lança do RD como guia (passo 5): dois golpes refeitos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e24_lanca_guia.mp4",
+     "capa": "midia/estudo/e24_lanca_guia_capa.jpg"
+    }
+   ],
+   "e": "O passo 5 na lança: o desenho da lança que o RD fez pra T2-6 (a sua nota 5) como guia. Medi nas poses do RD o ângulo da lança e o tempo de cada pose e comparei com os 4 golpes da lança da E19, que eu tinha feito à mão. Dois estavam diferentes do que você escolheu em 02/12. 1. O golpe de lado: você pediu \"de trás, por cima, até embaixo na frente\". O RD faz assim; o da E19 passava por baixo, rente ao chão. Agora a lança sobe pra trás pelo alto e desce por cima. 2. A batida de cima: você pediu a lança \"deitada acima da cabeça\". O RD faz assim; o da E19 erguia a ponta pra cima e pra trás. Agora ela sobe deitada e desce inteira até perto do chão. No vídeo, cada golpe em três casas, no mesmo tempo: o desenho do RD, o de antes e o novo; primeiro 3 vezes mais devagar, depois na velocidade do jogo. Os novos já têm todos os consertos. Nas medidas o novo fica um pouco melhor (menos buracos e menos pixel que pisca), em parte porque é mais curto. As três estocadas já eram iguais às do RD e ficam. O giro do RD gira a lança acima da cabeça, de frente pra você: o boneco ainda não sabe mostrar a arma de frente, então ele fica pra depois. Diga se o novo fica no lugar do de antes. Só código, nada pago.",
+   "sentir": "Que a lança faz o caminho que você escolheu: por cima, e não por baixo.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E23",
    "titulo": "Os golpes finais: cada um com os consertos dele (passo 4, o fim)",
    "midias": [
