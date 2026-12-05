@@ -6,6 +6,27 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E31",
+   "titulo": "As juntas fechadas: o pedaço escondido, a pele e o cabo (passo 6)",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/e31_juntas_fechadas_foto.png",
+     "rotulo": "Quatro momentos ampliados: antes, depois e, em rosa, o que mudou",
+     "largo": true
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e31_juntas_fechadas.mp4",
+     "capa": "midia/estudo/e31_juntas_fechadas_capa.jpg"
+    }
+   ],
+   "e": "Nos golpes feitos pelo boneco do jogo, no meio do golpe, ainda abria buraco nas juntas: um pouco do fundo aparecia no ombro, na dobra do braço, no pulso e entre a mão e a arma. Três consertos, só no desenho, sem mudar o boneco parado: 1) o pedaço escondido: o corpo pintado também embaixo do braço de trás, mais escuro, onde o braço tampa; 2) a pele: quando a junta dobra, o pouco que abre do lado de fora fica com a cor do braço; 3) o cabo: a fresta entre a mão e a arma fica com a cor do cabo, como se ele passasse por baixo da mão. Na medida dos cinco golpes, o buraco das juntas vai a zero (antes, o maior era de 19 pixels). Na foto, 4 momentos ampliados: antes, depois e, em rosa, o que mudou. No vídeo, os dois cortes das duas espadas e a defesa da E4, antes e depois lado a lado: primeiro 3 vezes mais devagar, depois na velocidade do jogo. Diga se as juntas ficaram melhores, ou o que ainda fica ruim. Só código, nada pago.",
+   "sentir": "Que o braço, a mão e a espada são uma coisa só, sem fresta, em qualquer golpe.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "T5-17",
    "titulo": "A volta da luta pro mapa: três jeitos",
    "midias": [
