@@ -1,6 +1,6 @@
 # A vitrine do laboratório de animação
 
-Uma página por dia, de 01 a 09/12 (tudo andou um dia: o PC desligado na sexta, 04/12), com as melhores peças do laboratório.
+Uma página por dia, de 01 a 09/12 (o PC desligado na sexta, 04/12: tudo foi um dia pra frente), com as melhores peças do laboratório.
 Endereço: https://luisgabriel102.github.io/alderyn-vitrine/
 
 - `index.html`: a capa (a lista dos dias, em `dados/dias.json`).
