@@ -6,6 +6,36 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T5-17",
+   "titulo": "A volta da luta pro mapa: três jeitos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_17_volta.mp4",
+     "capa": "midia/estudo/t5_17_volta_capa.jpg"
+    }
+   ],
+   "e": "Hoje, quando a luta acaba, a tela escurece e o mapa clareia, igual em toda luta (o jeito que veio com o programa do jogo; ninguém mexeu nele). Aqui, três jeitos, gravados dentro do jogo, no mesmo lugar e na mesma luta: a) hoje: o escuro de sempre. b) a brasa: a entrada na luta que você aprovou, ao contrário: o escuro fecha das beiradas até o herói, com a beira em brasa, e no mapa a brasa abre do herói pra fora. c) a queima: sem escuro; a imagem da luta queima a partir do herói e o mapa aparece por baixo. Gravado quadro a quadro, a 60 por segundo, sem som. Ainda não está no jogo: entra o que você escolher.",
+   "sentir": "Que sair da luta seja parte da luta, e não uma tela preta.",
+   "quem": "T5 (os efeitos)",
+   "custo": "sem gasto (só código)"
+  },
+  {
+   "n": "T5-18",
+   "titulo": "A troca de mapa: três jeitos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t5_18_troca.mp4",
+     "capa": "midia/estudo/t5_18_troca_capa.jpg"
+    }
+   ],
+   "e": "Hoje, toda porta e passagem escurece a tela e clareia o mapa novo, sempre igual (o jeito que veio com o programa do jogo). Três jeitos, gravados no jogo, pelas portas de verdade (o herói anda até a saída, como você): a) hoje: o escuro de sempre. b) a íris: o escuro fecha das beiradas até o herói, com a beira suave, e no mapa novo abre do herói pra fora. c) a cortina: o escuro anda no sentido do passo; andando pra baixo, ele desce do alto da tela e cobre o herói por último, e no mapa novo segue descendo e deixa o herói à vista primeiro. A brasa ficou só pra luta, pra ela continuar especial. Gravado quadro a quadro, a 60 por segundo, sem som. Ainda não está no jogo.",
+   "sentir": "Que ir de um lugar pro outro seja um passo só, sem corte.",
+   "quem": "T5 (os efeitos)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E30",
    "titulo": "As duas espadas: a estocada dupla e a defesa, feitas pelo boneco do jogo (passo 5)",
    "midias": [
