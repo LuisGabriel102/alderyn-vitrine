@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E29",
+   "titulo": "A defesa da E4, feita pelo boneco do jogo (passo 5)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e29_defesa_e4.mp4",
+     "capa": "midia/estudo/e29_defesa_e4_capa.jpg"
+    }
+   ],
+   "e": "A defesa da E4 (versão 4, com as poses do RD) tem o corpo desenhado pelo RD, e o desenho do RD não entra no jogo; na sua nota da E4, o original ficou de base. Então o boneco do jogo, saindo e voltando da pose dele, faz a mesma defesa, no mesmo tempo da E4: a espada sobe, fica deitada acima da cabeça esperando, o golpe bate e ele agacha, levanta com a espada baixa e dá um passo pra trás, e volta. Duas coisas mudam, de propósito: o boneco põe as duas mãos no cabo (no desenho a outra mão fica aberta na lâmina, e o braço de trás do boneco não chega lá), e no passo pra trás a mão vazia fica perto do corpo (longe, o ombro abria um buraco). No vídeo, a E4 e o boneco lado a lado: primeiro 3 vezes mais devagar, depois na velocidade do jogo. Com esta, o passo 5 está feito: os golpes do RD que já existiam agora têm o boneco do jogo fazendo cada um. Diga o que mudar. Só código, nada pago.",
+   "sentir": "Que ele segura o golpe com o corpo todo e volta pra guarda.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E28",
    "titulo": "O gesto da magia com as mãos (o B), feito pelo boneco do jogo (passo 5)",
    "midias": [
