@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E30",
+   "titulo": "As duas espadas: a estocada dupla e a defesa, feitas pelo boneco do jogo (passo 5)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e30_duas_estocada_defesa.mp4",
+     "capa": "midia/estudo/e30_duas_estocada_defesa_capa.jpg"
+    }
+   ],
+   "e": "Os outros dois golpes das duas espadas da T2-4 (versão 8), agora no boneco do jogo, com uma espada em cada mão, do mesmo jeito dos dois cortes (a E27). A estocada dupla: abaixa e puxa as duas pra trás, avança com as duas juntas, deitadas pra frente, e elas formam um X na frente. A defesa: as duas em X por cima da cabeça, o golpe bate, ele é empurrado um passo pra trás e segura de novo. Os braços do boneco são mais curtos que os do desenho: as mãos chegam menos longe, e o corpo e o passo fazem o resto. No vídeo, um golpe por vez, as poses do RD e o boneco lado a lado: primeiro 3 vezes mais devagar, depois na velocidade do jogo. Diga se a estocada e a defesa servem, ou o que mudar. Só código, nada pago.",
+   "sentir": "As duas espadas trabalhando juntas, no ataque e na defesa.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E29",
    "titulo": "A defesa da E4, feita pelo boneco do jogo (passo 5)",
    "midias": [
