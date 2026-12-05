@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E25",
+   "titulo": "O aparo que você aprovou, feito pelo boneco do jogo (passo 5)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e25_aparo_guia.mp4",
+     "capa": "midia/estudo/e25_aparo_guia_capa.jpg"
+    }
+   ],
+   "e": "O aparo que você aprovou (a T5-11, nota 5, a variação que ergue a espada e desce por cima do golpe) tem o corpo desenhado pelo RD, e pela sua palavra de 03/12 o desenho do RD não entra no jogo. Então o boneco do jogo faz o mesmo aparo: a mão e o ângulo da espada em cada quadro e o mesmo tempo do aparo aprovado (sobe em 11 quadros, segura 3, desce rápido em 7, segura 18 e volta). A espada sobe por cima do ombro, segura esperando o golpe e desce rápido por cima da lâmina do inimigo e a segura embaixo, na frente. Já com todos os consertos e a 60 por segundo. Só uma coisa muda, de propósito: o boneco começa e termina na pose parada do jogo (a espada em pé), e o aprovado na guarda do RD (a espada deitada). No vídeo, os dois lado a lado, no mesmo tempo: primeiro 3 vezes mais devagar, depois na velocidade do jogo. Se o boneco ficar bom, ele entra no lugar do corpo do RD no Farol 2, com o mesmo efeito do aparo da T5. Diga o que mudar. Só código, nada pago.",
+   "sentir": "Que é o mesmo aparo que você aprovou, agora no herói do jogo.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E24",
    "titulo": "A lança do RD como guia (passo 5): dois golpes refeitos",
    "midias": [
