@@ -1,0 +1,92 @@
+{
+ "n": 3,
+ "quando": "sábado, 05/12",
+ "tema": "A defesa",
+ "abertura": "Hoje é a defesa: o aparo perfeito (o clarão e um instante parado), a defesa no golpe vermelho, a guarda do inimigo quebrando e o golpe final.",
+ "pecas": [
+  {
+   "n": 1,
+   "titulo": "O aparo novo: três maneiras (pode escolher uma, ou mais de uma)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-3/aparo_tres_maneiras.mp4",
+     "capa": "midia/dia-3/aparo_tres_maneiras_capa.jpg"
+    }
+   ],
+   "e": "O aparo que você aprovou (nota 5) e mais duas variações. No vídeo: as três na velocidade do jogo, uma depois da outra; depois o encontro das lâminas de cada uma 4 vezes mais devagar. a) a que você aprovou: ele ergue a espada junto com o inimigo e desce por cima do golpe. b) o aparo curto: ele espera na guarda e, na última hora, joga a lâmina por cima da do inimigo. c) o aparo com o empurrão: igual à a; depois, com as lâminas presas, ele dá um passo pra frente e o inimigo vai bem mais longe pra trás. O corpo deste vídeo é o desenho do RD, que não entra no jogo (a sua palavra de 03/12): aqui a escolha é do jeito de aparar. O aparo aprovado, feito pelo boneco do jogo, está na página do estudo (a E25).",
+   "sentir": "b: ele nem precisou se preparar. c: ele não só defendeu, tomou o espaço do inimigo. Se escolher mais de uma, o jogo sorteia.",
+   "quem": "T5 (as variações e os efeitos), com as poses do Retro Diffusion"
+  },
+  {
+   "n": 2,
+   "titulo": "O aparo com o efeito",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-3/efeito_aparo.mp4",
+     "capa": "midia/dia-3/efeito_aparo_capa.jpg"
+    }
+   ],
+   "e": "O efeito do aparo, feito em 1/12 em cima do corpo de antes (o aparo novo está na peça 1): uma estrela fria de quatro pontas no encontro das lâminas, um anel e as faíscas de metal voltando pro lado do inimigo.",
+   "sentir": "Que o aparo é frio e limpo (o acerto é quente): dá pra saber de longe que foi aparo.",
+   "quem": "T5 (o efeito), em cima do aparo do T6"
+  },
+  {
+   "n": 3,
+   "titulo": "A defesa no golpe vermelho, antes e depois",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-3/defesa_vermelho_hoje_contra_novo.mp4",
+     "capa": "midia/dia-3/defesa_vermelho_hoje_contra_novo_capa.jpg"
+    }
+   ],
+   "e": "a: a defesa de hoje. b: a defesa nova: a guarda sobe cedo e segura; o golpe forte empurra, o pé arrasta pra trás e ele fica de pé.",
+   "sentir": "Que o vermelho pesa: a guarda segura, mas o corpo paga.",
+   "quem": "T6 (o corpo); o tremor e o instante parado são do motor do T1"
+  },
+  {
+   "n": 4,
+   "titulo": "A guarda quebra e o golpe final",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-3/guarda_quebra_e_misericordia.mp4",
+     "capa": "midia/dia-3/guarda_quebra_e_misericordia_capa.jpg"
+    }
+   ],
+   "e": "Dois aparos enchem a guarda do inimigo; ela quebra e ele cambaleia; o herói vai pra frente e dá o golpe final (um golpe de teste), e o inimigo vira cinza.",
+   "sentir": "O prêmio: a guarda dele estala, o mundo para, e o golpe final pesa mais que todos.",
+   "quem": "T6 (o corpo e o ritmo); o peso é do motor do T1"
+  },
+  {
+   "n": 5,
+   "titulo": "A guarda quebra, com os efeitos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-3/efeito_guarda_misericordia.mp4",
+     "capa": "midia/dia-3/efeito_guarda_misericordia_capa.jpg"
+    }
+   ],
+   "e": "A peça 4 com os efeitos: os dois aparos com a luz fria, a guarda do inimigo partindo em cacos, o clarão do golpe final e o inimigo se desfazendo em cinza, com as brasas voando até o herói.",
+   "sentir": "Que a guarda estala em pedaços, o último golpe pesa, e o que morre vira cinza e brasa.",
+   "quem": "T5 (os efeitos), em cima da peça do T6"
+  }
+ ],
+ "ousada": {
+  "titulo": "O aparo bem devagar",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/dia-3/ousada_aparo_bem_devagar.mp4",
+    "capa": "midia/dia-3/ousada_aparo_bem_devagar_capa.jpg"
+   }
+  ],
+  "e": "O aparo com o efeito (a peça 2), quatro vezes mais devagar, e o som quatro vezes mais grave.",
+  "sentir": "Só pela graça: ver cada faísca e a estrela fria nascendo, quadro a quadro.",
+  "quem": "T2 (a montagem, por código), em cima da peça do T5 e do T6"
+ },
+ "pedidos": []
+}
