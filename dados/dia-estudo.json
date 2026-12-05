@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E26",
+   "titulo": "O giro da lança, feito pelo boneco do jogo (passo 5)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e26_giro.mp4",
+     "capa": "midia/estudo/e26_giro_capa.jpg"
+    }
+   ],
+   "e": "O giro que você viu na T2-6 (a lança girando acima da cabeça, de frente pra câmera, e depois a estocada longa) tem o corpo desenhado pelo RD, e o desenho do RD não entra no jogo. Agora o boneco do jogo faz o mesmo giro: levanta a lança deitada no alto e ela fica curta, passa pro outro lado da mão e volta, duas voltas, no mesmo tempo da T2-6 (10 quadros pra subir, 40 do giro). Depois a estocada longa, com o passo pra frente, segura e volta. Era a parte que faltava da lança. No vídeo, os dois lado a lado, no mesmo tempo: primeiro 3 vezes mais devagar, depois na velocidade do jogo. Diga se o giro do boneco serve, ou o que mudar (mais rápido, mais voltas, a lança mais alta). Só código, nada pago.",
+   "sentir": "A lança girando no alto, no herói do jogo, antes da estocada.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E25",
    "titulo": "O aparo que você aprovou, feito pelo boneco do jogo (passo 5)",
    "midias": [
