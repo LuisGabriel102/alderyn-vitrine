@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E38",
+   "titulo": "O golpe do jogo no tempo de hoje, com os consertos (passos 1 a 7)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e38_golpe_do_jogo_24.mp4",
+     "capa": "midia/estudo/e38_golpe_do_jogo_24_capa.jpg"
+    }
+   ],
+   "e": "A E37 mudou duas coisas juntas: os 60 desenhos por segundo e os consertos. Aqui é o mesmo golpe do jogo, nas três armas, no tempo de hoje (24 desenhos por segundo), só com os consertos do passo 1 ao 7. Em cima como está no jogo; embaixo com os consertos. Os buracos nas juntas foram de 826 a 1004 pixels pra 0 (na espada sobram 2). O que cada peça muda no próprio desenho caiu de 58% a 72%. A 24 por segundo o desenho muda menos por segundo que na E37; a 60 o movimento é mais liso. Este é o caminho mais leve pro tablet (com o golpe a 60, a folha do herói fica perto de 10% maior). Diga qual você prefere: a E37 (60 por segundo) ou esta (24). Só código, nada pago.",
+   "sentir": "O golpe de hoje, inteiro, no mesmo ritmo.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E37",
    "titulo": "O golpe do jogo, com tudo o que o estudo achou (passos 1 a 7)",
    "midias": [
