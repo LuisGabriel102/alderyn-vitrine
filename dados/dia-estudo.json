@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E37",
+   "titulo": "O golpe do jogo, com tudo o que o estudo achou (passos 1 a 7)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e37_golpe_do_jogo.mp4",
+     "capa": "midia/estudo/e37_golpe_do_jogo_capa.jpg"
+    }
+   ],
+   "e": "Pelas suas notas da E4 e da E7 (o original é melhor), o original fica de base e a dissecação melhora o original. Aqui é o golpe que o herói usa hoje no jogo, nas três armas (espada, lança e machado), com o mesmo boneco, os mesmos desenhos e o mesmo tempo do golpe. Em cima, como está no jogo hoje (24 quadros por segundo). Embaixo, com tudo o que a dissecação achou: 60 quadros por segundo, a peça presa, a sobra nas juntas, a cintura, o traço, o pedaço escondido, a pele, o cabo e o braço firme. Os buracos nas juntas eram de 34 a 42 pixels por quadro (o maior, de 11 a 24) e agora são 0 (na espada sobram 4 pixels no golpe inteiro). Mesmo com 60 desenhos por segundo em vez de 24, o que cada peça muda no próprio desenho, por segundo, caiu de 28% a 59%. Se ficar bom pra você, é o caminho pra levar a dissecação pro jogo sem trocar o herói. Diga o que acha. Só código, nada pago.",
+   "sentir": "O mesmo golpe de sempre, inteiro e liso.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E36",
    "titulo": "A lança e o machado com as juntas fechadas e o braço firme (passos 6 e 7)",
    "midias": [
