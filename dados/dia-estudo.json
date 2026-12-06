@@ -6,6 +6,21 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E34",
+   "titulo": "A lança com as juntas fechadas e o braço firme (passos 6 e 7)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e34_lanca_juntas_trava.mp4",
+     "capa": "midia/estudo/e34_lanca_juntas_trava_capa.jpg"
+    }
+   ],
+   "e": "Os três golpes da lança feitos pelo boneco do jogo (o golpe de lado e a batida de cima da E24, o giro da E26) ganharam o que os golpes das duas espadas ganharam na E31 e na E32. As juntas fechadas: o pedaço escondido embaixo do braço, a pele na dobra e o cabo por baixo da mão. O braço firme: cada pedaço só troca de degrau quando o braço mexe de verdade. No vídeo: em cima como estavam, embaixo agora. Os buracos nas juntas foram de 558 a 887 pixels pra 0 nos três. O que muda além do movimento caiu de 18% a 21%. O pedaço do braço que ia e voltava (9, 21 e 4 vezes) foi pra 0, 0 e 1. No giro achei um erro na trava e consertei: alguns quadros do giro vinham guardados de outro quadro sem passar pela trava (o corpo fica parado no alto e a lança repete o tamanho), e o desenho saía diferente da medida. Diga se a lança ficou firme e se alguma junta abre. Só código, nada pago.",
+   "sentir": "A lança firme na mão, sem o braço tremer.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E33",
    "titulo": "Quanto o degrau espera antes de trocar (passo 8)",
    "midias": [
