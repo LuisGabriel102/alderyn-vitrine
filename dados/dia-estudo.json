@@ -6,6 +6,36 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "E36",
+   "titulo": "A lança e o machado com as juntas fechadas e o braço firme (passos 6 e 7)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e36_lanca_machado_juntas_trava.mp4",
+     "capa": "midia/estudo/e36_lanca_machado_juntas_trava_capa.jpg"
+    }
+   ],
+   "e": "As três estocadas da lança e os quatro golpes do machado, como ficaram na E23, ganharam o mesmo que a espada na E35. (Os outros três golpes da lança foram refeitos pelo guia do RD e estão na E34.) No vídeo: em cima a E23, embaixo agora. Os buracos nas juntas foram de 596 a 798 pixels pra 0 nos cinco. O que muda além do movimento caiu de 13% a 17%. O pedaço do braço que ia e voltava caiu em todos (no golpe duplo, de 18 pra 7); os que ficaram são o braço voltando de verdade, não tremida. Diga se algum golpe perdeu força ou se alguma junta abre. Só código, nada pago.",
+   "sentir": "Os golpes da lança e do machado sem o braço tremer.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
+   "n": "E35",
+   "titulo": "A espada com as juntas fechadas e o braço firme (passos 6 e 7)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/e35_espada_juntas_trava.mp4",
+     "capa": "midia/estudo/e35_espada_juntas_trava_capa.jpg"
+    }
+   ],
+   "e": "Os cinco golpes da espada, como ficaram na E23 (cada um com os consertos dele), ganharam o que os golpes das duas espadas ganharam na E31 e na E32. As juntas fechadas: o pedaço escondido embaixo do braço, a pele na dobra e o cabo por baixo da mão. O braço firme: cada pedaço só troca de degrau quando o braço mexe de verdade. No vídeo: em cima a E23, embaixo agora. Os buracos nas juntas foram de 662 a 1276 pixels pra 0 nos cinco. O que muda além do movimento caiu de 9% a 26%. O pedaço do braço que ia e voltava caiu (no golpe pesado, de 22 pra 5; no corte de baixo pra cima já era 0); os que ficaram são o braço voltando de verdade, não tremida. Diga se algum golpe perdeu força ou se alguma junta abre. Só código, nada pago.",
+   "sentir": "A espada firme na mão, sem o braço tremer.",
+   "quem": "T1 (a dissecação do herói)",
+   "custo": "nenhum"
+  },
+  {
    "n": "E34",
    "titulo": "A lança com as juntas fechadas e o braço firme (passos 6 e 7)",
    "midias": [
