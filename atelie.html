@@ -69,6 +69,9 @@
   .fila-jogo img { image-rendering: pixelated; display: block; margin: 0 auto; }
   figure.luta { margin: 0 0 12px; text-align: center; }
   figure.luta img { width: 100%; height: auto; image-rendering: pixelated; display: block; border-radius: 6px; }
+  video.f6 { width: 100%; height: auto; display: block; border-radius: 6px; background: #14161c; image-rendering: pixelated; }
+  .perg6 .linha6 { margin: 10px 0 14px; }
+  .perg6 .ops button.ativo { outline: 2px solid #e7c46a; }
   .fila-jogo figcaption { font-size: 15px; color: var(--fraco); margin-top: 4px; }
   .piscar-area { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 10px; }
   .piscar-letra { font-size: 40px; font-weight: 800; color: #e8dcc8; min-width: 1.2em; text-align: center; }
@@ -150,6 +153,7 @@
       </li>
       <li>As letras X, Y e Z foram sorteadas. Você não sabe qual jeito fez qual, e assim o voto é justo.</li>
       <li>Na rodada 5 (o herói), só os jeitos A e B, ao mesmo tempo, em dois terminais. As letras são X e Y, sorteadas de novo.</li>
+      <li>Na rodada 6 (o golpe), os jeitos A e B partem do herói de hoje e fazem ele se mexer: a pose do preparo, o parado respirando e o golpe. As letras X e Y foram sorteadas de novo.</li>
     </ul>
   </details>
   <p><button type="button" class="op ativo grande" data-ir="teste">Começar ▶</button></p>
@@ -235,6 +239,24 @@
   <div class="bloco"><h3>Na luta</h3><p class="olhe">No lugar do herói, num pedaço da tela de luta do jogo.</p>
     <figure class="luta"><img src="midia/atelie/r5_luta_x.jpg" alt="O herói X na luta" width="640" height="480"><figcaption>X</figcaption></figure>
     <figure class="luta"><img src="midia/atelie/r5_luta_y.jpg" alt="O herói Y na luta" width="640" height="480"><figcaption>Y</figcaption></figure></div>
+  <div class="votar"></div>
+</section>
+
+<section class="tela" data-tela="r6" hidden>
+  <h2>Rodada 6: o herói de hoje se mexendo</h2>
+  <p>Os jeitos A e B partiram do herói que o jogo já tem e fizeram três coisas: a pose do preparo (a espada pra trás, antes do golpe), o parado respirando e o golpe inteiro. Cada animação em 12, 24 e 60 quadros por segundo. As letras foram sorteadas de novo.</p>
+  <p class="olhe">Repare: o corpo se mexe como gente? Dá pra seguir a espada? Parece o mesmo herói do começo ao fim?</p>
+  <div class="trilho"></div><div class="pontos"></div>
+  <div class="bloco"><h3>Piscar entre as letras</h3><p class="olhe">A pose do preparo das duas letras, trocando no mesmo lugar.</p>
+    <button type="button" class="op piscar-bt">▶ Piscar</button><div class="piscar-area" hidden><div class="piscar-letra"></div><canvas class="px piscar-cv"></canvas></div></div>
+  <div class="bloco"><h3>Ao lado do herói de hoje</h3><p class="olhe">Do tamanho real, no fundo do jogo. O último é o preparo do golpe que o jogo já tem.</p><div class="fila-jogo"></div></div>
+  <div class="bloco"><h3>O golpe</h3><p class="olhe">O jogo de hoje à esquerda, depois X e Y. Toca 3 vezes. Deite o celular pra ver maior.</p>
+    <div class="ops"><button type="button" class="op" data-f6="golpe" data-fps="12">12 por segundo</button><button type="button" class="op ativo" data-f6="golpe" data-fps="24">24</button><button type="button" class="op" data-f6="golpe" data-fps="60">60</button></div>
+    <video class="f6" id="f6-golpe" src="midia/atelie/r6_golpe_24.mp4" poster="midia/atelie/r6_golpe_24.jpg" muted loop playsinline autoplay controls preload="metadata"></video></div>
+  <div class="bloco"><h3>O parado respirando</h3><p class="olhe">O mesmo: o jogo de hoje, X e Y. Repare no peito, nos ombros e na capa.</p>
+    <div class="ops"><button type="button" class="op" data-f6="parado" data-fps="12">12 por segundo</button><button type="button" class="op ativo" data-f6="parado" data-fps="24">24</button><button type="button" class="op" data-f6="parado" data-fps="60">60</button></div>
+    <video class="f6" id="f6-parado" src="midia/atelie/r6_parado_24.mp4" poster="midia/atelie/r6_parado_24.jpg" muted loop playsinline autoplay controls preload="metadata"></video></div>
+  <div class="bloco perg6" id="perg6"></div>
   <div class="votar"></div>
 </section>
 
@@ -353,10 +375,10 @@
   var API = 'https://api.github.com/repos/LuisGabriel102/alderyn-notas';
   var SRC = { r1_x: 'r1_x.png', r1_y: 'r1_y.png', r1_z: 'r1_z.png', r2_espada_x: 'r2_espada_x.png', r2_espada_y: 'r2_espada_y.png',
               r2_loba_x: 'r2_loba_x.png', r2_loba_y: 'r2_loba_y.png', r3: 'r3_q1.png', r4: 'r4.png',
-              r5_x: 'r5_x.png', r5_y: 'r5_y.png' };
+              r5_x: 'r5_x.png', r5_y: 'r5_y.png', r6_x: 'r6_x.png', r6_y: 'r6_y.png' };
   var NOME = { r1_x: 'Pedra X', r1_y: 'Pedra Y', r1_z: 'Pedra Z', r2_espada_x: 'Espada X', r2_espada_y: 'Espada Y',
-               r2_loba_x: 'Loba X', r2_loba_y: 'Loba Y', r3: 'Serpe', r4: 'Elixir', r5_x: 'Herói X', r5_y: 'Herói Y' };
-  var DIM = { r5_x: [128, 136], r5_y: [128, 136], r5_hoje: [115, 127] };
+               r2_loba_x: 'Loba X', r2_loba_y: 'Loba Y', r3: 'Serpe', r4: 'Elixir', r5_x: 'Herói X', r5_y: 'Herói Y', r6_x: 'Preparo X', r6_y: 'Preparo Y' };
+  var DIM = { r5_x: [128, 136], r5_y: [128, 136], r5_hoje: [115, 127], r6_x: [192, 160], r6_y: [192, 160], r6_hoje: [192, 160] };
   var TAM = function (id) { return id.indexOf('r1') === 0 ? 16 : id === 'r3' ? 48 : 32; };
   var RODADAS = [
     { r: 'r1', nome: 'Rodada 1, a pedra', ids: ['r1_x', 'r1_y', 'r1_z'], letras: ['X', 'Y', 'Z'], jogo: 'jogo_pedra', tipo: 'letra' },
@@ -364,11 +386,14 @@
     { r: 'r2l', nome: 'Rodada 2, a loba', ids: ['r2_loba_x', 'r2_loba_y'], letras: ['X', 'Y'], jogo: null, tipo: 'letra' },
     { r: 'r3', nome: 'Rodada 3, a serpe', ids: ['r3'], letras: [''], jogo: null, tipo: 'sqn' },
     { r: 'r4', nome: 'Rodada 4, o elixir', ids: ['r4'], letras: [''], jogo: 'jogo_elixir', tipo: 'sqn' },
-    { r: 'r5', nome: 'Rodada 5, o herói', ids: ['r5_x', 'r5_y'], letras: ['X', 'Y'], jogo: 'r5_hoje', tipo: 'letra' }
+    { r: 'r5', nome: 'Rodada 5, o herói', ids: ['r5_x', 'r5_y'], letras: ['X', 'Y'], jogo: 'r5_hoje', tipo: 'letra' },
+    { r: 'r6', nome: 'Rodada 6, o golpe', ids: ['r6_x', 'r6_y'], letras: ['X', 'Y'], jogo: 'r6_hoje', tipo: 'letra' }
   ];
   var QUADROS = ['r3_q1.png', 'r3_q2.png', 'r3_q3.png', 'r3_q4.png'].map(function (s) { return M + s; });
   var TEMPOS = [400, 220, 400, 220];
   var NOTA_TXT = ['', 'não serve', 'longe', 'perto', 'quase pronto', 'já serve'];
+  var PERG6 = [['golpe', 'Nota do golpe', 'nota'], ['parado', 'Nota do parado', 'nota'], ['mesmo', 'Parece do mesmo jogo?', 'sqn'],
+               ['pixel', 'O contorno e o tamanho do pixel batem com o de hoje?', 'sqn'], ['ler', 'Dá pra ler o golpe em 1 segundo?', 'sqn']];
   var K_VOTO = 'atelie_t7_v2', K_ISSUE = 'atelie_t7_issue', K_PEND = 'atelie_t7_pendente', K_AJ = 'atelie_t7_ajustes',
       K_TELA = 'atelie_t7_tela', K_CHAVE = 'vitrine_notas_chave';
 
@@ -376,7 +401,7 @@
   function ler(k, pad) { try { var v = localStorage.getItem(k); return v == null ? pad : JSON.parse(v); } catch (e) { return pad; } }
   function por(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* sem espaco: segue so na memoria */ } }
   var V = ler(K_VOTO, null) || {};
-  ['escolha', 'coment', 'notas', 'marcas', 'teste'].forEach(function (c) { V[c] = V[c] || {}; });
+  ['escolha', 'coment', 'notas', 'marcas', 'teste', 'perg'].forEach(function (c) { V[c] = V[c] || {}; });
   var velho = ler('atelie_t7_voto', null);   // o voto da primeira versao da pagina
   if (velho && !Object.keys(V.escolha).length) {
     var mapa = { 'Rodada 1, a pedra': 'r1', 'Rodada 2, a espada': 'r2e', 'Rodada 2, a loba': 'r2l', 'Rodada 3, a serpe': 'r3', 'Rodada 4, o elixir': 'r4' };
@@ -467,6 +492,19 @@
         $$('.ponto', sec).forEach(function (p, j) { p.classList.toggle('vendo', j === qual); });
       }, { passive: true });
     });
+  }
+  function montarPerg6() {
+    var box = $('#perg6'); if (!box) return;
+    box.innerHTML = '<h3>As perguntas de toda arte nova</h3><p class="olhe">As da folha de estilo do jogo, pra cada letra. Pode pular alguma.</p>' +
+      ['X', 'Y'].map(function (L) {
+        return '<p class="q"><b>' + L + '</b></p>' + PERG6.map(function (P) {
+          var k = L.toLowerCase() + '_' + P[0], v = V.perg[k];
+          var ops = P[2] === 'nota' ? [1, 2, 3, 4, 5].map(function (n) { return [String(n), n + (n === 1 ? ' ' + NOTA_TXT[1] : n === 5 ? ' ' + NOTA_TXT[5] : '')]; })
+            : [['sim', 'Sim'], ['quase', 'Quase'], ['não', 'Não']];
+          return '<div class="linha6"><span>' + esc(P[1]) + '</span><div class="ops">' + ops.map(function (o) {
+            return '<button type="button" class="op p6' + (String(v) === o[0] ? ' ativo' : '') + '" data-k="' + k + '" data-v="' + esc(o[0]) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div></div>';
+        }).join('');
+      }).join('');
   }
   function marcasNoCanvas(id) {
     return function (c, kk) {
@@ -599,7 +637,7 @@
       '<button type="button" class="op" data-ir="r1">Pular ▶</button></div>';
   }
   function testeComecar() {
-    var o = Object.keys(SRC).filter(function (id) { return id.indexOf('r5') !== 0; });
+    var o = Object.keys(SRC).filter(function (id) { return id.indexOf('r5') !== 0 && id.indexOf('r6') !== 0; });
     for (var i = o.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = o[i]; o[i] = o[j]; o[j] = t; }
     teste.ordem = o; teste.i = 0; testePasso();
   }
@@ -672,6 +710,14 @@
           ms.map(function (m) { return '; pixel (' + m.x + ', ' + m.y + ')' + (m.t ? ' ' + m.t : ''); }).join(''));
       });
     });
+    var pk = Object.keys(V.perg);
+    if (pk.length) {
+      L.push('- Rodada 6, as perguntas:');
+      ['x', 'y'].forEach(function (l) {
+        var ps = PERG6.filter(function (P) { return V.perg[l + '_' + P[0]]; }).map(function (P) { return P[1] + ' ' + V.perg[l + '_' + P[0]]; });
+        if (ps.length) L.push('  - ' + l.toUpperCase() + ': ' + ps.join('; '));
+      });
+    }
     var t = Object.keys(V.teste);
     if (t.length) { L.push('- O teste de 1 segundo:'); t.forEach(function (id) { L.push('  - ' + NOME[id] + ': ' + (V.teste[id] || '(nada)')); }); }
     return L.join('\n');
@@ -782,6 +828,15 @@
       $$('.voto', vt).forEach(function (o) { o.classList.toggle('ativo', o === b); }); tremer(); mudou(); return;
     }
     if ((b = t.closest('.piscar-bt'))) { piscar(b.closest('section')); return; }
+    if ((b = t.closest('.p6'))) {
+      V.perg[b.dataset.k] = b.dataset.v;
+      $$('.p6[data-k="' + b.dataset.k + '"]').forEach(function (o) { o.classList.toggle('ativo', o === b); }); tremer(); mudou(); return;
+    }
+    if ((b = t.closest('[data-f6]'))) {
+      var vd = $('#f6-' + b.dataset.f6), src = M + 'r6_' + b.dataset.f6 + '_' + b.dataset.fps;
+      $$('[data-f6="' + b.dataset.f6 + '"]').forEach(function (o) { o.classList.toggle('ativo', o === b); });
+      vd.poster = src + '.jpg'; vd.src = src + '.mp4'; var pr = vd.play(); if (pr && pr.catch) pr.catch(function () {}); return;
+    }
     if ((b = t.closest('#ajustes button'))) {
       $$('button', b.parentNode).forEach(function (o) { o.classList.toggle('ativo', o === b); });
       if (b.dataset.zoom) cfg.zoom = b.dataset.zoom === 'caber' ? 'caber' : +b.dataset.zoom;
@@ -837,7 +892,7 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.id === 'teste-resp') testeResp(e.target.value.trim()); });
 
   // ---- comeco
-  montar();
+  montar(); montarPerg6();
   $('#filme-chips').innerHTML = Object.keys(SRC).map(function (id) { return '<button type="button" class="op" data-f="' + id + '">' + NOME[id] + '</button>'; }).join('');
   $$('#ajustes button').forEach(function (b) {
     var on = (b.dataset.zoom && String(cfg.zoom) === b.dataset.zoom) || (b.dataset.fundo && cfg.fundo === b.dataset.fundo) || (b.dataset.grade && (cfg.grade ? '1' : '0') === b.dataset.grade);
