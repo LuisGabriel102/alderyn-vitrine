@@ -251,6 +251,7 @@
       <canvas class="px" id="filme-cv"></canvas>
       <input type="range" id="filme-sl" min="1" max="2" value="1" aria-label="Qual olhada">
       <div class="controles"><button type="button" class="op" id="filme-ant">◀</button><button type="button" class="op" id="filme-tocar">▶ Tocar</button><button type="button" class="op" id="filme-prox">▶</button><b id="filme-n"></b></div>
+      <div class="controles"><span class="rot">Velocidade:</span><button type="button" class="op" data-fvel="2">Devagar</button><button type="button" class="op ativo" data-fvel="1">Normal</button><button type="button" class="op" data-fvel="0.5">Rápido</button><button type="button" class="op" data-fvel="0.25">Bem rápido</button></div>
       <p id="filme-nota" class="grande"></p>
     </div>
   </div>
@@ -590,7 +591,9 @@
   function testeResp(txt) { V.teste[teste.ordem[teste.i]] = txt; teste.i++; tremer(); mudou(); testePasso(); }
 
   // ---- o filme de cada desenho
-  var filme = { id: 'r1_x', i: 0, t: 0 };
+  var filme = { id: 'r1_x', i: 0, t: 0, vel: 1 };
+  // cada filme dura uns 8 segundos no normal, tenha 6 ou 59 olhadas (de 0,15 s a 0,9 s por quadro); os botoes multiplicam
+  function intervaloFilme(n) { return Math.max(40, Math.min(900, Math.max(150, 8000 / n)) * filme.vel); }
   function desenharFilme() {
     Promise.all([filmeInfo(), img(M + 'filme_' + filme.id + '.png')]).then(function (a) {
       var d = a[0][filme.id], tira = a[1];
@@ -602,6 +605,14 @@
       $('#filme-nota').textContent = nota || '(sem nota nesta olhada)';
       var sl = $('#filme-sl'); sl.max = d.n; sl.value = filme.i + 1;
       $$('#filme-chips .op').forEach(function (b) { b.classList.toggle('ativo', b.dataset.f === filme.id); });
+    });
+  }
+  function tocarFilme() {
+    filmeInfo().then(function (F) {
+      clearInterval(filme.t);
+      if (filme.i >= F[filme.id].n - 1) { filme.i = 0; desenharFilme(); }
+      $('#filme-tocar').textContent = '❚❚ Pausar';
+      filme.t = setInterval(function () { passoFilme(1); }, intervaloFilme(F[filme.id].n));
     });
   }
   function pararFilme() { clearInterval(filme.t); filme.t = 0; $('#filme-tocar').textContent = '▶ Tocar'; }
@@ -744,6 +755,10 @@
       if (anim.modo !== 'normal') pausarAnim();
       desenharAnim(); return;
     }
+    if ((b = t.closest('[data-fvel]'))) {
+      $$('[data-fvel]').forEach(function (o) { o.classList.toggle('ativo', o === b); }); filme.vel = +b.dataset.fvel;
+      if (filme.t) tocarFilme(); return;
+    }
     if ((b = t.closest('#filme-chips .op'))) { pararFilme(); filme.id = b.dataset.f; filme.i = 0; desenharFilme(); return; }
     switch (t.closest('button') && t.closest('button').id) {
       case 'eng': var a = $('#ajustes'); a.hidden = !a.hidden; $('#eng').classList.toggle('ativo', !a.hidden); $('#eng').setAttribute('aria-expanded', String(!a.hidden)); break;
@@ -763,7 +778,7 @@
       case 'filme-tocar':
         if (filme.t) { pararFilme(); break; }
         $('#filme-tocar').textContent = '❚❚ Pausar';
-        filmeInfo().then(function (F) { if (filme.i >= F[filme.id].n - 1) { filme.i = 0; desenharFilme(); } filme.t = setInterval(function () { passoFilme(1); }, 900); });
+        tocarFilme();
         break;
       case 'chave-guardar': guardarChave(); break;
       case 'copiar':
