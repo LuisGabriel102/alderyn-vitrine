@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ateliê do T7</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  .barra { position: sticky; top: 0; z-index: 5; background: #16161b; border-bottom: 1px solid var(--linha);
+           padding: 10px 12px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 17px; }
+  .barra .grupo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .barra .rot { color: var(--fraco); margin-right: 2px; }
+  button.op, button.voto { font: inherit; font-size: 17px; padding: 6px 12px; border-radius: 8px; cursor: pointer;
+           background: #24242b; color: var(--texto); border: 1px solid #3a3a44; }
+  button.op.ativo, button.voto.ativo { background: var(--brasa-forte); color: #111; border-color: var(--brasa-forte); font-weight: 700; }
+  .caixa { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
+  .caixa ol, .caixa ul { margin: 6px 0; padding-left: 24px; }
+  section.rodada { border-top: 2px solid var(--linha); margin-top: 34px; padding-top: 6px; }
+  .cartoes { display: flex; flex-wrap: wrap; gap: 14px; margin: 12px 0; }
+  .cartao { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 10px 12px; }
+  .letra { font-size: 34px; font-weight: 800; color: #e8dcc8; text-align: center; line-height: 1.1; margin-bottom: 6px; }
+  canvas.px { display: block; margin: 0 auto; image-rendering: pixelated; border-radius: 4px; }
+  .real { margin-top: 8px; background: #14161c; border-radius: 6px; padding: 8px; display: flex; gap: 10px; align-items: flex-end; }
+  .real img { image-rendering: pixelated; display: block; }
+  .real .rot2 { font-size: 13px; color: var(--fraco); text-align: center; }
+  .votar { margin: 10px 0 4px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .votar .q { font-weight: 700; margin-right: 6px; }
+  input.coment, textarea { width: 100%; font: inherit; font-size: 17px; background: #121216; color: var(--texto);
+           border: 1px solid #3a3a44; border-radius: 8px; padding: 8px 10px; margin-top: 6px; }
+  .olhe { color: var(--fraco); font-size: 18px; }
+  table { border-collapse: collapse; width: 100%; font-size: 17px; }
+  th, td { border-bottom: 1px solid var(--linha); padding: 6px 8px; text-align: left; }
+  details { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 10px 16px; margin: 18px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  .anim { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+  .controles { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+  #copiado { color: var(--brasa); font-weight: 700; margin-left: 10px; }
+</style>
+</head>
+<body>
+
+<div class="barra" id="barra">
+  <div class="grupo"><span class="rot">Tamanho:</span>
+    <button class="op" data-zoom="1">Real</button>
+    <button class="op" data-zoom="2">2x</button>
+    <button class="op" data-zoom="4">4x</button>
+    <button class="op" data-zoom="8">8x</button>
+    <button class="op" data-zoom="12">12x</button>
+    <button class="op ativo" data-zoom="caber">Encaixar</button>
+  </div>
+  <div class="grupo"><span class="rot">Fundo:</span>
+    <button class="op ativo" data-fundo="#14161c">Jogo</button>
+    <button class="op" data-fundo="#1e1a17">Janela</button>
+    <button class="op" data-fundo="#808080">Cinza</button>
+    <button class="op" data-fundo="xadrez">Xadrez</button>
+  </div>
+  <div class="grupo"><span class="rot">Grade:</span>
+    <button class="op" data-grade="1">Com</button>
+    <button class="op ativo" data-grade="0">Sem</button>
+  </div>
+</div>
+
+<main>
+<h1>Ateliê do T7</h1>
+<p>A arte pintada por código: o Claude pinta, olha ampliado e conserta.</p>
+
+<div class="caixa">
+  <b>Como usar esta página</b>
+  <ol>
+    <li>Use a barra de cima pra mudar o tamanho, o fundo e ligar a grade dos pixels.</li>
+    <li>Em cada rodada, olhe com calma e aperte a letra que ficou melhor pro jogo.</li>
+    <li>Se quiser, escreva na caixinha o que você mudaria.</li>
+    <li>No fim da página, aperte <b>Copiar meu voto</b>.</li>
+    <li>Cole no terminal do T7 (Ctrl+V) e aperte Enter.</li>
+  </ol>
+</div>
+
+<div class="caixa">
+  <b>O que foi testado</b>
+  <ul>
+    <li>O Claude fez cada desenho com código, nas 55 cores do jogo, sem nenhuma IA de imagem.</li>
+    <li>Depois de cada passo ele conferia o desenho ampliado e mudava o que estava errado.</li>
+    <li>Foram testados 3 jeitos de olhar:
+      <ul>
+        <li><b>A, por etapa:</b> forma, cores, luz e sombra, contorno, detalhe. Olha no fim de cada etapa.</li>
+        <li><b>B, por pincelada:</b> uma parte por vez (a ponta, um olho, o brilho). Olha depois de cada parte.</li>
+        <li><b>C, pixel a pixel:</b> 1 ou 2 pixels por vez. Olha depois de cada vez.</li>
+      </ul>
+    </li>
+    <li>As letras X, Y e Z foram sorteadas. Você não sabe qual jeito fez qual, e assim o voto é justo. O T7 conta depois do voto.</li>
+  </ul>
+</div>
+
+<section class="rodada" id="r1">
+  <h2>Rodada 1: a pedra de mana carregada</h2>
+  <p>16 por 16 pixels. Feita pelos 3 jeitos.</p>
+  <p class="olhe">Repare: qual parece mais uma pedra cheia de fogo? Qual você entende mais rápido no tamanho real?</p>
+  <div class="cartoes">
+    <div class="cartao"><div class="letra">X</div><canvas class="px" data-src="midia/atelie/r1_x.png"></canvas><div class="real" data-src="midia/atelie/r1_x.png"></div></div>
+    <div class="cartao"><div class="letra">Y</div><canvas class="px" data-src="midia/atelie/r1_y.png"></canvas><div class="real" data-src="midia/atelie/r1_y.png"></div></div>
+    <div class="cartao"><div class="letra">Z</div><canvas class="px" data-src="midia/atelie/r1_z.png"></canvas><div class="real" data-src="midia/atelie/r1_z.png"></div></div>
+  </div>
+  <div class="votar" data-voto="Rodada 1, a pedra"><span class="q">A melhor:</span>
+    <button class="voto" data-valor="X">X</button><button class="voto" data-valor="Y">Y</button><button class="voto" data-valor="Z">Z</button>
+  </div>
+  <input class="coment" data-coment="Rodada 1, a pedra" placeholder="O que você mudaria? (pode deixar vazio)">
+</section>
+
+<section class="rodada" id="r2">
+  <h2>Rodada 2: os ícones</h2>
+  <p>32 por 32 pixels. Feitos pelos jeitos A e B. Cada linha tem o seu sorteio: a espada X e a loba X não são do mesmo jeito.</p>
+  <h3>A espada com o entalhe aceso</h3>
+  <p class="olhe">Repare: o entalhe na lâmina brilha fraco, em cor de brasa. Qual espada você leria melhor num menu?</p>
+  <div class="cartoes">
+    <div class="cartao"><div class="letra">X</div><canvas class="px" data-src="midia/atelie/r2_espada_x.png"></canvas><div class="real" data-src="midia/atelie/r2_espada_x.png"></div></div>
+    <div class="cartao"><div class="letra">Y</div><canvas class="px" data-src="midia/atelie/r2_espada_y.png"></canvas><div class="real" data-src="midia/atelie/r2_espada_y.png"></div></div>
+  </div>
+  <div class="votar" data-voto="Rodada 2, a espada"><span class="q">A melhor:</span>
+    <button class="voto" data-valor="X">X</button><button class="voto" data-valor="Y">Y</button>
+  </div>
+  <input class="coment" data-coment="Rodada 2, a espada" placeholder="O que você mudaria? (pode deixar vazio)">
+
+  <h3>A cabeça da loba</h3>
+  <p class="olhe">Repare: os olhos em cor de brasa, a máscara clara do rosto. Qual tem mais cara de loba?</p>
+  <div class="cartoes">
+    <div class="cartao"><div class="letra">X</div><canvas class="px" data-src="midia/atelie/r2_loba_x.png"></canvas><div class="real" data-src="midia/atelie/r2_loba_x.png"></div></div>
+    <div class="cartao"><div class="letra">Y</div><canvas class="px" data-src="midia/atelie/r2_loba_y.png"></canvas><div class="real" data-src="midia/atelie/r2_loba_y.png"></div></div>
+  </div>
+  <div class="votar" data-voto="Rodada 2, a loba"><span class="q">A melhor:</span>
+    <button class="voto" data-valor="X">X</button><button class="voto" data-valor="Y">Y</button>
+  </div>
+  <input class="coment" data-coment="Rodada 2, a loba" placeholder="O que você mudaria? (pode deixar vazio)">
+</section>
+
+<section class="rodada" id="r3">
+  <h2>Rodada 3: o filhote de serpe respirando</h2>
+  <p>48 por 48 pixels, 4 quadros. Feito só pelo jeito A (um chute do T7, porque ainda não tinha voto).</p>
+  <p class="olhe">Como ele respira: ao soltar o ar o corpo abaixa 1 e 2 pixels, e a brasa do peito apaga aos poucos. No quadro 4 a ponta do rabo sobe 1. Use os botões pra pausar e ver quadro a quadro.</p>
+  <div class="anim">
+    <div class="cartao">
+      <canvas class="px" id="anim" data-quadros="midia/atelie/r3_q1.png,midia/atelie/r3_q2.png,midia/atelie/r3_q3.png,midia/atelie/r3_q4.png" data-tempos="400,220,400,220"></canvas>
+      <div class="controles">
+        <button class="op" id="tocar">Pausar</button>
+        <button class="op" id="voltar">◀ Quadro</button>
+        <button class="op" id="avancar">Quadro ▶</button>
+        <span id="qual">quadro 1 de 4</span>
+      </div>
+      <div class="controles"><span class="rot">Velocidade:</span>
+        <button class="op" data-vel="2">Devagar</button>
+        <button class="op ativo" data-vel="1">Normal</button>
+        <button class="op" data-vel="0.5">Rápido</button>
+      </div>
+      <div class="real" id="anim-real"></div>
+    </div>
+  </div>
+  <p>Os 4 quadros parados:</p>
+  <div class="cartoes">
+    <div class="cartao"><div class="letra">1</div><canvas class="px pequeno" data-src="midia/atelie/r3_q1.png"></canvas></div>
+    <div class="cartao"><div class="letra">2</div><canvas class="px pequeno" data-src="midia/atelie/r3_q2.png"></canvas></div>
+    <div class="cartao"><div class="letra">3</div><canvas class="px pequeno" data-src="midia/atelie/r3_q3.png"></canvas></div>
+    <div class="cartao"><div class="letra">4</div><canvas class="px pequeno" data-src="midia/atelie/r3_q4.png"></canvas></div>
+  </div>
+  <div class="votar" data-voto="Rodada 3, a serpe"><span class="q">Ficou bom pro jogo?</span>
+    <button class="voto" data-valor="sim">Sim</button><button class="voto" data-valor="quase">Quase</button><button class="voto" data-valor="não">Não</button>
+  </div>
+  <input class="coment" data-coment="Rodada 3, a serpe" placeholder="Se for quase: o que mudar?">
+</section>
+
+<section class="rodada" id="r4">
+  <h2>Rodada 4: o elixir</h2>
+  <p>32 por 32 pixels. Feito só pelo jeito A. O escudo ficou de fora.</p>
+  <p class="olhe">Repare: o conteúdo é laranja de brasa, porque no jogo o vermelho vivo fica só pra sangue e perigo.</p>
+  <div class="cartoes">
+    <div class="cartao"><canvas class="px" data-src="midia/atelie/r4.png"></canvas><div class="real" data-src="midia/atelie/r4.png"></div></div>
+  </div>
+  <div class="votar" data-voto="Rodada 4, o elixir"><span class="q">Ficou bom pro jogo?</span>
+    <button class="voto" data-valor="sim">Sim</button><button class="voto" data-valor="quase">Quase</button><button class="voto" data-valor="não">Não</button>
+  </div>
+  <input class="coment" data-coment="Rodada 4, o elixir" placeholder="Se for quase: o que mudar?">
+</section>
+
+<section class="rodada" id="conta">
+  <h2>Quanto cada jeito custou</h2>
+  <p>A média por desenho. O tempo foi pouco em todos; o que pesa é o contexto (a memória da conversa do Claude).</p>
+  <table>
+    <tr><th>Jeito</th><th>Olhadas</th><th>Contexto gasto</th><th>Tempo</th></tr>
+    <tr><td>A, por etapa</td><td>8</td><td>~13 mil tokens</td><td>1 a 3 min</td></tr>
+    <tr><td>B, por pincelada</td><td>13</td><td>~14 mil tokens</td><td>2 min</td></tr>
+    <tr><td>C, pixel a pixel</td><td>59</td><td>~32 mil tokens</td><td>5 min</td></tr>
+  </table>
+</section>
+
+<details>
+  <summary>A leitura do T7 (abra só depois do voto)</summary>
+  <ul>
+    <li><b>Pedra X:</b> o veio aceso desce em diagonal, como uma rachadura de fogo. É a mais viva, mas no tamanho real pode parecer um raio.</li>
+    <li><b>Pedra Y:</b> a leitura mais limpa. A faísca em cruz diz "carregada" na hora.</li>
+    <li><b>Pedra Z:</b> a mais fina, com a ponta de 1 pixel. A ponta de cima clara parece um pouco um chapéu.</li>
+    <li><b>Espada X:</b> lâmina fina, o entalhe aceso inteiro. A mais limpa no tamanho real.</li>
+    <li><b>Espada Y:</b> lâmina larga, o entalhe em traços como runa. Mais peso.</li>
+    <li><b>Loba X:</b> máscara branca grande, cara de husky. Lê bem de longe, mas assusta menos.</li>
+    <li><b>Loba Y:</b> o focinho cinza e o branco só na boca. Mais cara de loba.</li>
+    <li><b>Serpe:</b> fofa e legível. O corpo mexe pouco; quase só a brasa chama a atenção.</li>
+    <li><b>Em todos:</b> o contorno preto some no fundo escuro do jogo. Fica pro próximo teste.</li>
+  </ul>
+  <p>O voto do T7: pedra Y, espada Y, loba Y.</p>
+</details>
+
+<div class="caixa">
+  <b>O que vem depois</b>
+  <ol>
+    <li>Contar qual jeito fez qual letra, com o seu voto.</li>
+    <li>Resolver o contorno que some no fundo escuro.</li>
+    <li>Testar num boneco de mapa de verdade, andando, ao lado da arte que o jogo já tem.</li>
+  </ol>
+</div>
+
+<section class="rodada" id="fim">
+  <h2>Mandar o voto</h2>
+  <p>1. Aperte o botão. 2. Cole no terminal do T7 (Ctrl+V). 3. Aperte Enter.</p>
+  <textarea id="resumo" rows="7" readonly></textarea>
+  <p><button class="op ativo" id="copiar">Copiar meu voto</button><span id="copiado"></span></p>
+</section>
+</main>
+
+<script>
+(function () {
+  var cfg = { zoom: 'caber', fundo: '#14161c', grade: false };
+  var imgs = {};
+  function carregar(src, fim) {
+    if (imgs[src] && imgs[src].complete) { fim(imgs[src]); return; }
+    var im = imgs[src] || new Image();
+    imgs[src] = im;
+    im.addEventListener('load', function () { fim(im); });
+    if (!im.src) im.src = src;
+  }
+  function escala(cv, im) {
+    if (cv.classList.contains('pequeno')) return cfg.zoom === 'caber' ? 3 : Math.max(1, Math.min(cfg.zoom, 4));
+    if (cfg.zoom === 'caber') return Math.max(1, Math.floor(240 / Math.max(im.width, im.height)));
+    return cfg.zoom;
+  }
+  function desenhar(cv, im) {
+    var k = escala(cv, im), w = im.width * k, h = im.height * k;
+    cv.width = w; cv.height = h; cv.style.width = w + 'px'; cv.style.height = h + 'px';
+    var c = cv.getContext('2d');
+    c.imageSmoothingEnabled = false;
+    if (cfg.fundo === 'xadrez') {
+      var t = Math.max(4, k * 2);
+      for (var y = 0; y < h; y += t) for (var x = 0; x < w; x += t) {
+        c.fillStyle = ((x / t + y / t) % 2) ? '#3c3c42' : '#2a2a2f'; c.fillRect(x, y, t, t);
+      }
+    } else { c.fillStyle = cfg.fundo; c.fillRect(0, 0, w, h); }
+    c.drawImage(im, 0, 0, w, h);
+    if (cfg.grade && k >= 4) {
+      c.fillStyle = 'rgba(128,128,128,0.35)';
+      for (var i = 0; i <= im.width; i++) c.fillRect(i * k, 0, 1, h);
+      for (var j = 0; j <= im.height; j++) c.fillRect(0, j * k, w, 1);
+    }
+  }
+  function redesenhar() {
+    document.querySelectorAll('canvas.px[data-src]').forEach(function (cv) {
+      carregar(cv.dataset.src, function (im) { desenhar(cv, im); });
+    });
+    mostrarQuadro();
+  }
+  document.querySelectorAll('.real[data-src]').forEach(function (div) { reais(div, div.dataset.src); });
+  function reais(div, src) {
+    div.innerHTML = '';
+    carregar(src, function (im) {
+      [1, 2, 3].forEach(function (k) {
+        var box = document.createElement('div');
+        var e = document.createElement('img');
+        e.src = src; e.width = im.width * k; e.height = im.height * k;
+        var r = document.createElement('div'); r.className = 'rot2'; r.textContent = k === 1 ? 'real' : k + 'x';
+        box.appendChild(e); box.appendChild(r); div.appendChild(box);
+      });
+    });
+  }
+  // a barra
+  document.querySelectorAll('.barra button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var g = b.parentNode;
+      g.querySelectorAll('button').forEach(function (o) { o.classList.remove('ativo'); });
+      b.classList.add('ativo');
+      if (b.dataset.zoom) cfg.zoom = b.dataset.zoom === 'caber' ? 'caber' : +b.dataset.zoom;
+      if (b.dataset.fundo) cfg.fundo = b.dataset.fundo;
+      if (b.dataset.grade) cfg.grade = b.dataset.grade === '1';
+      redesenhar();
+    });
+  });
+  // a animacao
+  var cvA = document.getElementById('anim');
+  var quadros = cvA.dataset.quadros.split(','), tempos = cvA.dataset.tempos.split(',').map(Number);
+  var q = 0, tocando = true, vel = 1, relogio = null;
+  function mostrarQuadro() {
+    carregar(quadros[q], function (im) { desenhar(cvA, im); });
+    document.getElementById('qual').textContent = 'quadro ' + (q + 1) + ' de ' + quadros.length;
+  }
+  function seguir() {
+    clearTimeout(relogio);
+    if (!tocando) return;
+    relogio = setTimeout(function () { q = (q + 1) % quadros.length; mostrarQuadro(); seguir(); }, tempos[q] * vel);
+  }
+  document.getElementById('tocar').addEventListener('click', function () {
+    tocando = !tocando; this.textContent = tocando ? 'Pausar' : 'Tocar'; seguir();
+  });
+  document.getElementById('voltar').addEventListener('click', function () {
+    tocando = false; document.getElementById('tocar').textContent = 'Tocar'; clearTimeout(relogio);
+    q = (q + quadros.length - 1) % quadros.length; mostrarQuadro();
+  });
+  document.getElementById('avancar').addEventListener('click', function () {
+    tocando = false; document.getElementById('tocar').textContent = 'Tocar'; clearTimeout(relogio);
+    q = (q + 1) % quadros.length; mostrarQuadro();
+  });
+  document.querySelectorAll('[data-vel]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      b.parentNode.querySelectorAll('button').forEach(function (o) { o.classList.remove('ativo'); });
+      b.classList.add('ativo'); vel = +b.dataset.vel; seguir();
+    });
+  });
+  // a animacao em tamanho real
+  (function () {
+    var div = document.getElementById('anim-real');
+    var ims = [1, 2, 3].map(function (k) {
+      var box = document.createElement('div'), e = document.createElement('img'), r = document.createElement('div');
+      r.className = 'rot2'; r.textContent = k === 1 ? 'real' : k + 'x';
+      box.appendChild(e); box.appendChild(r); div.appendChild(box);
+      return [e, k];
+    });
+    function atualizar() {
+      ims.forEach(function (p) { p[0].src = quadros[q]; p[0].width = 48 * p[1]; p[0].height = 48 * p[1]; });
+    }
+    var velho = mostrarQuadro;
+    mostrarQuadro = function () { velho(); atualizar(); };
+  })();
+  // o voto
+  var CHAVE = 'atelie_t7_voto';
+  var voto = {};
+  try { voto = JSON.parse(localStorage.getItem(CHAVE) || '{}'); } catch (e) { voto = {}; }
+  function resumo() {
+    var linhas = ['Voto do Ateliê (T7):'];
+    document.querySelectorAll('.votar').forEach(function (v) {
+      var n = v.dataset.voto, it = voto[n] || {};
+      linhas.push('- ' + n + ': ' + (it.valor || '(sem voto)') + (it.coment ? ' (' + it.coment + ')' : ''));
+    });
+    document.getElementById('resumo').value = linhas.join('\n');
+    try { localStorage.setItem(CHAVE, JSON.stringify(voto)); } catch (e) {}
+  }
+  document.querySelectorAll('.votar').forEach(function (v) {
+    var n = v.dataset.voto;
+    v.querySelectorAll('button.voto').forEach(function (b) {
+      if (voto[n] && voto[n].valor === b.dataset.valor) b.classList.add('ativo');
+      b.addEventListener('click', function () {
+        v.querySelectorAll('button.voto').forEach(function (o) { o.classList.remove('ativo'); });
+        b.classList.add('ativo'); voto[n] = voto[n] || {}; voto[n].valor = b.dataset.valor; resumo();
+      });
+    });
+  });
+  document.querySelectorAll('input.coment').forEach(function (i) {
+    var n = i.dataset.coment;
+    if (voto[n] && voto[n].coment) i.value = voto[n].coment;
+    i.addEventListener('input', function () { voto[n] = voto[n] || {}; voto[n].coment = i.value.trim(); resumo(); });
+  });
+  document.getElementById('copiar').addEventListener('click', function () {
+    var t = document.getElementById('resumo');
+    var ok = function () { document.getElementById('copiado').textContent = 'Copiado! Agora cole no terminal do T7.'; };
+    if (navigator.clipboard) { navigator.clipboard.writeText(t.value).then(ok, function () { t.select(); document.execCommand('copy'); ok(); }); }
+    else { t.select(); document.execCommand('copy'); ok(); }
+  });
+  resumo();
+  redesenhar();
+  seguir();
+})();
+</script>
+</body>
+</html>
