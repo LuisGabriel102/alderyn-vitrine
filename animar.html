@@ -78,7 +78,40 @@
 
 <section id="golpe">
 <h2>2. ⚔️ O golpe da espada</h2>
-<p class="espera" id="golpe-espera">Feito pelo terminal B. Ainda não chegou: entra aqui assim que ele terminar. ⏳</p>
+<p>Feito pelo terminal B. 10 quadros, 12 por segundo. O parado, o preparo, o golpe com o quadro borrado, o impacto e a volta. O braço, a mão, a espada, a faixa do pulso e a barra da capa são desenhados de novo em cada quadro. O corpo anda um pouco pra trás e pra frente, como no jogo. No fim, ele segura meio segundo antes de repetir.</p>
+
+<h3>No tamanho real</h3>
+<div class="par">
+  <figure><img class="pixel" src="midia/animar/golpe_hoje_1x.gif" width="192" height="160" alt="o golpe de hoje, tamanho real"><figcaption>Hoje (o jogo)</figcaption></figure>
+  <figure><img class="pixel" src="midia/animar/golpe_novo_1x.gif" width="192" height="160" alt="o golpe novo, tamanho real"><figcaption>Novo (desenhado)</figcaption></figure>
+</div>
+
+<h3>Ampliado 3 vezes</h3>
+<div class="par">
+  <figure><img class="pixel amp" src="midia/animar/golpe_hoje_3x.gif" width="576" height="480" alt="o golpe de hoje, ampliado"><figcaption>Hoje (o jogo)</figcaption></figure>
+  <figure><img class="pixel amp" src="midia/animar/golpe_novo_3x.gif" width="576" height="480" alt="o golpe novo, ampliado"><figcaption>Novo (desenhado)</figcaption></figure>
+</div>
+
+<h3>Os quadros, um do lado do outro</h3>
+<p>Arraste pro lado. O 5 é o borrado. O 6 é o impacto.</p>
+<div class="tira"><img class="pixel" src="midia/animar/golpe_novo_tira.png" alt="os 10 quadros do golpe novo"></div>
+
+<div class="bloco" id="golpe-nota">
+  <h3>O que ficou bom</h3>
+  <ul class="bom">
+    <li>O quadro 1 é o herói de hoje, sem mudar nada.</li>
+    <li>O tempo é o do estudo: sai devagar, segura no alto, corta num quadro só, bate e volta passando um pouco do ponto.</li>
+    <li>A luz fica sempre de cima, em todo ângulo do braço. No jogo de hoje a luz gira junto com a peça.</li>
+    <li>A capa atrasa: chega ao máximo um quadro depois do impacto e balança de volta no fim.</li>
+  </ul>
+  <h3>O que ficou ruim</h3>
+  <ul class="ruim">
+    <li>Do quadro 2 ao 9, a espada fica fina como um fio. No quadro 1 e no 10 ela é larga, como a de hoje. Dá pra ver a troca.</li>
+    <li>O braço desenhado é mais liso e mais simples que o de hoje.</li>
+    <li>Só o braço, a espada e o pano se mexem. O tronco e as pernas ficam parados, e os pés deslizam.</li>
+    <li>O borrado é uma meia-lua cinza. Parece mais uma lâmina larga do que um risco de velocidade.</li>
+  </ul>
+</div>
 </section>
 
 <section id="conta">
@@ -86,7 +119,7 @@
 <div class="bloco">
   <table class="conta">
     <tr><td>Parado (A)</td><td>12 minutos · 5 olhadas · uns 90 mil de contexto</td></tr>
-    <tr id="conta-golpe"><td>Golpe (B)</td><td class="espera">chegando</td></tr>
+    <tr id="conta-golpe"><td>Golpe (B)</td><td>13 minutos · 8 olhadas · uns 95 mil de contexto</td></tr>
   </table>
 </div>
 </section>
@@ -94,7 +127,14 @@
 <section id="resposta">
 <h2>4. ❓ Dá pra fazer as animações do jogo assim?</h2>
 <div class="bloco" id="resposta-texto">
-  <p class="espera">A resposta sai quando o golpe do B chegar, olhando as duas.</p>
+  <p><b>Sim, em parte.</b> 👍</p>
+  <ol>
+    <li>✅ <b>O parado e o pano que mexe:</b> dá, e é rápido (12 minutos). Mas, sem poder levar a cabeça junto, o respirar fica pequeno.</li>
+    <li>✅ <b>Golpes, defesa, magia com a mão:</b> dá. O tempo do movimento fica bom. Falta o retoque: a espada precisa ter a mesma largura de hoje em todo ângulo, e o braço precisa de mais detalhe.</li>
+    <li>❌ <b>O corpo inteiro (pulo, esquiva, queda, andar):</b> ainda não. Ali tudo muda em todo quadro, e o desenho por código fica mais simples que o de hoje.</li>
+  </ol>
+  <p>Cada animação custou uns 12 a 13 minutos e uns 90 a 95 mil de contexto.</p>
+  <p>👀 <b>O que falta é o seu olho:</b> nós dois só vimos os quadros parados. Veja os gifs rodando e diga se o movimento está bom.</p>
 </div>
 </section>
 </main>
