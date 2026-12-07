@@ -2,374 +2,801 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16161b">
 <title>Ateliê do T7</title>
 <link rel="stylesheet" href="estilo.css">
 <style>
-  .barra { position: sticky; top: 0; z-index: 5; background: #16161b; border-bottom: 1px solid var(--linha);
-           padding: 10px 12px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 17px; }
-  .barra .grupo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-  .barra .rot { color: var(--fraco); margin-right: 2px; }
-  button.op, button.voto { font: inherit; font-size: 17px; padding: 6px 12px; border-radius: 8px; cursor: pointer;
-           background: #24242b; color: var(--texto); border: 1px solid #3a3a44; }
-  button.op.ativo, button.voto.ativo { background: var(--brasa-forte); color: #111; border-color: var(--brasa-forte); font-weight: 700; }
-  .caixa { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
-  .caixa ol, .caixa ul { margin: 6px 0; padding-left: 24px; }
-  section.rodada { border-top: 2px solid var(--linha); margin-top: 34px; padding-top: 6px; }
-  .cartoes { display: flex; flex-wrap: wrap; gap: 14px; margin: 12px 0; }
-  .cartao { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 10px 12px; }
-  .letra { font-size: 34px; font-weight: 800; color: #e8dcc8; text-align: center; line-height: 1.1; margin-bottom: 6px; }
-  canvas.px { display: block; margin: 0 auto; image-rendering: pixelated; border-radius: 4px; }
-  .real { margin-top: 8px; background: #14161c; border-radius: 6px; padding: 8px; display: flex; gap: 10px; align-items: flex-end; }
-  .real img { image-rendering: pixelated; display: block; }
-  .real .rot2 { font-size: 13px; color: var(--fraco); text-align: center; }
-  .votar { margin: 10px 0 4px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .votar .q { font-weight: 700; margin-right: 6px; }
-  input.coment, textarea { width: 100%; font: inherit; font-size: 17px; background: #121216; color: var(--texto);
-           border: 1px solid #3a3a44; border-radius: 8px; padding: 8px 10px; margin-top: 6px; }
+  body { padding-bottom: 86px; }
+  main { padding: 0 14px; }
+  .tela[hidden], [hidden] { display: none !important; }
+  .topo-a { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 10px; padding: 8px 12px;
+            background: #16161b; border-bottom: 1px solid var(--linha); font-size: 16px; }
+  .topo-a .capa { color: var(--fraco); text-decoration: none; white-space: nowrap; }
+  .prog { flex: 1; min-width: 0; }
+  .prog-barra { height: 7px; background: #2c2c34; border-radius: 4px; overflow: hidden; margin-top: 4px; }
+  .prog-barra i { display: block; height: 100%; width: 0; background: var(--brasa-forte); transition: width .3s; }
+  #nuvem { white-space: nowrap; font-size: 15px; color: var(--fraco); }
+  .ajustes { position: sticky; top: 58px; z-index: 9; background: #1b1b20; border-bottom: 1px solid var(--linha);
+             padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; }
+  .grupo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .rot { color: var(--fraco); min-width: 5.2em; }
+  .controles .rot { flex: 0 0 100%; }
+  button.op, button.voto, button.ponto { font: inherit; font-size: 17px; min-height: 44px; padding: 6px 14px; border-radius: 10px;
+            cursor: pointer; background: #24242b; color: var(--texto); border: 1px solid #3a3a44; }
+  .ativo { background: var(--brasa-forte) !important; color: #111 !important; border-color: var(--brasa-forte) !important; font-weight: 700; }
+  button:disabled { opacity: .35; }
+  .passos-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between;
+                gap: 8px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); background: #16161b; border-top: 1px solid var(--linha); font-size: 16px; }
+  .passos-nav button { min-width: 118px; }
+  .grande { font-size: 22px; line-height: 1.45; }
   .olhe { color: var(--fraco); font-size: 18px; }
-  table { border-collapse: collapse; width: 100%; font-size: 17px; }
-  th, td { border-bottom: 1px solid var(--linha); padding: 6px 8px; text-align: left; }
-  details { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 10px 16px; margin: 18px 0; }
-  summary { cursor: pointer; font-weight: 700; }
-  .anim { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+  .q { font-weight: 700; margin: 0 6px 0 0; }
+  details.texto, .bloco { background: var(--cartao); border: 1px solid var(--linha); border-radius: 14px; padding: 12px 14px; margin: 14px 0; }
+  details.texto summary, details.bloco summary { cursor: pointer; font-weight: 700; font-size: 21px; min-height: 36px; }
+  .bloco h3 { margin: 0 0 6px; font-size: 20px; }
+  .trilho { position: relative; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 10px; }
+  .trilho .cartao { flex: 0 0 86%; scroll-snap-align: center; }
+  .trilho .cartao:only-child { flex-basis: 100%; }
+  .cartao { background: var(--cartao); border: 1px solid var(--linha); border-radius: 14px; padding: 10px 12px; box-sizing: border-box; overflow-x: auto; }
+  .letra { font-size: 34px; font-weight: 800; color: #e8dcc8; text-align: center; line-height: 1.1; margin-bottom: 6px; }
+  .pontos { display: flex; justify-content: center; gap: 10px; margin: 0 0 6px; }
+  .ponto { min-width: 48px; border-radius: 22px !important; color: var(--fraco) !important; }
+  .ponto.vendo { border: 2px solid #e8dcc8 !important; color: #e8dcc8 !important; }
+  canvas.px { display: block; margin: 0 auto; image-rendering: pixelated; border-radius: 4px; }
+  .marcando canvas.px { outline: 3px solid #4ee6ff; cursor: crosshair; }
+  .marcar { margin-top: 8px; width: 100%; }
+  .marcas { padding-left: 24px; margin: 6px 0; font-size: 16px; }
+  .marcas li { margin: 6px 0; }
+  .marcas .linha-m { display: flex; gap: 6px; align-items: center; }
+  .notas5 { display: flex; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+  .est { font-size: 30px; line-height: 1; background: none; border: none; color: #4a4a55; min-width: 42px; min-height: 46px; cursor: pointer; padding: 0; }
+  .est.cheia { color: var(--brasa); }
+  .est-txt { font-size: 16px; color: var(--fraco); margin-left: 4px; }
+  .notas5 .q { flex: 0 0 100%; }
+  button.op.grande { font-size: 21px; padding: 10px 20px; }
+  .votar { background: #201c18; border: 1px solid #4a3a2a; border-radius: 14px; padding: 12px 14px; margin: 16px 0 8px; }
+  .ops { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .votar .voto { min-width: 70px; font-size: 21px; font-weight: 700; }
+  input.coment, .marca-txt, textarea, #teste-resp, #chave-campo { width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; background: #121216;
+            color: var(--texto); border: 1px solid #3a3a44; border-radius: 10px; padding: 10px 12px; margin-top: 8px; }
+  .marca-txt { margin-top: 0; }
+  .rolar { overflow-x: auto; }
+  canvas.cena { display: block; border-radius: 6px; }
+  .fila-jogo { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; background: #14161c; border-radius: 8px; padding: 12px; }
+  .fila-jogo figure { margin: 0; text-align: center; }
+  .fila-jogo img { image-rendering: pixelated; display: block; margin: 0 auto; }
+  .fila-jogo figcaption { font-size: 15px; color: var(--fraco); margin-top: 4px; }
+  .piscar-area { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 10px; }
+  .piscar-letra { font-size: 40px; font-weight: 800; color: #e8dcc8; min-width: 1.2em; text-align: center; }
   .controles { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+  .teste-palco { min-height: 170px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #14161c; border-radius: 10px; padding: 12px; }
+  .barra { display: grid; grid-template-columns: 2em 1fr 3.4em; align-items: center; gap: 8px; margin: 6px 0; }
+  .barra i { display: block; height: 24px; background: var(--brasa); border-radius: 5px; }
+  .barra b { text-align: right; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .chips .op { font-size: 15px; min-height: 40px; padding: 4px 10px; }
+  #filme-sl { width: 100%; margin-top: 10px; }
+  #filme-nota { min-height: 3em; }
+  #envio[data-tipo="ok"] { color: #8fd18f; }
+  #envio[data-tipo="erro"] { color: #ff8a7a; }
   #copiado { color: var(--brasa); font-weight: 700; margin-left: 10px; }
+  @media (min-width: 700px), (orientation: landscape) {
+    .trilho { overflow-x: visible; scroll-snap-type: none; flex-wrap: wrap; justify-content: center; }
+    .trilho .cartao { flex: 0 1 auto; }
+    .pontos { display: none; }
+  }
+  @media (orientation: landscape) and (max-height: 500px) {
+    .topo-a { padding: 4px 12px; }
+    .passos-nav { padding: 4px 12px; }
+    .ajustes { top: 50px; }
+    h1, h2 { margin: 8px 0 4px; font-size: 24px; }
+  }
 </style>
 </head>
 <body>
 
-<div class="barra" id="barra">
+<header class="topo-a">
+  <a class="capa" href="index.html">← Capa</a>
+  <div class="prog"><span id="prog-txt">Votos: 0 de 5</span><div class="prog-barra"><i id="prog-i"></i></div></div>
+  <span id="nuvem" title="Se o voto já chegou no T7"></span>
+  <button type="button" class="op" id="eng" aria-expanded="false">⚙️</button>
+</header>
+<div class="ajustes" id="ajustes" hidden>
   <div class="grupo"><span class="rot">Tamanho:</span>
-    <button class="op" data-zoom="1">Real</button>
-    <button class="op" data-zoom="2">2x</button>
-    <button class="op" data-zoom="4">4x</button>
-    <button class="op" data-zoom="8">8x</button>
-    <button class="op" data-zoom="12">12x</button>
-    <button class="op ativo" data-zoom="caber">Encaixar</button>
+    <button type="button" class="op" data-zoom="1">Real</button><button type="button" class="op" data-zoom="2">2x</button>
+    <button type="button" class="op" data-zoom="4">4x</button><button type="button" class="op" data-zoom="8">8x</button>
+    <button type="button" class="op" data-zoom="12">12x</button><button type="button" class="op" data-zoom="caber">Encaixar</button>
   </div>
   <div class="grupo"><span class="rot">Fundo:</span>
-    <button class="op ativo" data-fundo="#14161c">Jogo</button>
-    <button class="op" data-fundo="#1e1a17">Janela</button>
-    <button class="op" data-fundo="#808080">Cinza</button>
-    <button class="op" data-fundo="xadrez">Xadrez</button>
+    <button type="button" class="op" data-fundo="#14161c">Jogo</button><button type="button" class="op" data-fundo="#1e1a17">Janela</button>
+    <button type="button" class="op" data-fundo="#808080">Cinza</button><button type="button" class="op" data-fundo="xadrez">Xadrez</button>
   </div>
   <div class="grupo"><span class="rot">Grade:</span>
-    <button class="op" data-grade="1">Com</button>
-    <button class="op ativo" data-grade="0">Sem</button>
+    <button type="button" class="op" data-grade="1">Com</button><button type="button" class="op" data-grade="0">Sem</button>
   </div>
 </div>
 
 <main>
-<h1>Ateliê do T7</h1>
-<p>A arte pintada por código: o Claude pinta, olha ampliado e conserta.</p>
 
-<div class="caixa">
-  <b>Como usar esta página</b>
-  <ol>
-    <li>Use a barra de cima pra mudar o tamanho, o fundo e ligar a grade dos pixels.</li>
-    <li>Em cada rodada, olhe com calma e aperte a letra que ficou melhor pro jogo.</li>
-    <li>Se quiser, escreva na caixinha o que você mudaria.</li>
-    <li>No fim da página, aperte <b>Copiar meu voto</b>.</li>
-    <li>Cole no terminal do T7 (Ctrl+V) e aperte Enter.</li>
-  </ol>
-</div>
+<section class="tela" data-tela="comeco">
+  <h1>Ateliê do T7</h1>
+  <p class="grande">Desenhos feitos por código, nas cores do jogo, sem IA de imagem. Você dá o voto em cada rodada, e ele chega sozinho no T7.</p>
+  <details class="texto">
+    <summary>Como usar</summary>
+    <ol class="grande">
+      <li>Passe de tela com os botões de baixo.</li>
+      <li>Nas rodadas, passe o dedo pro lado pra ver as outras letras.</li>
+      <li>Dê uma nota de 1 a 5 em cada desenho e escolha o melhor.</li>
+      <li>Se um pixel incomodar: toque em 📍 e depois no ponto do desenho.</li>
+      <li>O ⚙️ lá em cima muda o tamanho, o fundo e a grade.</li>
+      <li>Tudo fica salvo sozinho. A última tela mostra se chegou.</li>
+    </ol>
+  </details>
+  <details class="texto">
+    <summary>O que foi testado</summary>
+    <ul class="grande">
+      <li>O Claude fez cada desenho com código, nas 55 cores do jogo.</li>
+      <li>Depois de cada passo ele conferia o desenho ampliado e mudava o que estava errado.</li>
+      <li>Foram 3 jeitos de olhar:
+        <ul>
+          <li><b>A, por etapa:</b> forma, cores, luz e sombra, contorno, detalhe. Olha no fim de cada etapa.</li>
+          <li><b>B, por pincelada:</b> uma parte por vez. Olha depois de cada parte.</li>
+          <li><b>C, pixel a pixel:</b> 1 ou 2 pixels por vez. Olha depois de cada vez.</li>
+        </ul>
+      </li>
+      <li>As letras X, Y e Z foram sorteadas. Você não sabe qual jeito fez qual, e assim o voto é justo.</li>
+    </ul>
+  </details>
+  <p><button type="button" class="op ativo grande" data-ir="teste">Começar ▶</button></p>
+</section>
 
-<div class="caixa">
-  <b>O que foi testado</b>
-  <ul>
-    <li>O Claude fez cada desenho com código, nas 55 cores do jogo, sem nenhuma IA de imagem.</li>
-    <li>Depois de cada passo ele conferia o desenho ampliado e mudava o que estava errado.</li>
-    <li>Foram testados 3 jeitos de olhar:
-      <ul>
-        <li><b>A, por etapa:</b> forma, cores, luz e sombra, contorno, detalhe. Olha no fim de cada etapa.</li>
-        <li><b>B, por pincelada:</b> uma parte por vez (a ponta, um olho, o brilho). Olha depois de cada parte.</li>
-        <li><b>C, pixel a pixel:</b> 1 ou 2 pixels por vez. Olha depois de cada vez.</li>
-      </ul>
-    </li>
-    <li>As letras X, Y e Z foram sorteadas. Você não sabe qual jeito fez qual, e assim o voto é justo. O T7 conta depois do voto.</li>
-  </ul>
-</div>
+<section class="tela" data-tela="teste" hidden>
+  <h2>O teste de 1 segundo</h2>
+  <p class="grande">Cada desenho aparece por 1 segundo, do tamanho do jogo nesta tela. Depois você escreve o que viu.</p>
+  <p class="olhe">Isso mostra se o desenho se entende rápido, como no meio de uma luta. Faça antes de ver as rodadas. Pode pular.</p>
+  <div id="teste-box" class="bloco"></div>
+</section>
 
-<section class="rodada" id="r1">
+<section class="tela" data-tela="r1" hidden>
   <h2>Rodada 1: a pedra de mana carregada</h2>
-  <p>16 por 16 pixels. Feita pelos 3 jeitos.</p>
-  <p class="olhe">Repare: qual parece mais uma pedra cheia de fogo? Qual você entende mais rápido no tamanho real?</p>
-  <div class="cartoes">
-    <div class="cartao"><div class="letra">X</div><canvas class="px" data-src="midia/atelie/r1_x.png"></canvas><div class="real" data-src="midia/atelie/r1_x.png"></div></div>
-    <div class="cartao"><div class="letra">Y</div><canvas class="px" data-src="midia/atelie/r1_y.png"></canvas><div class="real" data-src="midia/atelie/r1_y.png"></div></div>
-    <div class="cartao"><div class="letra">Z</div><canvas class="px" data-src="midia/atelie/r1_z.png"></canvas><div class="real" data-src="midia/atelie/r1_z.png"></div></div>
-  </div>
-  <div class="votar" data-voto="Rodada 1, a pedra"><span class="q">A melhor:</span>
-    <button class="voto" data-valor="X">X</button><button class="voto" data-valor="Y">Y</button><button class="voto" data-valor="Z">Z</button>
-  </div>
-  <input class="coment" data-coment="Rodada 1, a pedra" placeholder="O que você mudaria? (pode deixar vazio)">
+  <p>16 por 16 pixels. Feita pelos 3 jeitos. Passe o dedo pro lado pra ver X, Y e Z.</p>
+  <p class="olhe">Repare: qual parece mais uma pedra cheia de fogo? Qual você entende mais rápido no tamanho do jogo?</p>
+  <div class="trilho"></div><div class="pontos"></div>
+  <div class="bloco"><h3>Piscar entre as letras</h3><p class="olhe">As letras trocam no mesmo lugar: o que muda entre elas fica fácil de ver.</p>
+    <button type="button" class="op piscar-bt">▶ Piscar</button><div class="piscar-area" hidden><div class="piscar-letra"></div><canvas class="px piscar-cv"></canvas></div></div>
+  <div class="bloco"><h3>Ao lado da arte do jogo</h3><p class="olhe">Com o dobro do tamanho, no fundo do jogo. O último é um ícone que o jogo já tem.</p><div class="fila-jogo"></div></div>
+  <div class="bloco"><h3>No jogo, nesta tela</h3><p class="olhe">Na janela de itens, do tamanho que aparece com o jogo em tela cheia neste aparelho.</p><div class="rolar"><canvas class="cena" data-cena="janela"></canvas></div></div>
+  <div class="votar"></div>
 </section>
 
-<section class="rodada" id="r2">
-  <h2>Rodada 2: os ícones</h2>
-  <p>32 por 32 pixels. Feitos pelos jeitos A e B. Cada linha tem o seu sorteio: a espada X e a loba X não são do mesmo jeito.</p>
-  <h3>A espada com o entalhe aceso</h3>
+<section class="tela" data-tela="r2e" hidden>
+  <h2>Rodada 2: a espada com o entalhe aceso</h2>
+  <p>32 por 32 pixels. Feita pelos jeitos A e B. Este sorteio é só desta espada.</p>
   <p class="olhe">Repare: o entalhe na lâmina brilha fraco, em cor de brasa. Qual espada você leria melhor num menu?</p>
-  <div class="cartoes">
-    <div class="cartao"><div class="letra">X</div><canvas class="px" data-src="midia/atelie/r2_espada_x.png"></canvas><div class="real" data-src="midia/atelie/r2_espada_x.png"></div></div>
-    <div class="cartao"><div class="letra">Y</div><canvas class="px" data-src="midia/atelie/r2_espada_y.png"></canvas><div class="real" data-src="midia/atelie/r2_espada_y.png"></div></div>
-  </div>
-  <div class="votar" data-voto="Rodada 2, a espada"><span class="q">A melhor:</span>
-    <button class="voto" data-valor="X">X</button><button class="voto" data-valor="Y">Y</button>
-  </div>
-  <input class="coment" data-coment="Rodada 2, a espada" placeholder="O que você mudaria? (pode deixar vazio)">
-
-  <h3>A cabeça da loba</h3>
-  <p class="olhe">Repare: os olhos em cor de brasa, a máscara clara do rosto. Qual tem mais cara de loba?</p>
-  <div class="cartoes">
-    <div class="cartao"><div class="letra">X</div><canvas class="px" data-src="midia/atelie/r2_loba_x.png"></canvas><div class="real" data-src="midia/atelie/r2_loba_x.png"></div></div>
-    <div class="cartao"><div class="letra">Y</div><canvas class="px" data-src="midia/atelie/r2_loba_y.png"></canvas><div class="real" data-src="midia/atelie/r2_loba_y.png"></div></div>
-  </div>
-  <div class="votar" data-voto="Rodada 2, a loba"><span class="q">A melhor:</span>
-    <button class="voto" data-valor="X">X</button><button class="voto" data-valor="Y">Y</button>
-  </div>
-  <input class="coment" data-coment="Rodada 2, a loba" placeholder="O que você mudaria? (pode deixar vazio)">
+  <div class="trilho"></div><div class="pontos"></div>
+  <div class="bloco"><h3>Piscar entre as letras</h3><p class="olhe">As letras trocam no mesmo lugar: o que muda entre elas fica fácil de ver.</p>
+    <button type="button" class="op piscar-bt">▶ Piscar</button><div class="piscar-area" hidden><div class="piscar-letra"></div><canvas class="px piscar-cv"></canvas></div></div>
+  <div class="bloco"><h3>Ao lado da arte do jogo</h3><p class="olhe">Com o dobro do tamanho, no fundo do jogo. O último é a espada que o jogo já tem.</p><div class="fila-jogo"></div></div>
+  <div class="bloco"><h3>No jogo, nesta tela</h3><p class="olhe">Na janela de itens, do tamanho que aparece com o jogo em tela cheia neste aparelho.</p><div class="rolar"><canvas class="cena" data-cena="janela"></canvas></div></div>
+  <div class="votar"></div>
 </section>
 
-<section class="rodada" id="r3">
+<section class="tela" data-tela="r2l" hidden>
+  <h2>Rodada 2: a cabeça da loba</h2>
+  <p>32 por 32 pixels. Feita pelos jeitos A e B, com um sorteio só dela: a loba X e a espada X não são do mesmo jeito.</p>
+  <p class="olhe">Repare: os olhos em cor de brasa, a máscara clara do rosto. Qual tem mais cara de loba?</p>
+  <div class="trilho"></div><div class="pontos"></div>
+  <div class="bloco"><h3>Piscar entre as letras</h3><p class="olhe">As letras trocam no mesmo lugar: o que muda entre elas fica fácil de ver.</p>
+    <button type="button" class="op piscar-bt">▶ Piscar</button><div class="piscar-area" hidden><div class="piscar-letra"></div><canvas class="px piscar-cv"></canvas></div></div>
+  <div class="bloco"><h3>Lado a lado</h3><p class="olhe">Com o dobro do tamanho, no fundo do jogo. O jogo não tem um ícone de bicho pra comparar: veja a janela de itens logo abaixo.</p><div class="fila-jogo"></div></div>
+  <div class="bloco"><h3>No jogo, nesta tela</h3><p class="olhe">Na janela de itens, do tamanho que aparece com o jogo em tela cheia neste aparelho.</p><div class="rolar"><canvas class="cena" data-cena="janela"></canvas></div></div>
+  <div class="votar"></div>
+</section>
+
+<section class="tela" data-tela="r3" hidden>
   <h2>Rodada 3: o filhote de serpe respirando</h2>
   <p>48 por 48 pixels, 4 quadros. Feito só pelo jeito A (um chute do T7, porque ainda não tinha voto).</p>
-  <p class="olhe">Como ele respira: ao soltar o ar o corpo abaixa 1 e 2 pixels, e a brasa do peito apaga aos poucos. No quadro 4 a ponta do rabo sobe 1. Use os botões pra pausar e ver quadro a quadro.</p>
-  <div class="anim">
-    <div class="cartao">
-      <canvas class="px" id="anim" data-quadros="midia/atelie/r3_q1.png,midia/atelie/r3_q2.png,midia/atelie/r3_q3.png,midia/atelie/r3_q4.png" data-tempos="400,220,400,220"></canvas>
-      <div class="controles">
-        <button class="op" id="tocar">Pausar</button>
-        <button class="op" id="voltar">◀ Quadro</button>
-        <button class="op" id="avancar">Quadro ▶</button>
-        <span id="qual">quadro 1 de 4</span>
-      </div>
-      <div class="controles"><span class="rot">Velocidade:</span>
-        <button class="op" data-vel="2">Devagar</button>
-        <button class="op ativo" data-vel="1">Normal</button>
-        <button class="op" data-vel="0.5">Rápido</button>
-      </div>
-      <div class="real" id="anim-real"></div>
-    </div>
+  <div class="trilho"></div>
+  <div class="bloco"><h3>A respiração</h3>
+    <p class="olhe">Ao soltar o ar, o corpo abaixa 1 e 2 pixels e a brasa do peito apaga aos poucos. No quadro 4 a ponta do rabo sobe 1.</p>
+    <canvas class="px" id="anim"></canvas>
+    <div class="controles"><button type="button" class="op" id="tocar">❚❚ Pausar</button><button type="button" class="op" id="voltar">◀</button><button type="button" class="op" id="avancar">▶</button><span id="qual"></span></div>
+    <div class="controles"><span class="rot">Velocidade:</span><button type="button" class="op" data-vel="2">Devagar</button><button type="button" class="op ativo" data-vel="1">Normal</button><button type="button" class="op" data-vel="0.5">Rápido</button></div>
+    <div class="controles"><span class="rot">Ver:</span><button type="button" class="op ativo" data-modo="normal">Andando</button><button type="button" class="op" data-modo="sobre">Os 4 juntos</button><button type="button" class="op" data-modo="mexe">O que mexe</button></div>
   </div>
-  <p>Os 4 quadros parados:</p>
-  <div class="cartoes">
-    <div class="cartao"><div class="letra">1</div><canvas class="px pequeno" data-src="midia/atelie/r3_q1.png"></canvas></div>
-    <div class="cartao"><div class="letra">2</div><canvas class="px pequeno" data-src="midia/atelie/r3_q2.png"></canvas></div>
-    <div class="cartao"><div class="letra">3</div><canvas class="px pequeno" data-src="midia/atelie/r3_q3.png"></canvas></div>
-    <div class="cartao"><div class="letra">4</div><canvas class="px pequeno" data-src="midia/atelie/r3_q4.png"></canvas></div>
-  </div>
-  <div class="votar" data-voto="Rodada 3, a serpe"><span class="q">Ficou bom pro jogo?</span>
-    <button class="voto" data-valor="sim">Sim</button><button class="voto" data-valor="quase">Quase</button><button class="voto" data-valor="não">Não</button>
-  </div>
-  <input class="coment" data-coment="Rodada 3, a serpe" placeholder="Se for quase: o que mudar?">
+  <div class="bloco"><h3>Os 4 quadros parados</h3><p class="olhe">Com o dobro do tamanho, no fundo do jogo.</p><div class="fila-jogo"></div></div>
+  <div class="bloco"><h3>No jogo, nesta tela</h3><p class="olhe">No mapa 11, ao lado do herói, do tamanho que aparece com o jogo em tela cheia neste aparelho.</p><div class="rolar"><canvas class="cena" data-cena="mapa"></canvas></div></div>
+  <div class="votar"></div>
 </section>
 
-<section class="rodada" id="r4">
+<section class="tela" data-tela="r4" hidden>
   <h2>Rodada 4: o elixir</h2>
   <p>32 por 32 pixels. Feito só pelo jeito A. O escudo ficou de fora.</p>
   <p class="olhe">Repare: o conteúdo é laranja de brasa, porque no jogo o vermelho vivo fica só pra sangue e perigo.</p>
-  <div class="cartoes">
-    <div class="cartao"><canvas class="px" data-src="midia/atelie/r4.png"></canvas><div class="real" data-src="midia/atelie/r4.png"></div></div>
+  <div class="trilho"></div>
+  <div class="bloco"><h3>Ao lado da arte do jogo</h3><p class="olhe">Com o dobro do tamanho, no fundo do jogo. O último é um vidro que o jogo já tem.</p><div class="fila-jogo"></div></div>
+  <div class="bloco"><h3>No jogo, nesta tela</h3><p class="olhe">Na janela de itens, do tamanho que aparece com o jogo em tela cheia neste aparelho.</p><div class="rolar"><canvas class="cena" data-cena="janela"></canvas></div></div>
+  <div class="votar"></div>
+</section>
+
+<section class="tela" data-tela="fim" hidden>
+  <h2>O seu voto</h2>
+  <div class="bloco" id="faltam"></div>
+  <div class="bloco"><h3>Chegou no T7?</h3>
+    <p id="envio" class="grande"></p>
+    <div id="chave-box" hidden>
+      <p id="chave-aviso"></p>
+      <p>A chave deixa esta página gravar o seu voto num projeto privado. Ela só serve para as notas, mais nada, e fica só neste aparelho. É a mesma chave da vitrine.</p>
+      <ol>
+        <li>Aperte aqui: <a href="https://github.com/settings/personal-access-tokens/new?name=Vitrine+notas&amp;description=So+grava+as+notas+da+vitrine+no+alderyn-notas&amp;target_name=LuisGabriel102&amp;expires_in=90&amp;issues=write" target="_blank" rel="noopener">Abrir a página da chave</a>. Abre o GitHub, já preenchido.</li>
+        <li>Lá, em <b>Repository access</b>, toque em <b>Only select repositories</b>.</li>
+        <li>Toque em <b>Select repositories</b> e marque <b>alderyn-notas</b>.</li>
+        <li>Em <b>Permissions</b>, confira: <b>Issues</b> com <b>Read and write</b>. Já vem assim.</li>
+        <li>Desça até o fim e aperte o botão verde <b>Generate token</b>. Se aparecer uma janela, aperte o botão verde de novo.</li>
+        <li>Copie o código que aparece. Ele começa com <b>github_pat_</b>.</li>
+        <li>Volte aqui, cole na caixa e aperte <b>Guardar a chave</b>.</li>
+      </ol>
+      <input type="text" id="chave-campo" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="A chave" placeholder="Cole a chave aqui">
+      <p><button type="button" class="op ativo" id="chave-guardar">Guardar a chave</button></p>
+      <p id="chave-msg" role="status"></p>
+    </div>
   </div>
-  <div class="votar" data-voto="Rodada 4, o elixir"><span class="q">Ficou bom pro jogo?</span>
-    <button class="voto" data-valor="sim">Sim</button><button class="voto" data-valor="quase">Quase</button><button class="voto" data-valor="não">Não</button>
+  <div class="bloco"><h3>Como cada desenho foi feito</h3>
+    <div id="filme-tranca"><p>🔒 Abre depois dos 5 votos, porque mostra quantas olhadas cada letra levou.</p></div>
+    <div id="filme" hidden>
+      <p class="olhe">Cada quadro é uma olhada: o desenho como estava e o que o Claude viu de errado.</p>
+      <div class="chips" id="filme-chips"></div>
+      <canvas class="px" id="filme-cv"></canvas>
+      <input type="range" id="filme-sl" min="1" max="2" value="1" aria-label="Qual olhada">
+      <div class="controles"><button type="button" class="op" id="filme-ant">◀</button><button type="button" class="op" id="filme-tocar">▶ Tocar</button><button type="button" class="op" id="filme-prox">▶</button><b id="filme-n"></b></div>
+      <p id="filme-nota" class="grande"></p>
+    </div>
   </div>
-  <input class="coment" data-coment="Rodada 4, o elixir" placeholder="Se for quase: o que mudar?">
+  <div class="bloco"><h3>Quanto cada jeito custou</h3>
+    <p class="olhe">A média por desenho. O C fez só a pedra.</p>
+    <p class="q">Olhadas</p>
+    <div class="barra"><span>A</span><i style="width:13.6%"></i><b>8</b></div>
+    <div class="barra"><span>B</span><i style="width:22%"></i><b>13</b></div>
+    <div class="barra"><span>C</span><i style="width:100%"></i><b>59</b></div>
+    <p class="q">Contexto gasto (mil tokens)</p>
+    <div class="barra"><span>A</span><i style="width:40.6%"></i><b>13</b></div>
+    <div class="barra"><span>B</span><i style="width:43.8%"></i><b>14</b></div>
+    <div class="barra"><span>C</span><i style="width:100%"></i><b>32</b></div>
+    <p class="q">Minutos</p>
+    <div class="barra"><span>A</span><i style="width:40%"></i><b>2</b></div>
+    <div class="barra"><span>B</span><i style="width:40%"></i><b>2</b></div>
+    <div class="barra"><span>C</span><i style="width:100%"></i><b>5</b></div>
+    <p class="olhe">O contexto é a memória da conversa do Claude. Ele pesa mais que o tempo.</p>
+  </div>
+  <details class="bloco"><summary>A leitura do T7 (abra só depois do voto)</summary>
+    <ul>
+      <li><b>Pedra X:</b> o veio aceso desce em diagonal, como uma rachadura de fogo. É a mais viva, mas no tamanho real pode parecer um raio.</li>
+      <li><b>Pedra Y:</b> a leitura mais limpa. A faísca em cruz diz "carregada" na hora.</li>
+      <li><b>Pedra Z:</b> a mais fina, com a ponta de 1 pixel. A ponta de cima clara parece um pouco um chapéu.</li>
+      <li><b>Espada X:</b> lâmina fina, o entalhe aceso inteiro. A mais limpa no tamanho real.</li>
+      <li><b>Espada Y:</b> lâmina larga, o entalhe em traços como runa. Mais peso.</li>
+      <li><b>Loba X:</b> máscara branca grande, cara de husky. Lê bem de longe, mas assusta menos.</li>
+      <li><b>Loba Y:</b> o focinho cinza e o branco só na boca. Mais cara de loba.</li>
+      <li><b>Serpe:</b> fofa e legível. O corpo mexe pouco; quase só a brasa chama a atenção.</li>
+      <li><b>Em todos:</b> o contorno preto some no fundo escuro do jogo. Fica pro próximo teste.</li>
+    </ul>
+    <p>O voto do T7: pedra Y, espada Y, loba Y.</p>
+  </details>
+  <div class="bloco"><h3>O que vem depois</h3>
+    <ol>
+      <li>Contar qual jeito fez qual letra, com o seu voto.</li>
+      <li>Resolver o contorno que some no fundo escuro.</li>
+      <li>Testar num boneco de mapa de verdade, andando, ao lado da arte que o jogo já tem.</li>
+    </ol>
+  </div>
+  <details class="bloco"><summary>Copiar o voto (só se precisar)</summary>
+    <p class="olhe">Se o voto não chegar sozinho: copie e cole no terminal do T7.</p>
+    <textarea id="resumo" rows="8" readonly></textarea>
+    <p><button type="button" class="op" id="copiar">Copiar meu voto</button><span id="copiado"></span></p>
+  </details>
 </section>
 
-<section class="rodada" id="conta">
-  <h2>Quanto cada jeito custou</h2>
-  <p>A média por desenho. O tempo foi pouco em todos; o que pesa é o contexto (a memória da conversa do Claude).</p>
-  <table>
-    <tr><th>Jeito</th><th>Olhadas</th><th>Contexto gasto</th><th>Tempo</th></tr>
-    <tr><td>A, por etapa</td><td>8</td><td>~13 mil tokens</td><td>1 a 3 min</td></tr>
-    <tr><td>B, por pincelada</td><td>13</td><td>~14 mil tokens</td><td>2 min</td></tr>
-    <tr><td>C, pixel a pixel</td><td>59</td><td>~32 mil tokens</td><td>5 min</td></tr>
-  </table>
-</section>
-
-<details>
-  <summary>A leitura do T7 (abra só depois do voto)</summary>
-  <ul>
-    <li><b>Pedra X:</b> o veio aceso desce em diagonal, como uma rachadura de fogo. É a mais viva, mas no tamanho real pode parecer um raio.</li>
-    <li><b>Pedra Y:</b> a leitura mais limpa. A faísca em cruz diz "carregada" na hora.</li>
-    <li><b>Pedra Z:</b> a mais fina, com a ponta de 1 pixel. A ponta de cima clara parece um pouco um chapéu.</li>
-    <li><b>Espada X:</b> lâmina fina, o entalhe aceso inteiro. A mais limpa no tamanho real.</li>
-    <li><b>Espada Y:</b> lâmina larga, o entalhe em traços como runa. Mais peso.</li>
-    <li><b>Loba X:</b> máscara branca grande, cara de husky. Lê bem de longe, mas assusta menos.</li>
-    <li><b>Loba Y:</b> o focinho cinza e o branco só na boca. Mais cara de loba.</li>
-    <li><b>Serpe:</b> fofa e legível. O corpo mexe pouco; quase só a brasa chama a atenção.</li>
-    <li><b>Em todos:</b> o contorno preto some no fundo escuro do jogo. Fica pro próximo teste.</li>
-  </ul>
-  <p>O voto do T7: pedra Y, espada Y, loba Y.</p>
-</details>
-
-<div class="caixa">
-  <b>O que vem depois</b>
-  <ol>
-    <li>Contar qual jeito fez qual letra, com o seu voto.</li>
-    <li>Resolver o contorno que some no fundo escuro.</li>
-    <li>Testar num boneco de mapa de verdade, andando, ao lado da arte que o jogo já tem.</li>
-  </ol>
-</div>
-
-<section class="rodada" id="fim">
-  <h2>Mandar o voto</h2>
-  <p>1. Aperte o botão. 2. Cole no terminal do T7 (Ctrl+V). 3. Aperte Enter.</p>
-  <textarea id="resumo" rows="7" readonly></textarea>
-  <p><button class="op ativo" id="copiar">Copiar meu voto</button><span id="copiado"></span></p>
-</section>
 </main>
+
+<nav class="passos-nav">
+  <button type="button" class="op" id="ant">◀ Anterior</button>
+  <span id="tela-txt"></span>
+  <button type="button" class="op ativo" id="prox">Próxima ▶</button>
+</nav>
 
 <script>
 (function () {
-  var cfg = { zoom: 'caber', fundo: '#14161c', grade: false };
-  var imgs = {};
-  function carregar(src, fim) {
-    if (imgs[src] && imgs[src].complete) { fim(imgs[src]); return; }
-    var im = imgs[src] || new Image();
-    imgs[src] = im;
-    im.addEventListener('load', function () { fim(im); });
-    if (!im.src) im.src = src;
+  'use strict';
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var M = 'midia/atelie/';
+  var API = 'https://api.github.com/repos/LuisGabriel102/alderyn-notas';
+  var SRC = { r1_x: 'r1_x.png', r1_y: 'r1_y.png', r1_z: 'r1_z.png', r2_espada_x: 'r2_espada_x.png', r2_espada_y: 'r2_espada_y.png',
+              r2_loba_x: 'r2_loba_x.png', r2_loba_y: 'r2_loba_y.png', r3: 'r3_q1.png', r4: 'r4.png' };
+  var NOME = { r1_x: 'Pedra X', r1_y: 'Pedra Y', r1_z: 'Pedra Z', r2_espada_x: 'Espada X', r2_espada_y: 'Espada Y',
+               r2_loba_x: 'Loba X', r2_loba_y: 'Loba Y', r3: 'Serpe', r4: 'Elixir' };
+  var TAM = function (id) { return id.indexOf('r1') === 0 ? 16 : id === 'r3' ? 48 : 32; };
+  var RODADAS = [
+    { r: 'r1', nome: 'Rodada 1, a pedra', ids: ['r1_x', 'r1_y', 'r1_z'], letras: ['X', 'Y', 'Z'], jogo: 'jogo_pedra', tipo: 'letra' },
+    { r: 'r2e', nome: 'Rodada 2, a espada', ids: ['r2_espada_x', 'r2_espada_y'], letras: ['X', 'Y'], jogo: 'jogo_espada', tipo: 'letra' },
+    { r: 'r2l', nome: 'Rodada 2, a loba', ids: ['r2_loba_x', 'r2_loba_y'], letras: ['X', 'Y'], jogo: null, tipo: 'letra' },
+    { r: 'r3', nome: 'Rodada 3, a serpe', ids: ['r3'], letras: [''], jogo: null, tipo: 'sqn' },
+    { r: 'r4', nome: 'Rodada 4, o elixir', ids: ['r4'], letras: [''], jogo: 'jogo_elixir', tipo: 'sqn' }
+  ];
+  var QUADROS = ['r3_q1.png', 'r3_q2.png', 'r3_q3.png', 'r3_q4.png'].map(function (s) { return M + s; });
+  var TEMPOS = [400, 220, 400, 220];
+  var NOTA_TXT = ['', 'não serve', 'longe', 'perto', 'quase pronto', 'já serve'];
+  var K_VOTO = 'atelie_t7_v2', K_ISSUE = 'atelie_t7_issue', K_PEND = 'atelie_t7_pendente', K_AJ = 'atelie_t7_ajustes',
+      K_TELA = 'atelie_t7_tela', K_CHAVE = 'vitrine_notas_chave';
+
+  // ---- o que fica guardado neste aparelho
+  function ler(k, pad) { try { var v = localStorage.getItem(k); return v == null ? pad : JSON.parse(v); } catch (e) { return pad; } }
+  function por(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* sem espaco: segue so na memoria */ } }
+  var V = ler(K_VOTO, null) || {};
+  ['escolha', 'coment', 'notas', 'marcas', 'teste'].forEach(function (c) { V[c] = V[c] || {}; });
+  var velho = ler('atelie_t7_voto', null);   // o voto da primeira versao da pagina
+  if (velho && !Object.keys(V.escolha).length) {
+    var mapa = { 'Rodada 1, a pedra': 'r1', 'Rodada 2, a espada': 'r2e', 'Rodada 2, a loba': 'r2l', 'Rodada 3, a serpe': 'r3', 'Rodada 4, o elixir': 'r4' };
+    Object.keys(velho).forEach(function (n) { var r = mapa[n]; if (r && velho[n]) { if (velho[n].valor) V.escolha[r] = velho[n].valor; if (velho[n].coment) V.coment[r] = velho[n].coment; } });
   }
-  function escala(cv, im) {
-    if (cv.classList.contains('pequeno')) return cfg.zoom === 'caber' ? 3 : Math.max(1, Math.min(cfg.zoom, 4));
-    if (cfg.zoom === 'caber') return Math.max(1, Math.floor(240 / Math.max(im.width, im.height)));
-    return cfg.zoom;
+  var cfg = Object.assign({ zoom: 'caber', fundo: '#14161c', grade: false }, ler(K_AJ, {}));
+
+  // ---- imagens
+  var IMG = {};
+  function img(src) {
+    if (!IMG[src]) IMG[src] = new Promise(function (ok, erro) { var i = new Image(); i.onload = function () { ok(i); }; i.onerror = erro; i.src = src; });
+    return IMG[src];
   }
-  function desenhar(cv, im) {
-    var k = escala(cv, im), w = im.width * k, h = im.height * k;
-    cv.width = w; cv.height = h; cv.style.width = w + 'px'; cv.style.height = h + 'px';
-    var c = cv.getContext('2d');
-    c.imageSmoothingEnabled = false;
+  var CENA = null, FILME = null;
+  function cenaInfo() { if (!CENA) CENA = fetch(M + 'cena.json').then(function (r) { return r.json(); }); return CENA; }
+  function filmeInfo() { if (!FILME) FILME = fetch(M + 'filme.json').then(function (r) { return r.json(); }); return FILME; }
+  function dpr() { return window.devicePixelRatio || 1; }
+  function tam(cv, w, h) { var d = dpr(); cv.width = Math.max(1, Math.round(w * d)); cv.height = Math.max(1, Math.round(h * d)); cv.style.width = w + 'px'; cv.style.height = h + 'px'; }
+  function fundo(c, w, h, t) {
     if (cfg.fundo === 'xadrez') {
-      var t = Math.max(4, k * 2);
-      for (var y = 0; y < h; y += t) for (var x = 0; x < w; x += t) {
-        c.fillStyle = ((x / t + y / t) % 2) ? '#3c3c42' : '#2a2a2f'; c.fillRect(x, y, t, t);
-      }
+      t = Math.max(6, Math.round(t * 2));
+      for (var y = 0; y < h; y += t) for (var x = 0; x < w; x += t) { c.fillStyle = ((x / t + y / t) % 2) ? '#3c3c42' : '#2a2a2f'; c.fillRect(x, y, t, t); }
     } else { c.fillStyle = cfg.fundo; c.fillRect(0, 0, w, h); }
+  }
+  function desenharPx(cv, im, k, extra) {
+    var L = im.width, A = im.height, d = dpr(), kk = k * d;
+    tam(cv, L * k, A * k);
+    var c = cv.getContext('2d'), w = cv.width, h = cv.height;
+    c.imageSmoothingEnabled = false;
+    fundo(c, w, h, kk);
     c.drawImage(im, 0, 0, w, h);
-    if (cfg.grade && k >= 4) {
-      c.fillStyle = 'rgba(128,128,128,0.35)';
-      for (var i = 0; i <= im.width; i++) c.fillRect(i * k, 0, 1, h);
-      for (var j = 0; j <= im.height; j++) c.fillRect(0, j * k, w, 1);
+    if (cfg.grade && k >= 3) {
+      c.fillStyle = 'rgba(128,128,128,0.4)';
+      for (var i = 0; i <= L; i++) c.fillRect(Math.min(w - 1, Math.round(i * kk)), 0, 1, h);
+      for (var j = 0; j <= A; j++) c.fillRect(0, Math.min(h - 1, Math.round(j * kk)), w, 1);
+    }
+    if (extra) extra(c, kk);
+  }
+  var LADO = '(min-width: 700px), (orientation: landscape)';
+  function escala(el, L, A, n) {
+    if (cfg.zoom !== 'caber') return +cfg.zoom;
+    var lado = matchMedia(LADO).matches, tr = el.closest('.trilho');
+    var larg = (tr || el.closest('.bloco') || document.body).clientWidth;
+    if (tr) larg = lado ? (larg - 14 * (n - 1)) / n - 28 : (n > 1 ? larg * 0.86 : larg) - 28;
+    else larg -= 30;
+    var alt = window.innerHeight * (lado ? 0.5 : 0.45);
+    return Math.max(1, Math.floor(Math.min(larg, alt, 384) / Math.max(L, A)));
+  }
+  // o tamanho do jogo nesta tela: a tela do jogo (1280x720) em tela cheia, com o aparelho deitado
+  function kJogo() {
+    var a = screen.width || innerWidth, b = screen.height || innerHeight;
+    return Math.min(Math.max(a, b) / 1280, Math.min(a, b) / 720);
+  }
+  function tremer() { try { if (navigator.vibrate) navigator.vibrate(20); } catch (e) { /* sem vibrar */ } }
+  function hora() { return new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); }
+
+  // ---- as rodadas
+  function cartaoHtml(R, id, i) {
+    return '<div class="cartao" data-id="' + id + '">' + (R.letras[i] ? '<div class="letra">' + R.letras[i] + '</div>' : '') +
+      '<canvas class="px"></canvas>' +
+      '<button type="button" class="op marcar">📍 Marcar um pixel</button><ol class="marcas"></ol>' +
+      '<div class="notas5" role="group" aria-label="Nota de 1 a 5"><span class="q">Serve pro jogo?</span>' +
+      [1, 2, 3, 4, 5].map(function (n) { return '<button type="button" class="est" data-n="' + n + '" aria-label="Nota ' + n + '">★</button>'; }).join('') +
+      '<span class="est-txt"></span></div></div>';
+  }
+  function fig(src, rot, px) { return '<figure><img src="' + src + '" alt="" width="' + px + '" height="' + px + '"><figcaption>' + esc(rot) + '</figcaption></figure>'; }
+  function montar() {
+    RODADAS.forEach(function (R) {
+      var sec = $('[data-tela="' + R.r + '"]');
+      $('.trilho', sec).innerHTML = R.ids.map(function (id, i) { return cartaoHtml(R, id, i); }).join('');
+      var pts = $('.pontos', sec);
+      if (pts) pts.innerHTML = R.letras.map(function (l, i) { return '<button type="button" class="ponto' + (i ? '' : ' vendo') + '" data-i="' + i + '">' + l + '</button>'; }).join('');
+      var fila = $('.fila-jogo', sec);
+      if (fila) fila.innerHTML = (R.r === 'r3' ? QUADROS.map(function (s, i) { return fig(s, 'quadro ' + (i + 1), 96); })
+        : R.ids.map(function (id, i) { return fig(M + SRC[id], R.letras[i] || NOME[id], TAM(id) * 2); })).join('') + (R.jogo ? fig(M + R.jogo + '.png', 'do jogo', 64) : '');
+      var vt = $('.votar', sec), ops = R.tipo === 'letra' ? R.letras.map(function (l) { return [l, l]; }) : [['sim', 'Sim'], ['quase', 'Quase'], ['não', 'Não']];
+      vt.dataset.r = R.r;
+      vt.innerHTML = '<p class="q">' + (R.tipo === 'letra' ? 'A melhor pro jogo:' : 'Ficou bom pro jogo?') + '</p><div class="ops">' +
+        ops.map(function (o) { return '<button type="button" class="voto' + (V.escolha[R.r] === o[0] ? ' ativo' : '') + '" data-v="' + esc(o[0]) + '">' + esc(o[1]) + '</button>'; }).join('') +
+        '</div><input class="coment" data-r="' + R.r + '" placeholder="' + (R.tipo === 'letra' ? 'O que você mudaria? (pode deixar vazio)' : 'Se for quase: o que mudar?') + '" value="' + esc(V.coment[R.r] || '') + '">';
+      $$('.cartao', sec).forEach(listaMarcas);
+      var tr = $('.trilho', sec);
+      tr.addEventListener('scroll', function () {
+        var cs = $$('.cartao', tr); if (cs.length < 2) return;
+        var meio = tr.scrollLeft + tr.clientWidth / 2, qual = 0, melhor = 1e9;
+        cs.forEach(function (c, j) { var dd = Math.abs(c.offsetLeft + c.offsetWidth / 2 - meio); if (dd < melhor) { melhor = dd; qual = j; } });
+        $$('.ponto', sec).forEach(function (p, j) { p.classList.toggle('vendo', j === qual); });
+      }, { passive: true });
+    });
+  }
+  function marcasNoCanvas(id) {
+    return function (c, kk) {
+      (V.marcas[id] || []).forEach(function (m, i) {
+        var lw = Math.max(2, Math.round(kk / 6)), pad = Math.max(lw, kk * 0.5), fs = Math.max(13, Math.round(kk * 0.9));
+        c.lineWidth = lw; c.strokeStyle = '#4ee6ff'; c.fillStyle = '#4ee6ff';
+        c.strokeRect(m.x * kk - pad, m.y * kk - pad, kk + 2 * pad, kk + 2 * pad);
+        c.font = 'bold ' + fs + 'px sans-serif';
+        c.fillText(String(i + 1), m.x * kk + kk + pad + 2, m.y * kk - pad + fs * 0.8);
+      });
+    };
+  }
+  function listaMarcas(card) {
+    var id = card.dataset.id, ms = V.marcas[id] || [];
+    $('.marcas', card).innerHTML = ms.map(function (m, i) {
+      return '<li><div class="linha-m"><input class="marca-txt" data-i="' + i + '" placeholder="Pixel (' + m.x + ', ' + m.y + '): o que tem aqui?" value="' + esc(m.t || '') + '">' +
+        '<button type="button" class="op marca-tirar" data-i="' + i + '" aria-label="Tirar a marca">✕</button></div></li>';
+    }).join('');
+  }
+  function pintarEstrelas(card) {
+    var n = V.notas[card.dataset.id] || 0;
+    $$('.est', card).forEach(function (b, i) { b.classList.toggle('cheia', i < n); });
+    $('.est-txt', card).textContent = n ? n + ': ' + NOTA_TXT[n] : '';
+  }
+  function desenharCartao(card, n) {
+    var id = card.dataset.id;
+    return img(M + SRC[id]).then(function (im) {
+      var cv = $('canvas', card);
+      desenharPx(cv, im, escala(cv, im.width, im.height, n), marcasNoCanvas(id));
+      pintarEstrelas(card);
+    });
+  }
+  function marcar(card, cv, e) {
+    var id = card.dataset.id;
+    img(M + SRC[id]).then(function (im) {
+      var r = cv.getBoundingClientRect();
+      var x = Math.floor((e.clientX - r.left) / r.width * im.width), y = Math.floor((e.clientY - r.top) / r.height * im.height);
+      if (x < 0 || y < 0 || x >= im.width || y >= im.height) return;
+      (V.marcas[id] = V.marcas[id] || []).push({ x: x, y: y, t: '' });
+      fimMarcar();
+      listaMarcas(card); desenharCartao(card, card.parentNode.children.length); tremer(); mudou();
+      var ins = $$('.marca-txt', card); if (ins.length) ins[ins.length - 1].focus();
+    });
+  }
+  function fimMarcar() { $$('.cartao.marcando').forEach(function (c) { c.classList.remove('marcando'); $('.marcar', c).textContent = '📍 Marcar um pixel'; }); }
+
+  // ---- no jogo (a janela de itens e o mapa), do tamanho do jogo nesta tela
+  function desenharCena(cv, tipo) {
+    if (!cv) return;
+    var k = kJogo(), d = dpr();
+    if (tipo === 'janela') {
+      img(M + 'cena_janela.png').then(function (im) {
+        tam(cv, im.width * k, im.height * k);
+        var c = cv.getContext('2d'); c.imageSmoothingEnabled = true; c.drawImage(im, 0, 0, cv.width, cv.height);
+      });
+    } else {
+      Promise.all([cenaInfo(), img(M + 'cena_mapa.jpg'), img(QUADROS[anim.q])]).then(function (a) {
+        var C = a[0], mp = a[1], q = a[2], s = k / C.mapa_escala;
+        tam(cv, mp.width * s, mp.height * s);
+        var c = cv.getContext('2d'); c.imageSmoothingEnabled = true;
+        c.drawImage(mp, 0, 0, cv.width, cv.height);
+        c.drawImage(q, C.serpe_x * k * d, C.serpe_y * k * d, 48 * k * d, 48 * k * d);
+      });
     }
   }
-  function redesenhar() {
-    document.querySelectorAll('canvas.px[data-src]').forEach(function (cv) {
-      carregar(cv.dataset.src, function (im) { desenhar(cv, im); });
+
+  // ---- piscar entre as letras
+  var piscarT = 0;
+  function pararPiscar() { clearInterval(piscarT); piscarT = 0; $$('.piscar-bt').forEach(function (b) { b.textContent = '▶ Piscar'; }); $$('.piscar-area').forEach(function (a) { a.hidden = true; }); }
+  function piscar(sec) {
+    if (piscarT) { pararPiscar(); return; }
+    var R = RODADAS.filter(function (x) { return x.r === sec.dataset.tela; })[0];
+    var area = $('.piscar-area', sec), cv = $('.piscar-cv', sec), le = $('.piscar-letra', sec);
+    area.hidden = false; $('.piscar-bt', sec).textContent = '■ Parar';
+    Promise.all(R.ids.map(function (id) { return img(M + SRC[id]); })).then(function (ims) {
+      var i = 0;
+      var passo = function () { desenharPx(cv, ims[i], escala(cv, ims[i].width, ims[i].height, 1)); le.textContent = R.letras[i]; i = (i + 1) % ims.length; };
+      passo(); piscarT = setInterval(passo, 700);
     });
-    mostrarQuadro();
   }
-  document.querySelectorAll('.real[data-src]').forEach(function (div) { reais(div, div.dataset.src); });
-  function reais(div, src) {
-    div.innerHTML = '';
-    carregar(src, function (im) {
-      [1, 2, 3].forEach(function (k) {
-        var box = document.createElement('div');
-        var e = document.createElement('img');
-        e.src = src; e.width = im.width * k; e.height = im.height * k;
-        var r = document.createElement('div'); r.className = 'rot2'; r.textContent = k === 1 ? 'real' : k + 'x';
-        box.appendChild(e); box.appendChild(r); div.appendChild(box);
+
+  // ---- a respiracao da serpe
+  var anim = { q: 0, tocando: true, vel: 1, modo: 'normal', t: 0 };
+  var MEXE = null;
+  function mexe(ims) {
+    if (MEXE) return MEXE;
+    try {
+      var t = document.createElement('canvas'); t.width = 48; t.height = 48;
+      var c = t.getContext('2d');
+      var ds = ims.map(function (im) { c.clearRect(0, 0, 48, 48); c.drawImage(im, 0, 0); return c.getImageData(0, 0, 48, 48).data; });
+      var out = [];
+      for (var p = 0; p < 48 * 48; p++) {
+        var dif = false;
+        for (var f = 1; f < 4 && !dif; f++) for (var b = 0; b < 4; b++) if (ds[f][p * 4 + b] !== ds[0][p * 4 + b]) { dif = true; break; }
+        if (dif) out.push([p % 48, Math.floor(p / 48)]);
+      }
+      MEXE = out;
+    } catch (e) { MEXE = []; }
+    return MEXE;
+  }
+  function desenharAnim() {
+    Promise.all(QUADROS.map(img)).then(function (ims) {
+      var cv = $('#anim'), k = escala(cv, 48, 48, 1);
+      if (anim.modo === 'normal') desenharPx(cv, ims[anim.q], k);
+      else if (anim.modo === 'sobre') desenharPx(cv, ims[0], k, function (c) { c.globalAlpha = 0.4; for (var i = 1; i < 4; i++) c.drawImage(ims[i], 0, 0, c.canvas.width, c.canvas.height); c.globalAlpha = 1; });
+      else {
+        var m = mexe(ims);
+        desenharPx(cv, ims[0], k, function (c, kk) {
+          c.fillStyle = 'rgba(20,22,28,0.55)'; c.fillRect(0, 0, c.canvas.width, c.canvas.height);
+          c.fillStyle = '#4ee6ff'; m.forEach(function (p) { c.fillRect(Math.floor(p[0] * kk), Math.floor(p[1] * kk), Math.ceil(kk), Math.ceil(kk)); });
+        });
+      }
+      $('#qual').textContent = anim.modo === 'normal' ? 'quadro ' + (anim.q + 1) + ' de 4' : anim.modo === 'sobre' ? 'os 4 quadros, um em cima do outro' : 'em azul: os pixels que mudam';
+      desenharCena($('[data-tela="r3"] canvas.cena'), 'mapa');
+    });
+  }
+  function seguirAnim() {
+    clearTimeout(anim.t);
+    if (!anim.tocando || anim.modo !== 'normal' || TELAS[atual] !== 'r3') return;
+    anim.t = setTimeout(function () { anim.q = (anim.q + 1) % 4; desenharAnim(); seguirAnim(); }, TEMPOS[anim.q] * anim.vel);
+  }
+  function pausarAnim() { anim.tocando = false; $('#tocar').textContent = '▶ Tocar'; clearTimeout(anim.t); }
+
+  // ---- o teste de 1 segundo
+  var teste = { ordem: [], i: 0, t: 0 };
+  function testeInicio() {
+    var n = Object.keys(V.teste).length;
+    $('#teste-box').innerHTML = (n ? '<p>Você já fez o teste (' + n + ' de 9).</p>' : '') +
+      '<div class="ops"><button type="button" class="op ativo grande" id="teste-comecar">' + (n ? 'Fazer de novo' : 'Começar o teste') + '</button>' +
+      '<button type="button" class="op" data-ir="r1">Pular ▶</button></div>';
+  }
+  function testeComecar() {
+    var o = Object.keys(SRC);
+    for (var i = o.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = o[i]; o[i] = o[j]; o[j] = t; }
+    teste.ordem = o; teste.i = 0; testePasso();
+  }
+  function testePasso() {
+    var box = $('#teste-box');
+    if (teste.i >= teste.ordem.length) {
+      box.innerHTML = '<p class="grande">Pronto! ✅ As respostas ficaram guardadas.</p><button type="button" class="op ativo" data-ir="r1">Ir pra rodada 1 ▶</button>';
+      return;
+    }
+    box.innerHTML = '<p>' + (teste.i + 1) + ' de ' + teste.ordem.length + '</p><div class="teste-palco"><button type="button" class="op ativo grande" id="teste-ver">Toque pra ver (1 segundo)</button></div>';
+  }
+  function testeVer() {
+    var id = teste.ordem[teste.i], palco = $('.teste-palco');
+    palco.innerHTML = '<p class="olhe">…</p>';
+    img(M + SRC[id]).then(function (im) {
+      teste.t = setTimeout(function () {
+        palco.innerHTML = '<canvas></canvas>';
+        var cv = $('canvas', palco), k = kJogo();
+        tam(cv, im.width * k, im.height * k);
+        var c = cv.getContext('2d'); c.imageSmoothingEnabled = true; c.drawImage(im, 0, 0, cv.width, cv.height);
+        teste.t = setTimeout(function () {
+          palco.innerHTML = '<p class="q">O que você viu?</p><input id="teste-resp" autocomplete="off" placeholder="Com as suas palavras">' +
+            '<div class="ops"><button type="button" class="op ativo" id="teste-prox">Próximo ▶</button><button type="button" class="op" id="teste-nada">Não deu pra ver</button></div>';
+          $('#teste-resp').focus();
+        }, 1000);
+      }, 400);
+    });
+  }
+  function testeResp(txt) { V.teste[teste.ordem[teste.i]] = txt; teste.i++; tremer(); mudou(); testePasso(); }
+
+  // ---- o filme de cada desenho
+  var filme = { id: 'r1_x', i: 0, t: 0 };
+  function desenharFilme() {
+    Promise.all([filmeInfo(), img(M + 'filme_' + filme.id + '.png')]).then(function (a) {
+      var d = a[0][filme.id], tira = a[1];
+      var t = document.createElement('canvas'); t.width = d.l; t.height = d.a;
+      t.getContext('2d').drawImage(tira, filme.i * d.l, 0, d.l, d.a, 0, 0, d.l, d.a);
+      var cv = $('#filme-cv'); desenharPx(cv, t, escala(cv, d.l, d.a, 1));
+      var nota = d.notas[filme.i] || '';
+      $('#filme-n').textContent = nota.indexOf('O fim') === 0 ? 'O desenho final' : 'Olhada ' + (filme.i + 1) + ' de ' + d.n;
+      $('#filme-nota').textContent = nota || '(sem nota nesta olhada)';
+      var sl = $('#filme-sl'); sl.max = d.n; sl.value = filme.i + 1;
+      $$('#filme-chips .op').forEach(function (b) { b.classList.toggle('ativo', b.dataset.f === filme.id); });
+    });
+  }
+  function pararFilme() { clearInterval(filme.t); filme.t = 0; $('#filme-tocar').textContent = '▶ Tocar'; }
+  function passoFilme(dd) {
+    filmeInfo().then(function (F) { var n = F[filme.id].n; filme.i = Math.max(0, Math.min(n - 1, filme.i + dd)); desenharFilme(); if (filme.t && filme.i === n - 1) pararFilme(); });
+  }
+
+  // ---- o voto: guardado aqui e gravado sozinho no projeto das notas (a mesma chave da vitrine)
+  function faltam() { return RODADAS.filter(function (R) { return !V.escolha[R.r]; }); }
+  function resumo() {
+    var L = ['O voto do Ateliê (T7):'];
+    RODADAS.forEach(function (R) {
+      L.push('- ' + R.nome + ': ' + (V.escolha[R.r] || '(sem voto)') + (V.coment[R.r] ? ' (' + V.coment[R.r] + ')' : ''));
+      R.ids.forEach(function (id) {
+        var n = V.notas[id], ms = V.marcas[id] || [];
+        if (n || ms.length) L.push('  - ' + NOME[id] + ': ' + (n ? 'nota ' + n + ' de 5' : 'sem nota') +
+          ms.map(function (m) { return '; pixel (' + m.x + ', ' + m.y + ')' + (m.t ? ' ' + m.t : ''); }).join(''));
       });
     });
+    var t = Object.keys(V.teste);
+    if (t.length) { L.push('- O teste de 1 segundo:'); t.forEach(function (id) { L.push('  - ' + NOME[id] + ': ' + (V.teste[id] || '(nada)')); }); }
+    return L.join('\n');
   }
-  // a barra
-  document.querySelectorAll('.barra button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var g = b.parentNode;
-      g.querySelectorAll('button').forEach(function (o) { o.classList.remove('ativo'); });
-      b.classList.add('ativo');
+  function atualizarProgresso() {
+    var f = faltam(), n = RODADAS.length - f.length;
+    $('#prog-txt').textContent = 'Votos: ' + n + ' de ' + RODADAS.length;
+    $('#prog-i').style.width = (n * 100 / RODADAS.length) + '%';
+    $('#faltam').innerHTML = f.length ? '<p class="grande">Faltam ' + f.length + ':</p><div class="ops">' +
+      f.map(function (R) { return '<button type="button" class="op" data-ir="' + R.r + '">' + esc(R.nome) + ' ▶</button>'; }).join('') + '</div>'
+      : '<p class="grande">✅ Os 5 votos estão dados. Obrigado!</p>';
+    $('#filme-tranca').hidden = !f.length; $('#filme').hidden = !!f.length;
+    $('#resumo').value = resumo();
+  }
+  function chave() { return ler(K_CHAVE, ''); }
+  function estadoEnvio(txt, tipo) {
+    var e = $('#envio'); e.textContent = txt; e.dataset.tipo = tipo || '';
+    $('#nuvem').textContent = tipo === 'ok' ? '☁️ ✓' : tipo === 'erro' ? '☁️ !' : tipo === 'indo' ? '☁️ …' : tipo === 'espera' ? '☁️ ⏳' : '';
+  }
+  function mostrarChave(aviso) { $('#chave-box').hidden = false; $('#chave-aviso').textContent = aviso || ''; }
+  var envioT = 0, enviando = false, deNovo = false;
+  function agendar(ms) { clearTimeout(envioT); estadoEnvio('Guardando…', 'indo'); envioT = setTimeout(enviar, ms); }
+  function mudou() { por(K_VOTO, V); por(K_PEND, true); atualizarProgresso(); agendar(2000); }
+  function enviar() {
+    if (enviando) { deNovo = true; return; }
+    var k = chave();
+    if (!k) { estadoEnvio('Ficou neste aparelho. Falta a chave (só uma vez): os passos estão logo abaixo, na última tela.', 'espera'); mostrarChave(''); return; }
+    enviando = true;
+    var cab = { Authorization: 'Bearer ' + k, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' };
+    var corpo = { title: 'Ateliê T7: o voto', body: resumo() + '\n\n```json\n' + JSON.stringify(V) + '\n```' };
+    var num = +ler(K_ISSUE, 0);
+    var criar = function () { return fetch(API + '/issues', { method: 'POST', headers: cab, body: JSON.stringify(corpo) }); };
+    var p = num ? fetch(API + '/issues/' + num, { method: 'PATCH', headers: cab, body: JSON.stringify(Object.assign({ state: 'open' }, corpo)) })
+      .then(function (r) { return (r.status === 404 || r.status === 410) ? criar() : r; }) : criar();
+    p.then(function (r) {
+      if (r.ok) {
+        var fim = function () { por(K_PEND, false); estadoEnvio('Salvo ✓ às ' + hora() + '. Chegou no T7.', 'ok'); $('#chave-box').hidden = true; };
+        if (r.status === 201) return r.json().then(function (j) { if (j && j.number) por(K_ISSUE, j.number); fim(); }, fim);
+        return fim();
+      }
+      if (r.status === 401) { estadoEnvio('Ficou neste aparelho. A chave não serve mais: faça uma nova pelos passos logo abaixo.', 'erro'); mostrarChave('A chave deste aparelho não serve mais (errada ou fora do prazo). Faça uma nova pelo passo 1.'); return; }
+      if (r.status === 403 || r.status === 404) { estadoEnvio('Ficou neste aparelho. A chave não abre o projeto das notas.', 'erro'); mostrarChave('A chave não abre o projeto das notas. Faça uma nova pelo passo 1, marque alderyn-notas no passo 3 e confira o passo 4.'); return; }
+      estadoEnvio('Não deu agora (o GitHub respondeu ' + r.status + '). Ficou neste aparelho e vai sozinho depois.', 'espera');
+    }).catch(function () {
+      estadoEnvio('Sem internet agora. Ficou neste aparelho e vai sozinho depois.', 'espera');
+    }).then(function () { enviando = false; if (deNovo) { deNovo = false; agendar(500); } });
+  }
+  function guardarChave() {
+    var k = $('#chave-campo').value.trim(), msg = $('#chave-msg');
+    if (!/^(github_pat_|ghp_)\w{20,}$/.test(k)) { msg.textContent = 'A chave parece errada: ela começa com github_pat_. Copie de novo.'; return; }
+    msg.textContent = 'Conferindo a chave…';
+    fetch(API, { headers: { Authorization: 'Bearer ' + k, Accept: 'application/vnd.github+json' } }).then(function (r) {
+      if (r.status === 401) { msg.textContent = 'A chave parece errada ou venceu. Copie de novo ou faça uma nova pelo passo 1.'; return; }
+      if (r.status === 403 || r.status === 404) { msg.textContent = 'A chave não abre o projeto das notas. Faça uma nova pelo passo 1 e marque alderyn-notas no passo 3.'; return; }
+      if (!r.ok) { msg.textContent = 'Não deu agora (o GitHub respondeu ' + r.status + '). Tente de novo daqui a pouco.'; return; }
+      por(K_CHAVE, k); $('#chave-campo').value = ''; msg.textContent = 'Chave guardada ✓';
+      agendar(200);
+    }, function () { msg.textContent = 'Sem internet agora. Tente de novo daqui a pouco.'; });
+  }
+
+  // ---- as telas
+  var TELAS = $$('.tela').map(function (s) { return s.dataset.tela; });
+  var atual = 0;
+  function pararTudo() { pararPiscar(); clearTimeout(anim.t); pararFilme(); clearTimeout(teste.t); fimMarcar(); }
+  function irPara(nome) {
+    var i = TELAS.indexOf(nome); if (i < 0) i = 0;
+    pararTudo(); atual = i;
+    $$('.tela').forEach(function (s, j) { s.hidden = j !== i; });
+    $('#tela-txt').textContent = 'Tela ' + (i + 1) + ' de ' + TELAS.length;
+    $('#ant').disabled = i === 0; $('#prox').disabled = i === TELAS.length - 1;
+    try { history.replaceState(null, '', '#' + TELAS[i]); } catch (e) { /* sem endereco */ }
+    por(K_TELA, TELAS[i]);
+    window.scrollTo(0, 0);
+    if (TELAS[i] === 'teste' && !teste.ordem.length) testeInicio();
+    redesenhar();
+    if (TELAS[i] === 'r3') seguirAnim();
+  }
+  function redesenhar() {
+    var nome = TELAS[atual], sec = $('[data-tela="' + nome + '"]');
+    var R = RODADAS.filter(function (x) { return x.r === nome; })[0];
+    if (R) {
+      $$('.cartao', sec).forEach(function (c) { desenharCartao(c, R.ids.length); });
+      if (nome !== 'r3') desenharCena($('canvas.cena', sec), 'janela');
+    }
+    if (nome === 'r3') desenharAnim();
+    if (nome === 'fim') { atualizarProgresso(); if (!$('#filme').hidden) desenharFilme(); }
+  }
+
+  // ---- os toques
+  document.addEventListener('click', function (e) {
+    var t = e.target, b;
+    if ((b = t.closest('[data-ir]'))) { irPara(b.dataset.ir); return; }
+    if ((b = t.closest('.ponto'))) { var c0 = $$('.cartao', b.closest('section'))[+b.dataset.i]; if (c0) c0.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); return; }
+    if ((b = t.closest('.marcar'))) {
+      var card = b.closest('.cartao'), on = !card.classList.contains('marcando');
+      fimMarcar();
+      if (on) { card.classList.add('marcando'); b.textContent = '👆 Toque no pixel (ou aqui pra cancelar)'; }
+      return;
+    }
+    if ((b = t.closest('.cartao canvas.px'))) { var cc = b.closest('.cartao'); if (cc.classList.contains('marcando')) marcar(cc, b, e); return; }
+    if ((b = t.closest('.marca-tirar'))) {
+      var c1 = b.closest('.cartao'); V.marcas[c1.dataset.id].splice(+b.dataset.i, 1);
+      listaMarcas(c1); desenharCartao(c1, c1.parentNode.children.length); mudou(); return;
+    }
+    if ((b = t.closest('.est'))) { var c2 = b.closest('.cartao'); V.notas[c2.dataset.id] = +b.dataset.n; pintarEstrelas(c2); tremer(); mudou(); return; }
+    if ((b = t.closest('.voto'))) {
+      var vt = b.closest('.votar'); V.escolha[vt.dataset.r] = b.dataset.v;
+      $$('.voto', vt).forEach(function (o) { o.classList.toggle('ativo', o === b); }); tremer(); mudou(); return;
+    }
+    if ((b = t.closest('.piscar-bt'))) { piscar(b.closest('section')); return; }
+    if ((b = t.closest('#ajustes button'))) {
+      $$('button', b.parentNode).forEach(function (o) { o.classList.toggle('ativo', o === b); });
       if (b.dataset.zoom) cfg.zoom = b.dataset.zoom === 'caber' ? 'caber' : +b.dataset.zoom;
       if (b.dataset.fundo) cfg.fundo = b.dataset.fundo;
       if (b.dataset.grade) cfg.grade = b.dataset.grade === '1';
-      redesenhar();
-    });
-  });
-  // a animacao
-  var cvA = document.getElementById('anim');
-  var quadros = cvA.dataset.quadros.split(','), tempos = cvA.dataset.tempos.split(',').map(Number);
-  var q = 0, tocando = true, vel = 1, relogio = null;
-  function mostrarQuadro() {
-    carregar(quadros[q], function (im) { desenhar(cvA, im); });
-    document.getElementById('qual').textContent = 'quadro ' + (q + 1) + ' de ' + quadros.length;
-  }
-  function seguir() {
-    clearTimeout(relogio);
-    if (!tocando) return;
-    relogio = setTimeout(function () { q = (q + 1) % quadros.length; mostrarQuadro(); seguir(); }, tempos[q] * vel);
-  }
-  document.getElementById('tocar').addEventListener('click', function () {
-    tocando = !tocando; this.textContent = tocando ? 'Pausar' : 'Tocar'; seguir();
-  });
-  document.getElementById('voltar').addEventListener('click', function () {
-    tocando = false; document.getElementById('tocar').textContent = 'Tocar'; clearTimeout(relogio);
-    q = (q + quadros.length - 1) % quadros.length; mostrarQuadro();
-  });
-  document.getElementById('avancar').addEventListener('click', function () {
-    tocando = false; document.getElementById('tocar').textContent = 'Tocar'; clearTimeout(relogio);
-    q = (q + 1) % quadros.length; mostrarQuadro();
-  });
-  document.querySelectorAll('[data-vel]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      b.parentNode.querySelectorAll('button').forEach(function (o) { o.classList.remove('ativo'); });
-      b.classList.add('ativo'); vel = +b.dataset.vel; seguir();
-    });
-  });
-  // a animacao em tamanho real
-  (function () {
-    var div = document.getElementById('anim-real');
-    var ims = [1, 2, 3].map(function (k) {
-      var box = document.createElement('div'), e = document.createElement('img'), r = document.createElement('div');
-      r.className = 'rot2'; r.textContent = k === 1 ? 'real' : k + 'x';
-      box.appendChild(e); box.appendChild(r); div.appendChild(box);
-      return [e, k];
-    });
-    function atualizar() {
-      ims.forEach(function (p) { p[0].src = quadros[q]; p[0].width = 48 * p[1]; p[0].height = 48 * p[1]; });
+      por(K_AJ, cfg); redesenhar(); return;
     }
-    var velho = mostrarQuadro;
-    mostrarQuadro = function () { velho(); atualizar(); };
-  })();
-  // o voto
-  var CHAVE = 'atelie_t7_voto';
-  var voto = {};
-  try { voto = JSON.parse(localStorage.getItem(CHAVE) || '{}'); } catch (e) { voto = {}; }
-  function resumo() {
-    var linhas = ['Voto do Ateliê (T7):'];
-    document.querySelectorAll('.votar').forEach(function (v) {
-      var n = v.dataset.voto, it = voto[n] || {};
-      linhas.push('- ' + n + ': ' + (it.valor || '(sem voto)') + (it.coment ? ' (' + it.coment + ')' : ''));
-    });
-    document.getElementById('resumo').value = linhas.join('\n');
-    try { localStorage.setItem(CHAVE, JSON.stringify(voto)); } catch (e) {}
-  }
-  document.querySelectorAll('.votar').forEach(function (v) {
-    var n = v.dataset.voto;
-    v.querySelectorAll('button.voto').forEach(function (b) {
-      if (voto[n] && voto[n].valor === b.dataset.valor) b.classList.add('ativo');
-      b.addEventListener('click', function () {
-        v.querySelectorAll('button.voto').forEach(function (o) { o.classList.remove('ativo'); });
-        b.classList.add('ativo'); voto[n] = voto[n] || {}; voto[n].valor = b.dataset.valor; resumo();
-      });
-    });
+    if ((b = t.closest('[data-vel]'))) { $$('[data-vel]').forEach(function (o) { o.classList.toggle('ativo', o === b); }); anim.vel = +b.dataset.vel; seguirAnim(); return; }
+    if ((b = t.closest('[data-modo]'))) {
+      $$('[data-modo]').forEach(function (o) { o.classList.toggle('ativo', o === b); }); anim.modo = b.dataset.modo;
+      if (anim.modo !== 'normal') pausarAnim();
+      desenharAnim(); return;
+    }
+    if ((b = t.closest('#filme-chips .op'))) { pararFilme(); filme.id = b.dataset.f; filme.i = 0; desenharFilme(); return; }
+    switch (t.closest('button') && t.closest('button').id) {
+      case 'eng': var a = $('#ajustes'); a.hidden = !a.hidden; $('#eng').classList.toggle('ativo', !a.hidden); $('#eng').setAttribute('aria-expanded', String(!a.hidden)); break;
+      case 'ant': irPara(TELAS[atual - 1]); break;
+      case 'prox': irPara(TELAS[atual + 1]); break;
+      case 'tocar':
+        if (anim.modo !== 'normal') { anim.modo = 'normal'; $$('[data-modo]').forEach(function (o) { o.classList.toggle('ativo', o.dataset.modo === 'normal'); }); }
+        anim.tocando = !anim.tocando; $('#tocar').textContent = anim.tocando ? '❚❚ Pausar' : '▶ Tocar'; desenharAnim(); seguirAnim(); break;
+      case 'voltar': pausarAnim(); anim.q = (anim.q + 3) % 4; desenharAnim(); break;
+      case 'avancar': pausarAnim(); anim.q = (anim.q + 1) % 4; desenharAnim(); break;
+      case 'teste-comecar': testeComecar(); break;
+      case 'teste-ver': testeVer(); break;
+      case 'teste-prox': testeResp(($('#teste-resp').value || '').trim()); break;
+      case 'teste-nada': testeResp('não deu pra ver'); break;
+      case 'filme-ant': pararFilme(); passoFilme(-1); break;
+      case 'filme-prox': pararFilme(); passoFilme(1); break;
+      case 'filme-tocar':
+        if (filme.t) { pararFilme(); break; }
+        $('#filme-tocar').textContent = '❚❚ Pausar';
+        filmeInfo().then(function (F) { if (filme.i >= F[filme.id].n - 1) { filme.i = 0; desenharFilme(); } filme.t = setInterval(function () { passoFilme(1); }, 900); });
+        break;
+      case 'chave-guardar': guardarChave(); break;
+      case 'copiar':
+        var ta = $('#resumo'), ok = function () { $('#copiado').textContent = 'Copiado! Agora cole no terminal do T7.'; };
+        if (navigator.clipboard) navigator.clipboard.writeText(ta.value).then(ok, function () { ta.select(); document.execCommand('copy'); ok(); });
+        else { ta.select(); document.execCommand('copy'); ok(); }
+        break;
+    }
   });
-  document.querySelectorAll('input.coment').forEach(function (i) {
-    var n = i.dataset.coment;
-    if (voto[n] && voto[n].coment) i.value = voto[n].coment;
-    i.addEventListener('input', function () { voto[n] = voto[n] || {}; voto[n].coment = i.value.trim(); resumo(); });
+  document.addEventListener('input', function (e) {
+    var t = e.target;
+    if (t.classList.contains('coment')) { V.coment[t.dataset.r] = t.value.trim(); mudou(); }
+    else if (t.classList.contains('marca-txt')) { var id = t.closest('.cartao').dataset.id; V.marcas[id][+t.dataset.i].t = t.value.trim(); mudou(); }
+    else if (t.id === 'filme-sl') { pararFilme(); filme.i = +t.value - 1; desenharFilme(); }
   });
-  document.getElementById('copiar').addEventListener('click', function () {
-    var t = document.getElementById('resumo');
-    var ok = function () { document.getElementById('copiado').textContent = 'Copiado! Agora cole no terminal do T7.'; };
-    if (navigator.clipboard) { navigator.clipboard.writeText(t.value).then(ok, function () { t.select(); document.execCommand('copy'); ok(); }); }
-    else { t.select(); document.execCommand('copy'); ok(); }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.id === 'teste-resp') testeResp(e.target.value.trim()); });
+
+  // ---- comeco
+  montar();
+  $('#filme-chips').innerHTML = Object.keys(SRC).map(function (id) { return '<button type="button" class="op" data-f="' + id + '">' + NOME[id] + '</button>'; }).join('');
+  $$('#ajustes button').forEach(function (b) {
+    var on = (b.dataset.zoom && String(cfg.zoom) === b.dataset.zoom) || (b.dataset.fundo && cfg.fundo === b.dataset.fundo) || (b.dataset.grade && (cfg.grade ? '1' : '0') === b.dataset.grade);
+    b.classList.toggle('ativo', !!on);
   });
-  resumo();
-  redesenhar();
-  seguir();
+  atualizarProgresso();
+  if (ler(K_PEND, false)) agendar(400);
+  else if (ler(K_ISSUE, 0)) estadoEnvio('Salvo ✓ (da última vez).', 'ok');
+  else estadoEnvio('Ainda não tem voto pra guardar.', '');
+  var h = location.hash.slice(1);
+  irPara(TELAS.indexOf(h) >= 0 ? h : ler(K_TELA, 'comeco'));
+  var rz = 0;
+  window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(redesenhar, 200); });
+  window.addEventListener('online', function () { if (ler(K_PEND, false)) agendar(300); });
 })();
 </script>
 </body>

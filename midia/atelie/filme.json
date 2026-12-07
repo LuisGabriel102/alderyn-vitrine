@@ -1,0 +1,201 @@
+{
+"r1_x": {
+"l": 16,
+"a": 16,
+"n": 59,
+"notas": [
+"C 1-16: comecou pelo contorno de cima",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"C 1-16: contorno fechado em 15 olhadas, cristal de 8 de largura. comecou o preenchimento pela ponta",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"C 17-32: topo e 3 linhas do corpo. faces lidas, topo direito some na frente. veio aceso em diagonal comecando",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"C 33-48: corpo quase todo. o veio virou raio eletrico na olhada 44, alargado no meio na 45. lado direito escurece pra baixo",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"C 49-59: ponta de baixo com luz refletida, brilho na canto e na ponta, faiscas. uma encostava no contorno e foi afastada"
+]
+},
+"r1_y": {
+"l": 16,
+"a": 16,
+"n": 9,
+"notas": [
+"Etapa 1 silhueta",
+"Etapa 1: Vi: gota cheia. Mudei: mais estreita, 8 de largura, e alta, cara de cristal",
+"Etapa 2: faces: topo claro, corpo em 3 faces, ponta de baixo escura",
+"Etapa 2: Vi: topo como chapeu de giz. Mudei: faces do topo seguem as do corpo",
+"Etapa 3: miolo aceso no centro, brilho na canto de cima, sombra na direita embaixo",
+"Etapa 3: Vi: o miolo colado na face esquerda, a canto sumia. Mudei: miolo so nas colunas 7 e 8",
+"Etapa 4: contorno de fora em carvao",
+"Etapa 5: luz refletida na ponta de baixo, brilho na canto e na ponta, faisca em cruz e duas soltas",
+"Etapa 5: Vi: a faisca em cruz colada no contorno. Mudei: 1 pixel pra direita"
+]
+},
+"r1_z": {
+"l": 16,
+"a": 16,
+"n": 12,
+"notas": [
+"Pincelada 1: a ponta de cima, face esquerda acesa e direita meia luz",
+"Pincelada 2: a face da frente, vermelha",
+"Pincelada 3: a face esquerda, laranja",
+"Pincelada 4: a face direita, brasa funda",
+"Pincelada 5: a ponta de baixo, para tirar a cara de casa",
+"Pincelada 6: o coracao aceso",
+"Pincelada 6: Vi: uma cruz de farmacia. Mudei: so o veio em pe",
+"Pincelada 7: o brilho da canto",
+"Pincelada 8: o contorno",
+"Pincelada 9: luz refletida na ponta de baixo",
+"Pincelada 10: tres faiscas soltas",
+"Pincelada 10: Vi: pontos que eram talvez sujeira. Mudei: rastro de brasa subindo"
+]
+},
+"r2_espada_x": {
+"l": 32,
+"a": 32,
+"n": 12,
+"notas": [
+"Pincelada 1: a lamina em 4 faixas",
+"Pincelada 1: Vi: lamina escura sumindo no fundo. Mudei: um tom mais clara em cada faixa",
+"Pincelada 2: a ponta",
+"Pincelada 3: a guarda em ouro velho",
+"Pincelada 3: Vi: guarda fina como fio. Mudei: terceira faixa e 3 tons de ouro",
+"Pincelada 4: o cabo de couro",
+"Pincelada 5: o pomo e faixas no couro",
+"Pincelada 6: o entalhe aceso, marcas no meio da lamina",
+"Pincelada 6: Vi: sangue pingado. Mudei: sulco inteiro, aceso fraco, mais quente no meio",
+"Pincelada 7: o contorno",
+"Pincelada 8: Vi: o cabo sumindo no escuro. Mudei: couro mais claro, com faixas",
+"Pincelada 9: o brilho do fio"
+]
+},
+"r2_espada_y": {
+"l": 32,
+"a": 32,
+"n": 6,
+"notas": [
+"Etapa 1: silhueta em cor unica",
+"Etapa 1: Vi: guarda curta e pomo sem forma. Mudei: guarda 1 maior em cada ponta, pomo redondo em cruz",
+"Etapa 2: massas: aco, ouro velho, couro",
+"Etapa 3: fio claro em cima, sulco escuro no meio, sombra embaixo. ouro em 3 tons. couro com lado claro",
+"Etapa 4: contorno em carvao",
+"Etapa 5: entalhe em tracos em brasa no sulco, faixas no cabo, brilho no fio"
+]
+},
+"r2_loba_x": {
+"l": 32,
+"a": 32,
+"n": 8,
+"notas": [
+"Etapa 1: silhueta da cabeca de frente",
+"Etapa 1: Vi: cara de gato. Mudei: focinho mais comprido e tufos pontudos nas bochechas",
+"Etapa 1: Vi: borda reta de escudo. Mudei: tufos em pontas",
+"Etapa 2: massas: pelo, focinho claro, ouvido por dentro, testa, nariz",
+"Etapa 2: Vi: bola de guaxinim, nariz no queixo e chapeu na testa. Mudei: ponte estreita, bochechas, nariz mais alto, V na testa",
+"Etapa 3: orbitas escuras inclinadas, sobrancelha clara, sombra na boca e na juba de baixo",
+"Etapa 4: contorno em carvao",
+"Etapa 5: olhos de brasa, brilho no nariz, boca, fios na testa"
+]
+},
+"r2_loba_y": {
+"l": 32,
+"a": 32,
+"n": 14,
+"notas": [
+"Pincelada 1: a ouvido esquerda",
+"Pincelada 1: Vi: vela. Mudei: escuro fino no meio",
+"Pincelada 2: a ouvido direita",
+"Pincelada 3: o cranio e o V da testa",
+"Pincelada 4: bochechas e juba",
+"Pincelada 5: o focinho",
+"Pincelada 5: Vi: bicho listrado. Mudei: ponte cinza ate o nariz, branco so nos lados da boca e queixo",
+"Pincelada 5: Vi: listras como dedos. Mudei: branco so do meio pra baixo",
+"Pincelada 6: nariz e boca",
+"Pincelada 7: os olhos de brasa",
+"Pincelada 8: mascara clara, sobrancelha e bochecha",
+"Pincelada 9: sombras da juba e do queixo",
+"Pincelada 10: o contorno",
+"Pincelada 11: brilho nos olhos e fios na testa"
+]
+},
+"r3": {
+"l": 48,
+"a": 48,
+"n": 10,
+"notas": [
+"Etapa 1: silhueta de pe, de lado",
+"Etapa 1: Vi: asa de pau. Mudei: asa em vela de membrana",
+"Etapa 2: massas: escama, barriga de bege, membrana cor de ferrugem, osso da asa, chifre",
+"Etapa 2: Vi: listra solta no pescoco. Mudei: ligada na barriga",
+"Etapa 3: sombra no anca, perna de tras e rabo. luz no topo da cabeca. barriga clara no peito e escura embaixo. membrana clara perto do osso",
+"Etapa 3: Vi: sombra em bloco, de bermuda. Mudei: sombra em curva e so a beira do rabo",
+"Etapa 4: contorno em carvao",
+"Etapa 5: olho de brasa, narina, boca, dedos da asa, brasa fraca no peito",
+"Etapa 5: Vi: cruz de farmacia no peito. Mudei: brasa em oval",
+"O fim (os últimos toques, sem olhar de novo)."
+]
+},
+"r4": {
+"l": 32,
+"a": 32,
+"n": 6,
+"notas": [
+"Etapa 1: silhueta do vidro",
+"Etapa 1: Vi: rolha igual ao gargalo. Mudei: rolha mais estreita",
+"Etapa 2: massas: vidro escuro, conteudo de brasa, rolha, boca",
+"Etapa 3: Vi: vermelho de sangue. Mudei: conteudo laranja de brasa. sombra a direita e no fundo, superficie clara, luz refletida, rolha com luz",
+"Etapa 3 e 4: Vi: sombra em coluna. Mudei: topo da sombra redondo. contorno em carvao",
+"Etapa 5: bolinhas e brilho no vidro"
+]
+}
+}
