@@ -67,6 +67,8 @@
   .fila-jogo { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; background: #14161c; border-radius: 8px; padding: 12px; }
   .fila-jogo figure { margin: 0; text-align: center; }
   .fila-jogo img { image-rendering: pixelated; display: block; margin: 0 auto; }
+  figure.luta { margin: 0 0 12px; text-align: center; }
+  figure.luta img { width: 100%; height: auto; image-rendering: pixelated; display: block; border-radius: 6px; }
   .fila-jogo figcaption { font-size: 15px; color: var(--fraco); margin-top: 4px; }
   .piscar-area { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 10px; }
   .piscar-letra { font-size: 40px; font-weight: 800; color: #e8dcc8; min-width: 1.2em; text-align: center; }
@@ -147,6 +149,7 @@
         </ul>
       </li>
       <li>As letras X, Y e Z foram sorteadas. Você não sabe qual jeito fez qual, e assim o voto é justo.</li>
+      <li>Na rodada 5 (o herói), só os jeitos A e B, ao mesmo tempo, em dois terminais. As letras são X e Y, sorteadas de novo.</li>
     </ul>
   </details>
   <p><button type="button" class="op ativo grande" data-ir="teste">Começar ▶</button></p>
@@ -221,6 +224,20 @@
   <div class="votar"></div>
 </section>
 
+<section class="tela" data-tela="r5" hidden>
+  <h2>Rodada 5: o herói do zero, sem arma</h2>
+  <p>128 por 136 pixels, o tamanho do herói na luta. Feito pelos jeitos A e B, ao mesmo tempo, em dois terminais. As letras foram sorteadas de novo.</p>
+  <p class="olhe">Repare: parece a mesma pessoa do herói de hoje? O rosto com a venda, o cabelo, as mãos, os trapos e a capa. As mãos estão vazias de propósito.</p>
+  <div class="trilho"></div><div class="pontos"></div>
+  <div class="bloco"><h3>Piscar entre as letras</h3><p class="olhe">As letras trocam no mesmo lugar: o que muda entre elas fica fácil de ver.</p>
+    <button type="button" class="op piscar-bt">▶ Piscar</button><div class="piscar-area" hidden><div class="piscar-letra"></div><canvas class="px piscar-cv"></canvas></div></div>
+  <div class="bloco"><h3>Ao lado do herói de hoje</h3><p class="olhe">Do tamanho real, no fundo do jogo. O último é o herói que o jogo já tem, com a espada.</p><div class="fila-jogo"></div></div>
+  <div class="bloco"><h3>Na luta</h3><p class="olhe">No lugar do herói, num pedaço da tela de luta do jogo.</p>
+    <figure class="luta"><img src="midia/atelie/r5_luta_x.jpg" alt="O herói X na luta" width="640" height="480"><figcaption>X</figcaption></figure>
+    <figure class="luta"><img src="midia/atelie/r5_luta_y.jpg" alt="O herói Y na luta" width="640" height="480"><figcaption>Y</figcaption></figure></div>
+  <div class="votar"></div>
+</section>
+
 <section class="tela" data-tela="fim" hidden>
   <h2>O seu voto</h2>
   <div class="bloco" id="faltam"></div>
@@ -244,7 +261,7 @@
     </div>
   </div>
   <div class="bloco"><h3>Como cada desenho foi feito</h3>
-    <div id="filme-tranca"><p>🔒 Abre depois dos 5 votos, porque mostra quantas olhadas cada letra levou.</p></div>
+    <div id="filme-tranca"><p>🔒 Abre depois de todos os votos, porque mostra quantas olhadas cada letra levou.</p></div>
     <div id="filme" hidden>
       <p class="olhe">Cada quadro é uma olhada: o desenho como estava e o que o Claude viu de errado.</p>
       <div class="chips" id="filme-chips"></div>
@@ -271,6 +288,18 @@
     <div class="barra"><span>C</span><i style="width:100%"></i><b>5</b></div>
     <p class="olhe">O contexto é a memória da conversa do Claude. Ele pesa mais que o tempo.</p>
   </div>
+  <div class="bloco"><h3>Rodada 5, o herói: quanto cada jeito custou</h3>
+    <p class="olhe">O mesmo herói, os dois ao mesmo tempo, com as mesmas 11 ferramentas (feitas antes: ~109 mil).</p>
+    <p class="q">Olhadas</p>
+    <div class="barra"><span>A</span><i style="width:29.2%"></i><b>7</b></div>
+    <div class="barra"><span>B</span><i style="width:100%"></i><b>24</b></div>
+    <p class="q">Contexto gasto (mil tokens)</p>
+    <div class="barra"><span>A</span><i style="width:92.2%"></i><b>142</b></div>
+    <div class="barra"><span>B</span><i style="width:100%"></i><b>154</b></div>
+    <p class="q">Minutos</p>
+    <div class="barra"><span>A</span><i style="width:90.9%"></i><b>20</b></div>
+    <div class="barra"><span>B</span><i style="width:100%"></i><b>22</b></div>
+  </div>
   <details class="bloco"><summary>A leitura do T7 (abra só depois do voto)</summary>
     <ul>
       <li><b>Pedra X:</b> o veio aceso desce em diagonal, como uma rachadura de fogo. É a mais viva, mas no tamanho real pode parecer um raio.</li>
@@ -284,6 +313,13 @@
       <li><b>Em todos:</b> o contorno preto some no fundo escuro do jogo. Fica pro próximo teste.</li>
     </ul>
     <p>O voto do T7: pedra Y, espada Y, loba Y.</p>
+    <p><b>Rodada 5, o herói:</b></p>
+    <ul>
+      <li><b>Herói X:</b> mais forte e mais escuro. O cabelo em mechas e o rosto com o lado na sombra. As tiras de pano das botas leem bem. O meio do tronco ficou largo e liso, e as dobras da capa ficaram iguais demais.</li>
+      <li><b>Herói Y:</b> mais claro e mais fino. O cabelo mais ruivo e o rosto com mais forma. As cores da túnica, do cabelo e das botas ficaram mais perto do herói de hoje. As botas ficaram grandes pro tamanho das pernas.</li>
+      <li><b>Nos dois:</b> é a mesma pessoa, com a venda, as faixas e a capa. Os dois são mais simples que o herói de hoje, que tem mais rasgos e mais tons.</li>
+    </ul>
+    <p>O voto do T7 na rodada 5: Y. Eu sabia qual jeito é qual letra, porque eu fiz o sorteio.</p>
   </details>
   <div class="bloco"><h3>O que vem depois</h3>
     <ol>
@@ -316,16 +352,19 @@
   var M = 'midia/atelie/';
   var API = 'https://api.github.com/repos/LuisGabriel102/alderyn-notas';
   var SRC = { r1_x: 'r1_x.png', r1_y: 'r1_y.png', r1_z: 'r1_z.png', r2_espada_x: 'r2_espada_x.png', r2_espada_y: 'r2_espada_y.png',
-              r2_loba_x: 'r2_loba_x.png', r2_loba_y: 'r2_loba_y.png', r3: 'r3_q1.png', r4: 'r4.png' };
+              r2_loba_x: 'r2_loba_x.png', r2_loba_y: 'r2_loba_y.png', r3: 'r3_q1.png', r4: 'r4.png',
+              r5_x: 'r5_x.png', r5_y: 'r5_y.png' };
   var NOME = { r1_x: 'Pedra X', r1_y: 'Pedra Y', r1_z: 'Pedra Z', r2_espada_x: 'Espada X', r2_espada_y: 'Espada Y',
-               r2_loba_x: 'Loba X', r2_loba_y: 'Loba Y', r3: 'Serpe', r4: 'Elixir' };
+               r2_loba_x: 'Loba X', r2_loba_y: 'Loba Y', r3: 'Serpe', r4: 'Elixir', r5_x: 'Herói X', r5_y: 'Herói Y' };
+  var DIM = { r5_x: [128, 136], r5_y: [128, 136], r5_hoje: [115, 127] };
   var TAM = function (id) { return id.indexOf('r1') === 0 ? 16 : id === 'r3' ? 48 : 32; };
   var RODADAS = [
     { r: 'r1', nome: 'Rodada 1, a pedra', ids: ['r1_x', 'r1_y', 'r1_z'], letras: ['X', 'Y', 'Z'], jogo: 'jogo_pedra', tipo: 'letra' },
     { r: 'r2e', nome: 'Rodada 2, a espada', ids: ['r2_espada_x', 'r2_espada_y'], letras: ['X', 'Y'], jogo: 'jogo_espada', tipo: 'letra' },
     { r: 'r2l', nome: 'Rodada 2, a loba', ids: ['r2_loba_x', 'r2_loba_y'], letras: ['X', 'Y'], jogo: null, tipo: 'letra' },
     { r: 'r3', nome: 'Rodada 3, a serpe', ids: ['r3'], letras: [''], jogo: null, tipo: 'sqn' },
-    { r: 'r4', nome: 'Rodada 4, o elixir', ids: ['r4'], letras: [''], jogo: 'jogo_elixir', tipo: 'sqn' }
+    { r: 'r4', nome: 'Rodada 4, o elixir', ids: ['r4'], letras: [''], jogo: 'jogo_elixir', tipo: 'sqn' },
+    { r: 'r5', nome: 'Rodada 5, o herói', ids: ['r5_x', 'r5_y'], letras: ['X', 'Y'], jogo: 'r5_hoje', tipo: 'letra' }
   ];
   var QUADROS = ['r3_q1.png', 'r3_q2.png', 'r3_q3.png', 'r3_q4.png'].map(function (s) { return M + s; });
   var TEMPOS = [400, 220, 400, 220];
@@ -403,7 +442,7 @@
       [1, 2, 3, 4, 5].map(function (n) { return '<button type="button" class="est" data-n="' + n + '" aria-label="Nota ' + n + '">★</button>'; }).join('') +
       '<span class="est-txt"></span></div></div>';
   }
-  function fig(src, rot, px) { return '<figure><img src="' + src + '" alt="" width="' + px + '" height="' + px + '"><figcaption>' + esc(rot) + '</figcaption></figure>'; }
+  function fig(src, rot, w, h) { return '<figure><img src="' + src + '" alt="" width="' + w + '" height="' + (h || w) + '"><figcaption>' + esc(rot) + '</figcaption></figure>'; }
   function montar() {
     RODADAS.forEach(function (R) {
       var sec = $('[data-tela="' + R.r + '"]');
@@ -412,7 +451,8 @@
       if (pts) pts.innerHTML = R.letras.map(function (l, i) { return '<button type="button" class="ponto' + (i ? '' : ' vendo') + '" data-i="' + i + '">' + l + '</button>'; }).join('');
       var fila = $('.fila-jogo', sec);
       if (fila) fila.innerHTML = (R.r === 'r3' ? QUADROS.map(function (s, i) { return fig(s, 'quadro ' + (i + 1), 96); })
-        : R.ids.map(function (id, i) { return fig(M + SRC[id], R.letras[i] || NOME[id], TAM(id) * 2); })).join('') + (R.jogo ? fig(M + R.jogo + '.png', 'do jogo', 64) : '');
+        : R.ids.map(function (id, i) { var d = DIM[id] || [TAM(id) * 2]; return fig(M + SRC[id], R.letras[i] || NOME[id], d[0], d[1]); })).join('') +
+        (R.jogo ? (DIM[R.jogo] ? fig(M + R.jogo + '.png', 'o de hoje', DIM[R.jogo][0], DIM[R.jogo][1]) : fig(M + R.jogo + '.png', 'do jogo', 64)) : '');
       var vt = $('.votar', sec), ops = R.tipo === 'letra' ? R.letras.map(function (l) { return [l, l]; }) : [['sim', 'Sim'], ['quase', 'Quase'], ['não', 'Não']];
       vt.dataset.r = R.r;
       vt.innerHTML = '<p class="q">' + (R.tipo === 'letra' ? 'A melhor pro jogo:' : 'Ficou bom pro jogo?') + '</p><div class="ops">' +
@@ -559,7 +599,7 @@
       '<button type="button" class="op" data-ir="r1">Pular ▶</button></div>';
   }
   function testeComecar() {
-    var o = Object.keys(SRC);
+    var o = Object.keys(SRC).filter(function (id) { return id.indexOf('r5') !== 0; });
     for (var i = o.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = o[i]; o[i] = o[j]; o[j] = t; }
     teste.ordem = o; teste.i = 0; testePasso();
   }
@@ -642,7 +682,7 @@
     $('#prog-i').style.width = (n * 100 / RODADAS.length) + '%';
     $('#faltam').innerHTML = f.length ? '<p class="grande">Faltam ' + f.length + ':</p><div class="ops">' +
       f.map(function (R) { return '<button type="button" class="op" data-ir="' + R.r + '">' + esc(R.nome) + ' ▶</button>'; }).join('') + '</div>'
-      : '<p class="grande">✅ Os 5 votos estão dados. Obrigado!</p>';
+      : '<p class="grande">✅ Os ' + RODADAS.length + ' votos estão dados. Obrigado!</p>';
     $('#filme-tranca').hidden = !f.length; $('#filme').hidden = !!f.length;
     $('#resumo').value = resumo();
   }

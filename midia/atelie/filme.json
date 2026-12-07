@@ -197,5 +197,51 @@
 "Etapa 3 e 4: Vi: sombra em coluna. Mudei: topo da sombra redondo. contorno em carvao",
 "Etapa 5: bolinhas e brilho no vidro"
 ]
+},
+"r5_x": {
+"l": 128,
+"a": 136,
+"n": 8,
+"notas": [
+"Etapa 1: a silhueta toda numa cor, a pose da luta sem arma",
+"Etapa 2: as cores de cada material, lisas",
+"Etapa 3: luz e sombra (luz de cima a esquerda), com o rosto, o punho e o ombro de tras corrigidos",
+"Etapa 4, 1a tentativa (desfeita): a linha limpa em todas as cores fez xadrez dentro da tunica e da capa (431 pixels), e o cabelo virou textura de couve-flor. Voltei ao fim da etapa 3.",
+"Etapa 4: a linha limpa so nas cores do contorno, e juntar cores",
+"Etapa 5: o detalhe (as tiras e o punho das botas, os rasgos, o laço da gola, o no do cinto, as faixas nas maos e nos bracos, as dobras da capa)",
+"Etapa 5: o rosto pixel a pixel (nariz, boca, queixo, o lado na sombra), a gola da capa atras do pescoco",
+"O fim (os últimos toques, sem olhar de novo)."
+]
+},
+"r5_y": {
+"l": 128,
+"a": 136,
+"n": 24,
+"notas": [
+"Parte 1 cabeca: a forma",
+"Parte 1 cabeca: a forma de novo, mais estreita",
+"Parte 1: luz, sombra, mechas e a venda",
+"Parte 1: cabelo em mechas, cor mais quente",
+"Parte 1: tufos e o contorno de cor",
+"Parte 2 rosto: olhar de perto antes",
+"Parte 2 rosto: narina, boca, maca do rosto, a linha do queixo",
+"Parte 2 rosto: o rosto de lado refeito, queixo firme",
+"Parte 3 tronco: a tunica, luz, sombra e dobras",
+"Parte 3: tunica com cintura e barra irregular",
+"Parte 3: contorno de cor na tunica",
+"Parte 4: o cinto, o no e as duas pontas",
+"Parte 5: o braco da frente e o punho fechado",
+"Parte 6: o braco de tras e o punho caido",
+"Parte 6: punho de tras menor, faixa mais clara",
+"Parte 7: a capa atras do corpo (forma)",
+"Parte 7: a capa, dobra no ombro, pregas, contorno",
+"Parte 8: calca com luz, dobras, remendos e contorno",
+"Parte 9: as botas (forma, cor, luz, tiras, sola, contorno)",
+"Parte 9: o pe na linha 133 e a ponta do pe mais longa",
+"Parte 9: a sola com salto e o arco do pe",
+"Parte 8 de novo: a calca mais folgada em cima",
+"Parte 8 de novo: a beira da capa atras da coxa limpa",
+"O fim (os últimos toques, sem olhar de novo)."
+]
 }
 }
