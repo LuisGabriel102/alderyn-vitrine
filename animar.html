@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16161b">
+<title>Animar desenhando</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  main { padding: 0 14px 40px; max-width: 980px; margin: 0 auto; }
+  .topo-a { position: sticky; top: 0; z-index: 10; display: flex; gap: 14px; align-items: center; padding: 10px 14px;
+            background: #16161b; border-bottom: 1px solid var(--linha); font-size: 16px; }
+  .topo-a a { color: var(--fraco); text-decoration: none; }
+  h1 { font-size: 26px; margin: 16px 0 6px; }
+  h2 { font-size: 23px; margin: 26px 0 8px; }
+  h3 { font-size: 19px; margin: 18px 0 8px; color: var(--brasa); }
+  p, li { font-size: 18px; line-height: 1.5; }
+  .bloco { background: var(--cartao); border: 1px solid var(--linha); border-radius: 14px; padding: 12px 14px; margin: 14px 0; }
+  .par { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; }
+  .par figure { margin: 0; }
+  .par figcaption { font-size: 16px; color: var(--fraco); margin-top: 4px; }
+  .pixel { image-rendering: pixelated; image-rendering: crisp-edges; display: block; background: #14161c; }
+  .amp { max-width: 100%; height: auto; }
+  .tira { overflow-x: auto; padding-bottom: 6px; }
+  .tira img { max-width: none; }
+  .conta td { padding: 4px 10px 4px 0; font-size: 17px; vertical-align: top; }
+  .conta td:first-child { color: var(--fraco); }
+  .bom li::marker { content: "✅ "; }
+  .ruim li::marker { content: "⚠️ "; }
+  .espera { color: var(--fraco); font-style: italic; }
+</style>
+</head>
+<body>
+<div class="topo-a"><a href="index.html">← Capa</a><a href="atelie.html">Ateliê</a></div>
+<main>
+<h1>🎞️ Animar desenhando</h1>
+<p>O herói de hoje fica. 🙂 As animações novas são <b>desenhadas quadro a quadro</b>, a partir dele.</p>
+<p>O quadro 1 é o herói de hoje, sem mudar nada. Cada quadro novo começa do anterior, e só o que se mexe é desenhado de novo. Nada gira, nada estica, nenhum pedaço é empurrado.</p>
+<p>Ao lado de cada uma está a animação de hoje do mesmo movimento (a do jogo, feita de peças que giram). Tudo no fundo do jogo.</p>
+
+<section id="parado">
+<h2>1. 🫁 O parado respirando</h2>
+<p>Feito pelo terminal A. 6 quadros, 8 por segundo. O peito enche, o ombro e a gola sobem, o capuz vai junto. A ponta da capa e duas mechas de cabelo mexem um pouco, atrasadas.</p>
+
+<h3>No tamanho real</h3>
+<div class="par">
+  <figure><img class="pixel" src="midia/animar/parado_hoje_1x.gif" width="145" height="142" alt="o parado de hoje, tamanho real"><figcaption>Hoje (o jogo)</figcaption></figure>
+  <figure><img class="pixel" src="midia/animar/parado_novo_1x.gif" width="145" height="142" alt="o parado novo, tamanho real"><figcaption>Novo (desenhado)</figcaption></figure>
+</div>
+
+<h3>Ampliado 3 vezes</h3>
+<div class="par">
+  <figure><img class="pixel amp" src="midia/animar/parado_hoje_3x.gif" width="435" height="426" alt="o parado de hoje, ampliado"><figcaption>Hoje (o jogo)</figcaption></figure>
+  <figure><img class="pixel amp" src="midia/animar/parado_novo_3x.gif" width="435" height="426" alt="o parado novo, ampliado"><figcaption>Novo (desenhado)</figcaption></figure>
+</div>
+
+<h3>Os quadros, um do lado do outro</h3>
+<p>Arraste pro lado. Em cima de cada quadro está quanto tempo ele fica na tela.</p>
+<div class="tira"><img class="pixel" src="midia/animar/parado_novo_tira.png" alt="os 6 quadros do parado novo"></div>
+
+<div class="bloco" id="parado-nota">
+  <h3>O que ficou bom</h3>
+  <ul class="bom">
+    <li>O quadro 1 é o herói de hoje, sem mudar nada.</li>
+    <li>Cada mudança foi desenhada pixel a pixel. De um quadro pro outro mudam de 26 a 115 pixels.</li>
+    <li>O pano atrasa: o capuz desce um quadro depois do ombro. A ponta da capa balança e passa um pouco do ponto antes de voltar.</li>
+    <li>As dobras da túnica em cima do cinto ficam mais leves quando o peito enche, e voltam quando o ar sai.</li>
+  </ul>
+  <h3>O que ficou ruim</h3>
+  <ul class="ruim">
+    <li>O movimento é pequeno: 1 pixel. A cabeça fica parada, porque a regra não deixa empurrar um pedaço. No jogo de hoje a cabeça sobe 2 pixels. No tamanho real, o novo pode parecer quase parado.</li>
+    <li>O cabelo mexe só 1 pixel, em duas mechas. Quase não dá pra ver.</li>
+    <li>Eu não vejo a animação rodando. Vi quadro por quadro, com o anterior e o próximo por baixo. Quem confere o movimento de verdade é você. 👀</li>
+  </ul>
+</div>
+</section>
+
+<section id="golpe">
+<h2>2. ⚔️ O golpe da espada</h2>
+<p class="espera" id="golpe-espera">Feito pelo terminal B. Ainda não chegou: entra aqui assim que ele terminar. ⏳</p>
+</section>
+
+<section id="conta">
+<h2>3. 🧾 A conta</h2>
+<div class="bloco">
+  <table class="conta">
+    <tr><td>Parado (A)</td><td>12 minutos · 5 olhadas · uns 90 mil de contexto</td></tr>
+    <tr id="conta-golpe"><td>Golpe (B)</td><td class="espera">chegando</td></tr>
+  </table>
+</div>
+</section>
+
+<section id="resposta">
+<h2>4. ❓ Dá pra fazer as animações do jogo assim?</h2>
+<div class="bloco" id="resposta-texto">
+  <p class="espera">A resposta sai quando o golpe do B chegar, olhando as duas.</p>
+</div>
+</section>
+</main>
+</body>
+</html>
