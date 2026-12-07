@@ -1,0 +1,169 @@
+{
+ "n": 4,
+ "quando": "domingo, 06/12",
+ "tema": "Os inimigos que você já conhece",
+ "abertura": "Hoje são os inimigos do círculo 1: a preparação de cada golpe, fácil de ler; a dor; o ferido; a queda.",
+ "pecas": [
+  {
+   "n": 1,
+   "titulo": "O preparo que faltava: o cavaleiro do martelo",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/prep_i10_a_contra_b.mp4",
+     "rotulo": "a: o preparo por código · b: o preparo desenhado",
+     "capa": "midia/dia-4/prep_i10_a_contra_b_capa.jpg"
+    }
+   ],
+   "e": "Antes, ele ficava parado enquanto o golpe era avisado. Agora ele arma o golpe: em a, o quadro mais alto do golpe fica segurado; em b, uma pose de preparo nova, desenhada.",
+   "sentir": "Que dá pra ver o golpe vindo antes dele sair.",
+   "quem": "T2 (b desenhado na OpenAI e encaixado por código)",
+   "custo": "US$ 0,18 (OpenAI)"
+  },
+  {
+   "n": 2,
+   "titulo": "O preparo que faltava: o gigante",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/prep_i15_a_contra_b.mp4",
+     "rotulo": "a: o preparo por código · b: o preparo desenhado",
+     "capa": "midia/dia-4/prep_i15_a_contra_b_capa.jpg"
+    }
+   ],
+   "e": "O mesmo, no gigante dos punhos de ferro (os dois que usam esse desenho ganham o preparo juntos).",
+   "sentir": "Que dá pra ver o soco vindo antes dele sair.",
+   "quem": "T2 (b desenhado na OpenAI e encaixado por código)",
+   "custo": "US$ 0,18 (OpenAI)"
+  },
+  {
+   "n": 3,
+   "titulo": "O preparo que faltava: o da mochila de couro",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/prep_n01_a_contra_b.mp4",
+     "rotulo": "a: o preparo por código · b: o preparo desenhado",
+     "capa": "midia/dia-4/prep_n01_a_contra_b_capa.jpg"
+    }
+   ],
+   "e": "O mesmo, no moço da mochila de couro.",
+   "sentir": "Que dá pra ver o golpe vindo antes dele sair.",
+   "quem": "T2 (b desenhado na OpenAI e encaixado por código)",
+   "custo": "US$ 0,54 (OpenAI, 3 tentativas)"
+  },
+  {
+   "n": 4,
+   "titulo": "A queda: o inimigo vira cinza, três jeitos",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/morte_cinza_tres_jeitos.mp4",
+     "capa": "midia/dia-4/morte_cinza_tres_jeitos_capa.jpg"
+    }
+   ],
+   "e": "O inimigo 1 caindo. a: queima de cima pra baixo, com a beira em brasa; a cinza sobe devagar e as brasas voam até o herói. b: queima de baixo pra cima, como papel no fogo. c: queima em buracos que se abrem por dentro.",
+   "sentir": "Que o que morre vira cinza e brasa, e a brasa é dele.",
+   "quem": "T5 (o efeito; o inimigo é o desenho do jogo, sem desenho novo)"
+  },
+  {
+   "n": 5,
+   "titulo": "A volta: o inimigo se refaz da cinza",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/volta_da_cinza.mp4",
+     "capa": "midia/dia-4/volta_da_cinza_capa.jpg"
+    }
+   ],
+   "e": "O inimigo que volta depois do descanso se refaz da própria cinza: o filme ao contrário, sem as brasas (elas ficaram com o herói).",
+   "sentir": "Que ele voltou, e voltou do mesmo fogo.",
+   "quem": "T5 (o efeito; o inimigo é o desenho do jogo, sem desenho novo)"
+  },
+  {
+   "n": 6,
+   "titulo": "O golpe que engana (primeiro teste)",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/golpe_falso_primeiro_teste.mp4",
+     "capa": "midia/dia-4/golpe_falso_primeiro_teste_capa.jpg"
+    }
+   ],
+   "e": "a: o golpe comum do inimigo 1, pra comparar. b: ele ergue a arma como no golpe forte, para um instante (a arma volta um pouco: é a marca) e solta o golpe comum, rápido, sem o vermelho.",
+   "sentir": "Engana na primeira vez; na terceira, a parada entrega.",
+   "quem": "T6 (o corpo e o ritmo do inimigo)"
+  },
+  {
+   "n": 7,
+   "titulo": "A finta, com as janelas à vista",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/golpe_finta_lado_a_lado.mp4",
+     "capa": "midia/dia-4/golpe_finta_lado_a_lado_capa.jpg"
+    }
+   ],
+   "e": "a: o golpe comum do inimigo, no tempo do jogo, com as faixas de defender e de aparar embaixo e o aparo certo do herói. b: a finta (um teste): a mesma pose forte, uma parada no meio e o golpe mais tarde; as faixas seguem o golpe de verdade.",
+   "sentir": "Que a pose engana uma vez, e a parada no meio avisa que é pra esperar.",
+   "quem": "T1 (o motor e as faixas)"
+  },
+  {
+   "n": 8,
+   "titulo": "O ferido, a ideia do design: o sangue",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/ferido_sangue.mp4",
+     "capa": "midia/dia-4/ferido_sangue_capa.jpg"
+    }
+   ],
+   "e": "Na metade da vida ele escurece um pouco e o sangue cai no chão; perto de cair, fica mais escuro e com mais sangue.",
+   "sentir": "Que dá pra ver de longe que ele está perto do fim.",
+   "quem": "T6 (o corpo do inimigo); a ideia é do design"
+  },
+  {
+   "n": 9,
+   "titulo": "A dor e a queda, sem tremer",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/dia-4/dor_e_queda_sem_tremer.mp4",
+     "capa": "midia/dia-4/dor_e_queda_sem_tremer_capa.jpg"
+    }
+   ],
+   "e": "Em cima, o jogo de hoje; embaixo, o novo, com os mesmos desenhos da folha. Hoje a dor troca 4 desenhos e o corpo treme pra um lado e pro outro. No novo, a dor fica num desenho só: o golpe joga o inimigo 8 pixels pra trás e ele volta em curva, sem tremer. A queda: ele cambaleia, cai cada vez mais rápido, bate no chão com um tranco e fica um pouco deitado antes de sumir. No vídeo, três inimigos do círculo 1, dois golpes (o segundo devagar) e a queda. Os outros inimigos do círculo 1 saem do mesmo código quando você aprovar.",
+   "sentir": "Que o golpe dói sem o corpo tremer, e que a queda tem peso.",
+   "quem": "T1 (o corpo), sem gasto"
+  }
+ ],
+ "ab": {
+  "pergunta": "O inimigo ferido, sem número nenhum: o corpo cansado (A) ou a brasa na ferida (B)? O sangue, a ideia do design, está na peça 8.",
+  "a": {
+   "tipo": "video",
+   "src": "midia/dia-4/ferido_corpo.mp4",
+   "capa": "midia/dia-4/ferido_corpo_capa.jpg"
+  },
+  "b": {
+   "tipo": "video",
+   "src": "midia/dia-4/ferido_brasa.mp4",
+   "capa": "midia/dia-4/ferido_brasa_capa.jpg"
+  },
+  "nota": "A: na metade a respiração fica pesada; perto de cair, ele curva pra frente e ofega. B: a ferida brilha como brasa respirando e solta faíscas e um pouco de cinza (a mesma língua da queda, na peça 4). Pode juntar duas.",
+  "quem": "T6 (A) e T5 (B)"
+ },
+ "ousada": {
+  "titulo": "A cinza, ida e volta",
+  "midias": [
+   {
+    "tipo": "video",
+    "src": "midia/dia-4/ousada_cinza_ida_e_volta.mp4",
+    "capa": "midia/dia-4/ousada_cinza_ida_e_volta_capa.jpg"
+   }
+  ],
+  "e": "A queda do jeito a (a peça 4) e logo depois o mesmo filme de trás pra frente, com o som ao contrário: as brasas saem do herói e voltam pro inimigo, e ele se refaz.",
+  "sentir": "Só pela graça: o fogo respirando, uma luta sem fim.",
+  "quem": "T2 (a montagem, por código), em cima da peça do T5"
+ },
+ "pedidos": []
+}

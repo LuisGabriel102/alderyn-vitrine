@@ -3,7 +3,7 @@
  {"n": 1, "quando": "quarta, 02/12", "tema": "A magia", "no_ar": true},
  {"n": 2, "quando": "quinta, 03/12", "tema": "Os golpes do herói", "no_ar": true},
  {"n": 3, "quando": "sábado, 05/12", "tema": "A defesa", "no_ar": true},
- {"n": 4, "quando": "domingo, 06/12", "tema": "Os inimigos que você já conhece", "no_ar": false},
+ {"n": 4, "quando": "domingo, 06/12", "tema": "Os inimigos que você já conhece", "no_ar": true},
  {"n": 5, "quando": "segunda, 07/12", "tema": "Os retratos vivos", "no_ar": false},
  {"n": 6, "quando": "terça, 08/12", "tema": "O mapa que guia e a tela", "no_ar": false},
  {"n": 7, "quando": "quarta, 09/12", "tema": "O Fulgor e a final", "no_ar": false},
