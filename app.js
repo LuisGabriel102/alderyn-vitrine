@@ -384,6 +384,7 @@ async function dia() {
 async function galeria() {
   const g = await ler('dados/galeria.json');
   $('#corpo').innerHTML = g.length ? g.map(p => peca(p)).join('') : '<p class="vazio">Ainda vazia. Aqui entra tudo o que você aprovar na semana.</p>';
+  irParaPeca();   // (T2, 08/12) o link direto (galeria.html#p36) acha a peça depois de montar
 }
 const qual = document.body.dataset.pagina;
 ({ capa, dia, galeria })[qual]().catch(e => { const c = $('#corpo') || $('#dias'); if (c) c.innerHTML = '<p class="vazio">Não deu pra abrir agora. Tente de novo em um minuto.</p>'; });

@@ -6,6 +6,29 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-24",
+   "titulo": "O nome do lugar: três desenhos pra quando ele aparece",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_24_nome_lugar.mp4",
+     "capa": "midia/estudo/t2_24_nome_lugar_capa.jpg",
+     "rotulo": "O de hoje e os três, no mapa 5",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_24_nome_comprido.jpg",
+     "rotulo": "Os quatro com um nome comprido",
+     "largo": true
+    }
+   ],
+   "e": "Você deu 5 na T2-19 e pediu um desenho mais bonito pro nome do lugar, na hora em que ele aparece. Hoje o nome aparece em ouro velho, numa faixa escura que some nas pontas. Fiz três desenhos, só com código e as cores do jogo. A) A pedra gravada: uma laje de pedra desce, assenta, solta um pouco de pó, e o nome está gravado nela. B) O ouro velho: uma linha de ouro abre do meio pros lados, com um losango no centro, e o nome aparece em cima, maior. C) A cinza: o nome aparece letra por letra; cada letra nasce cinza e clareia, e um pouco de cinza sobe. No vídeo: o de hoje e os três, um depois do outro, no mapa 5 (A Muralha), na velocidade do jogo. Na imagem: os quatro com um nome comprido. É uma montagem por cima da foto do jogo: o que você escolher vai pro jogo, e eu vejo lá se ficou igual. Diga qual você quer (A, B ou C) e a nota.",
+   "sentir": "Que chegar num lugar novo é um momento: o nome tem peso.",
+   "quem": "T2 (o desenho, por código)",
+   "custo": "sem gasto (só código)"
+  },
+  {
    "n": "E39",
    "titulo": "O herói do Farol 2: as juntas sem buraco, com o desenho de hoje",
    "midias": [
