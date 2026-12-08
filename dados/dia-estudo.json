@@ -6,6 +6,42 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-6",
+   "titulo": "A lança (versão 5): as duas mãos no cabo, cada pose desenhada",
+   "midias": [
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_6v5_antes_e_agora.jpg",
+     "rotulo": "Hoje no jogo, os braços soltos e a guarda nova"
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_6v5_estocada.mp4",
+     "capa": "midia/estudo/t2_6v5_estocada_capa.jpg",
+     "rotulo": "1. A estocada (antes, o golpe de hoje no jogo)",
+     "largo": true
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_6v5_batida.mp4",
+     "capa": "midia/estudo/t2_6v5_batida_capa.jpg",
+     "rotulo": "2. A batida de cima",
+     "largo": true
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_6v5_lado.mp4",
+     "capa": "midia/estudo/t2_6v5_lado_capa.jpg",
+     "rotulo": "3. O golpe de lado",
+     "largo": true
+    }
+   ],
+   "e": "Você disse que o herói com a lança é o pior possível e deu a ideia: o mesmo herói de braços soltos, e só depois a lança. Fiz assim, no Retro Diffusion, em 3 passos. 1. O herói de hoje, igual, de braços soltos. 2. A guarda: as duas mãos no cabo, em dois lugares diferentes (a de trás perto do fim do cabo, a da frente no meio). 3. Cada golpe desenhado pose por pose, sempre a partir da guarda: 4 poses por golpe. Nada é girado nem empurrado: cada quadro é um desenho inteiro. O código só limpa e põe o pé de trás no mesmo lugar. Na imagem: hoje no jogo, o passo 1 e o passo 2. Nos vídeos, um golpe por vez: primeiro devagar, com o nome de cada passo, depois na velocidade do jogo, 3 vezes. Só a roupa do começo (os trapos). Ainda não está no jogo: hoje o jogo usa o boneco montado em peças (do T1), que serve pra todas as roupas, e este desenho é só desta roupa. Se você aprovar, eu e o T1 vemos como levar pro jogo e pras outras roupas. Diga a nota e o que mudar.",
+   "sentir": "Que ele segura a lança de verdade, com as duas mãos, e o golpe tem força.",
+   "quem": "T2 (o desenho, pose por pose no Retro Diffusion)",
+   "custo": "US$ 2,52 (Retro Diffusion: 14 desenhos a US$ 0,18)"
+  },
+  {
    "n": "E39",
    "titulo": "O herói do Farol 2: as juntas sem buraco, com o desenho de hoje",
    "midias": [
