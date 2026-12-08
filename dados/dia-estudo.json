@@ -6,6 +6,43 @@
  "abertura": "Você pediu: estudar as animações de tudo, com foco na fluidez. Cada animação nova aparece aqui (e na capa, na vitrine de cada terminal) assim que fica pronta, com o antes e o depois. Dê a nota embaixo dela. O que você já avaliou sai daqui; o que você aprovou vai pra Galeria.",
  "pecas": [
   {
+   "n": "T2-25",
+   "titulo": "A espada que se troca: o mesmo corpo, outra espada",
+   "midias": [
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_25_corte_de_cima.mp4",
+     "capa": "midia/estudo/t2_25_corte_de_cima_capa.jpg",
+     "rotulo": "O corte de cima (antes: como é hoje no jogo)",
+     "largo": true
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_25_corte_de_lado.mp4",
+     "capa": "midia/estudo/t2_25_corte_de_lado_capa.jpg",
+     "rotulo": "O corte de lado",
+     "largo": true
+    },
+    {
+     "tipo": "video",
+     "src": "midia/estudo/t2_25_estocada.mp4",
+     "capa": "midia/estudo/t2_25_estocada_capa.jpg",
+     "rotulo": "A estocada",
+     "largo": true
+    },
+    {
+     "tipo": "imagem",
+     "src": "midia/estudo/t2_25_tres_espadas.jpg",
+     "rotulo": "A mesma pose com as três espadas",
+     "largo": true
+    }
+   ],
+   "e": "Você pediu o herói de braços soltos com uma espada, atacando, e que desse pra trocar a aparência da espada. Como fiz: 1) O Retro Diffusion desenhou o herói em 10 poses (a guarda e 3 golpes), segurando uma espada pintada de rosa forte. 2) O código tirou a espada rosa de cada desenho: ficou só o corpo, com a mão fechada. 3) O código põe uma espada do jogo na mão, no ângulo de cada pose. O corpo não muda: só a espada troca. Nos vídeos: cada golpe devagar, com o nome de cada passo; depois 3 vezes na velocidade do jogo, cada vez com uma espada (a de aço, a de bronze e o espadão de ferro). No primeiro vídeo, antes, aparece como é hoje no jogo. Na imagem: a mesma pose com as três espadas. Em 4 poses o Retro Diffusion desenhou o herói maior; o código diminuiu pro mesmo tamanho da guarda. Diga a nota e se quer assim no jogo.",
+   "sentir": "Que a espada nova aparece na mão dele na hora, e o desenho do corpo continua o mesmo.",
+   "quem": "T2 (as poses no RD, a troca da espada por código)",
+   "custo": "US$ 2,52 no Retro Diffusion (14 desenhos)"
+  },
+  {
    "n": "T2-24",
    "titulo": "O nome do lugar: três desenhos pra quando ele aparece",
    "midias": [
